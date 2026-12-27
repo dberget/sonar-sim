@@ -1,0 +1,52 @@
+{
+ "cheap roll sensor (1 deg)": {
+  "3 receivers, phase": {
+   "covered_pct": 87,
+   "err_cm": 11,
+   "err_near_cm": 6,
+   "err_far_cm": 18,
+   "err_on_structure_cm": 12,
+   "worst10_cm": 38
+  },
+  "4 receivers, plain": {
+   "covered_pct": 94,
+   "err_cm": 13,
+   "err_near_cm": 6,
+   "err_far_cm": 27,
+   "err_on_structure_cm": 15,
+   "worst10_cm": 55
+  },
+  "4 receivers, adaptive": {
+   "covered_pct": 94,
+   "err_cm": 13,
+   "err_near_cm": 6,
+   "err_far_cm": 25,
+   "err_on_structure_cm": 15,
+   "worst10_cm": 48
+  },
+  "6 receivers, plain": {
+   "covered_pct": 94,
+   "err_cm": 12,
+   "err_near_cm": 6,
+   "err_far_cm": 20,
+   "err_on_structure_cm": 13,
+   "worst10_cm": 39
+  },
+  "6 receivers, adaptive": {
+   "covered_pct": 95,
+   "err_cm": 12,
+   "err_near_cm": 6,
+   "err_far_cm": 20,
+   "err_on_structure_cm": 13,
+   "worst10_cm": 39
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 12,
+   "err_near_cm": 6,
+   "err_far_cm": 17,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 53
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "plain water": {
+  "ping_to_ping_error_mm": {
+   "sensor": 6.28,
+   "echo_tracked": 0.32,
+   "scenes_under_2p5mm": "40/40"
+  },
+  "one ping, 4 ch": {
+   "fish_found_pct_at_5pct_false": 38,
+   "width_mm": 58.0,
+   "fish_over_same_range_db": 12.0
+  },
+  "16 pings averaged, 4 ch": {
+   "fish_found_pct_at_5pct_false": 70,
+   "width_mm": 56.0,
+   "fish_over_same_range_db": 11.6
+  },
+  "16 pings averaged, MVDR": {
+   "fish_found_pct_at_5pct_false": 98,
+   "width_mm": 16.0,
+   "fish_over_same_range_db": 18.5
+  },
+  "stitched, sensor only": {
+   "fish_found_pct_at_5pct_false": 80,
+   "width_mm": 22.0,
+   "fish_over_same_range_db": 14.1
+  },
+  "stitched, echo-tracked": {
+   "fish_found_pct_at_5pct_false": 100,
+   "width_mm": 18.0,
+   "fish_over_same_range_db": 24.5
+  },
+  "stitched, perfect position": {
+   "fish_found_pct_at_5pct_false": 100,
+   "width_mm": 20.0,
+   "fish_over_same_range_db": 25.8
+  }
+ },
+ "thermocline+bubbles": {
+  "ping_to_ping_error_mm": {
+   "sensor": 6.28,
+   "echo_tracked": 0.32,
+   "scenes_under_2p5mm": "40/40"
+  },
+  "one ping, 4 ch": {
+   "fish_found_pct_at_5pct_false": 17,
+   "width_mm": 58.0,
+   "fish_over_same_range_db": 11.8
+  },
+  "16 pings averaged, 4 ch": {
+   "fish_found_pct_at_5pct_false": 15,
+   "width_mm": 58.0,
+   "fish_over_same_range_db": 11.0
+  },
+  "16 pings averaged, MVDR": {
+   "fish_found_pct_at_5pct_false": 93,
+   "width_mm": 20.0,
+   "fish_over_same_range_db": 15.7
+  },
+  "stitched, sensor only": {
+   "fish_found_pct_at_5pct_false": 70,
+   "width_mm": 24.0,
+   "fish_over_same_range_db": 12.3
+  },
+  "stitched, echo-tracked": {
+   "fish_found_pct_at_5pct_false": 100,
+   "width_mm": 20.0,
+   "fish_over_same_range_db": 23.8
+  },
+  "stitched, perfect position": {
+   "fish_found_pct_at_5pct_false": 100,
+   "width_mm": 18.0,
+   "fish_over_same_range_db": 24.2
+  }
+ },
+ "thermocline+bubbles, rough boat": {
+  "ping_to_ping_error_mm": {
+   "sensor": 6.67,
+   "echo_tracked": 5.97,
+   "scenes_under_2p5mm": "10/40"
+  },
+  "one ping, 4 ch": {
+   "fish_found_pct_at_5pct_false": 40,
+   "width_mm": 52.0,
+   "fish_over_same_range_db": 11.5
+  },
+  "16 pings averaged, 4 ch": {
+   "fish_found_pct_at_5pct_false": 20,
+   "width_mm": 60.0,
+   "fish_over_same_range_db": 10.8
+  },
+  "16 pings averaged, MVDR": {
+   "fish_found_pct_at_5pct_false": 85,
+   "width_mm": 28.0,
+   "fish_over_same_range_db": 14.6
+  },
+  "stitched, sensor only": {
+   "fish_found_pct_at_5pct_false": 60,
+   "width_mm": 24.0,
+   "fish_over_same_range_db": 13.1
+  },
+  "stitched, echo-tracked": {
+   "fish_found_pct_at_5pct_false": 95,
+   "width_mm": 22.0,
+   "fish_over_same_range_db": 20.2
+  },
+  "stitched, perfect position": {
+   "fish_found_pct_at_5pct_false": 100,
+   "width_mm": 20.0,
+   "fish_over_same_range_db": 24.1
+  }
+ }
+}

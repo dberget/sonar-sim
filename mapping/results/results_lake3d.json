@@ -1,0 +1,212 @@
+{
+ "shallow 4 m, flat calm, no bounce": {
+  "2 receivers, phase": {
+   "covered_pct": 90,
+   "err_cm": 3,
+   "err_near_cm": 1,
+   "err_far_cm": 11,
+   "err_on_structure_cm": 5,
+   "worst10_cm": 32
+  },
+  "3 receivers, phase": {
+   "covered_pct": 90,
+   "err_cm": 2,
+   "err_near_cm": 1,
+   "err_far_cm": 3,
+   "err_on_structure_cm": 2,
+   "worst10_cm": 9
+  },
+  "6 receivers, plain beams": {
+   "covered_pct": 95,
+   "err_cm": 2,
+   "err_near_cm": 1,
+   "err_far_cm": 3,
+   "err_on_structure_cm": 2,
+   "worst10_cm": 7
+  },
+  "6 receivers, adaptive": {
+   "covered_pct": 95,
+   "err_cm": 2,
+   "err_near_cm": 1,
+   "err_far_cm": 3,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 8
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 17,
+   "err_near_cm": 7,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 59,
+   "worst10_cm": 55
+  }
+ },
+ "shallow 4 m, surface bounce, light chop": {
+  "2 receivers, phase": {
+   "covered_pct": 90,
+   "err_cm": 25,
+   "err_near_cm": 5,
+   "err_far_cm": 62,
+   "err_on_structure_cm": 43,
+   "worst10_cm": 101
+  },
+  "3 receivers, phase": {
+   "covered_pct": 86,
+   "err_cm": 5,
+   "err_near_cm": 2,
+   "err_far_cm": 12,
+   "err_on_structure_cm": 7,
+   "worst10_cm": 26
+  },
+  "6 receivers, plain beams": {
+   "covered_pct": 95,
+   "err_cm": 3,
+   "err_near_cm": 2,
+   "err_far_cm": 7,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 14
+  },
+  "6 receivers, adaptive": {
+   "covered_pct": 95,
+   "err_cm": 3,
+   "err_near_cm": 2,
+   "err_far_cm": 6,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 12
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 17,
+   "err_near_cm": 7,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 59,
+   "worst10_cm": 55
+  }
+ },
+ "shallow 4 m, choppy, rough boat": {
+  "2 receivers, phase": {
+   "covered_pct": 91,
+   "err_cm": 23,
+   "err_near_cm": 5,
+   "err_far_cm": 60,
+   "err_on_structure_cm": 42,
+   "worst10_cm": 96
+  },
+  "3 receivers, phase": {
+   "covered_pct": 87,
+   "err_cm": 5,
+   "err_near_cm": 3,
+   "err_far_cm": 14,
+   "err_on_structure_cm": 7,
+   "worst10_cm": 29
+  },
+  "6 receivers, plain beams": {
+   "covered_pct": 95,
+   "err_cm": 5,
+   "err_near_cm": 3,
+   "err_far_cm": 9,
+   "err_on_structure_cm": 5,
+   "worst10_cm": 18
+  },
+  "6 receivers, adaptive": {
+   "covered_pct": 96,
+   "err_cm": 5,
+   "err_near_cm": 3,
+   "err_far_cm": 8,
+   "err_on_structure_cm": 5,
+   "worst10_cm": 16
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 17,
+   "err_near_cm": 7,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 59,
+   "worst10_cm": 55
+  }
+ },
+ "ledge 10 m, light chop": {
+  "2 receivers, phase": {
+   "covered_pct": 86,
+   "err_cm": 8,
+   "err_near_cm": 5,
+   "err_far_cm": 15,
+   "err_on_structure_cm": 13,
+   "worst10_cm": 34
+  },
+  "3 receivers, phase": {
+   "covered_pct": 86,
+   "err_cm": 5,
+   "err_near_cm": 4,
+   "err_far_cm": 7,
+   "err_on_structure_cm": 6,
+   "worst10_cm": 16
+  },
+  "6 receivers, plain beams": {
+   "covered_pct": 88,
+   "err_cm": 5,
+   "err_near_cm": 4,
+   "err_far_cm": 6,
+   "err_on_structure_cm": 6,
+   "worst10_cm": 14
+  },
+  "6 receivers, adaptive": {
+   "covered_pct": 88,
+   "err_cm": 5,
+   "err_near_cm": 4,
+   "err_far_cm": 6,
+   "err_on_structure_cm": 6,
+   "worst10_cm": 14
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 88,
+   "err_near_cm": 11,
+   "err_far_cm": 161,
+   "err_on_structure_cm": 161,
+   "worst10_cm": 234
+  }
+ },
+ "ledge 10 m, 8 mph, rough": {
+  "2 receivers, phase": {
+   "covered_pct": 86,
+   "err_cm": 9,
+   "err_near_cm": 5,
+   "err_far_cm": 16,
+   "err_on_structure_cm": 13,
+   "worst10_cm": 35
+  },
+  "3 receivers, phase": {
+   "covered_pct": 85,
+   "err_cm": 6,
+   "err_near_cm": 4,
+   "err_far_cm": 9,
+   "err_on_structure_cm": 8,
+   "worst10_cm": 19
+  },
+  "6 receivers, plain beams": {
+   "covered_pct": 87,
+   "err_cm": 6,
+   "err_near_cm": 4,
+   "err_far_cm": 9,
+   "err_on_structure_cm": 8,
+   "worst10_cm": 18
+  },
+  "6 receivers, adaptive": {
+   "covered_pct": 87,
+   "err_cm": 6,
+   "err_near_cm": 5,
+   "err_far_cm": 9,
+   "err_on_structure_cm": 8,
+   "worst10_cm": 18
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 88,
+   "err_near_cm": 11,
+   "err_far_cm": 161,
+   "err_on_structure_cm": 161,
+   "worst10_cm": 234
+  }
+ }
+}

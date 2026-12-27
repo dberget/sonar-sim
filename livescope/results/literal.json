@@ -1,0 +1,114 @@
+{
+ "steered, aim 62.5": {
+  "fitted_on_practice": {
+   "span_dB": 60,
+   "offset_dB": -122.5,
+   "distance_gain": 40
+  },
+  "practice_misfit": 0.741,
+  "held_out": {
+   "water_side_blur_error_pct": 32.1,
+   "mud_side_blur_error_pct": 27.9,
+   "sawtooth_corr": 0.18,
+   "angles_compared": 50,
+   "blur_error_pct": 20.2,
+   "blur_bias_pct": -10.6,
+   "smear_map_corr": 0.919,
+   "smear_map_rms_level": 0.109,
+   "ripple_corr": -0.28
+  },
+  "sawtooth_lake_by_lake": [
+   0.38,
+   0.17,
+   -0.22,
+   -0.07,
+   0.09,
+   0.02
+  ],
+  "sawtooth_lake_by_lake_mean": 0.06
+ },
+ "steered, aim 67.5": {
+  "fitted_on_practice": {
+   "span_dB": 60,
+   "offset_dB": -140.3,
+   "distance_gain": 20
+  },
+  "practice_misfit": 1.045,
+  "held_out": {
+   "water_side_blur_error_pct": 18.9,
+   "mud_side_blur_error_pct": 29.3,
+   "sawtooth_corr": -0.09,
+   "angles_compared": 50,
+   "blur_error_pct": 25.0,
+   "blur_bias_pct": 25.0,
+   "smear_map_corr": 0.932,
+   "smear_map_rms_level": 0.195,
+   "ripple_corr": -0.3
+  },
+  "sawtooth_lake_by_lake": [
+   -0.15,
+   -0.11,
+   0.0,
+   -0.18,
+   -0.2,
+   0.1
+  ],
+  "sawtooth_lake_by_lake_mean": -0.09
+ },
+ "steered, aim 72": {
+  "fitted_on_practice": {
+   "span_dB": 60,
+   "offset_dB": -120.6,
+   "distance_gain": 30
+  },
+  "practice_misfit": 0.835,
+  "held_out": {
+   "water_side_blur_error_pct": 21.0,
+   "mud_side_blur_error_pct": 26.7,
+   "sawtooth_corr": 0.03,
+   "angles_compared": 50,
+   "blur_error_pct": 14.9,
+   "blur_bias_pct": -10.1,
+   "smear_map_corr": 0.938,
+   "smear_map_rms_level": 0.102,
+   "ripple_corr": 0.39
+  },
+  "sawtooth_lake_by_lake": [
+   -0.01,
+   -0.05,
+   0.32,
+   0.4,
+   -0.07,
+   0.33
+  ],
+  "sawtooth_lake_by_lake_mean": 0.15
+ },
+ "phased, aim 67.5": {
+  "fitted_on_practice": {
+   "span_dB": 80,
+   "offset_dB": -156.5,
+   "distance_gain": 30
+  },
+  "practice_misfit": 0.529,
+  "held_out": {
+   "water_side_blur_error_pct": 27.7,
+   "mud_side_blur_error_pct": 17.9,
+   "sawtooth_corr": -0.04,
+   "angles_compared": 50,
+   "blur_error_pct": 30.6,
+   "blur_bias_pct": 12.7,
+   "smear_map_corr": 0.849,
+   "smear_map_rms_level": 0.161,
+   "ripple_corr": 0.29
+  },
+  "sawtooth_lake_by_lake": [
+   0.17,
+   -0.15,
+   -0.16,
+   -0.1,
+   0.46,
+   -0.09
+  ],
+  "sawtooth_lake_by_lake_mean": 0.02
+ }
+}

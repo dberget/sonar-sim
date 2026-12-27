@@ -1,0 +1,3704 @@
+{
+ "extra_segments48": {
+  "far": {
+   "practice": 80,
+   "exam": 120,
+   "simple": {
+    "alarm_level": 10.62,
+    "false_pairs_pct": 2.2,
+    "plain-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "plain-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "pieces-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "pieces-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    }
+   },
+   "fit": {
+    "alarm_level": 7.01,
+    "false_pairs_pct": 1.7,
+    "plain-45": {
+     "right": 77,
+     "likely": [
+      68,
+      83
+     ],
+     "spacing_right": 77
+    },
+    "plain-55": {
+     "right": 64,
+     "likely": [
+      55,
+      72
+     ],
+     "spacing_right": 64
+    },
+    "speed-45": {
+     "right": 53,
+     "likely": [
+      44,
+      62
+     ],
+     "spacing_right": 79
+    },
+    "speed-55": {
+     "right": 49,
+     "likely": [
+      40,
+      58
+     ],
+     "spacing_right": 77
+    },
+    "pieces-45": {
+     "right": 74,
+     "likely": [
+      66,
+      81
+     ],
+     "spacing_right": 74
+    },
+    "pieces-55": {
+     "right": 68,
+     "likely": [
+      59,
+      75
+     ],
+     "spacing_right": 68
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 1
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 1
+    }
+   },
+   "side_error_deg": [
+    2.6,
+    2.6
+   ],
+   "updown_error_deg": [
+    0.03,
+    0.03
+   ],
+   "fish_over_background_dB": [
+    41.8,
+    31.9
+   ],
+   "empty_water_loudest_over_background_dB": 11.8
+  },
+  "near": {
+   "practice": 80,
+   "exam": 120,
+   "simple": {
+    "alarm_level": 24.61,
+    "false_pairs_pct": 1.4,
+    "plain-45": {
+     "right": 88,
+     "likely": [
+      80,
+      92
+     ],
+     "spacing_right": 88
+    },
+    "plain-55": {
+     "right": 87,
+     "likely": [
+      79,
+      92
+     ],
+     "spacing_right": 87
+    },
+    "speed-45": {
+     "right": 73,
+     "likely": [
+      65,
+      80
+     ],
+     "spacing_right": 82
+    },
+    "speed-55": {
+     "right": 74,
+     "likely": [
+      66,
+      81
+     ],
+     "spacing_right": 82
+    },
+    "pieces-45": {
+     "right": 88,
+     "likely": [
+      80,
+      92
+     ],
+     "spacing_right": 88
+    },
+    "pieces-55": {
+     "right": 88,
+     "likely": [
+      80,
+      92
+     ],
+     "spacing_right": 88
+    },
+    "three-45": {
+     "right": 72,
+     "likely": [
+      63,
+      79
+     ],
+     "spacing_right": 75
+    },
+    "three-55": {
+     "right": 73,
+     "likely": [
+      65,
+      80
+     ],
+     "spacing_right": 77
+    }
+   },
+   "fit": {
+    "alarm_level": 3.0,
+    "false_pairs_pct": 1.4,
+    "plain-45": {
+     "right": 100,
+     "likely": [
+      97,
+      100
+     ],
+     "spacing_right": 100
+    },
+    "plain-55": {
+     "right": 100,
+     "likely": [
+      97,
+      100
+     ],
+     "spacing_right": 100
+    },
+    "speed-45": {
+     "right": 88,
+     "likely": [
+      80,
+      92
+     ],
+     "spacing_right": 97
+    },
+    "speed-55": {
+     "right": 86,
+     "likely": [
+      78,
+      91
+     ],
+     "spacing_right": 96
+    },
+    "pieces-45": {
+     "right": 100,
+     "likely": [
+      97,
+      100
+     ],
+     "spacing_right": 100
+    },
+    "pieces-55": {
+     "right": 100,
+     "likely": [
+      97,
+      100
+     ],
+     "spacing_right": 100
+    },
+    "three-45": {
+     "right": 36,
+     "likely": [
+      28,
+      45
+     ],
+     "spacing_right": 36
+    },
+    "three-55": {
+     "right": 36,
+     "likely": [
+      28,
+      45
+     ],
+     "spacing_right": 36
+    }
+   },
+   "side_error_deg": [
+    0.17,
+    0.19
+   ],
+   "updown_error_deg": [
+    0.02,
+    0.02
+   ],
+   "fish_over_background_dB": [
+    55.6,
+    45.8
+   ],
+   "empty_water_loudest_over_background_dB": 27.5
+  }
+ },
+ "extra_steered_send_all_listen": {
+  "far": {
+   "practice": 80,
+   "exam": 120,
+   "simple": {
+    "alarm_level": 9.29,
+    "false_pairs_pct": 1.4,
+    "plain-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "plain-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "pieces-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "pieces-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    }
+   },
+   "fit": {
+    "alarm_level": 7.2,
+    "false_pairs_pct": 2.2,
+    "plain-45": {
+     "right": 96,
+     "likely": [
+      91,
+      98
+     ],
+     "spacing_right": 96
+    },
+    "plain-55": {
+     "right": 87,
+     "likely": [
+      79,
+      92
+     ],
+     "spacing_right": 87
+    },
+    "speed-45": {
+     "right": 4,
+     "likely": [
+      2,
+      9
+     ],
+     "spacing_right": 10
+    },
+    "speed-55": {
+     "right": 6,
+     "likely": [
+      3,
+      12
+     ],
+     "spacing_right": 10
+    },
+    "pieces-45": {
+     "right": 94,
+     "likely": [
+      88,
+      97
+     ],
+     "spacing_right": 94
+    },
+    "pieces-55": {
+     "right": 84,
+     "likely": [
+      77,
+      90
+     ],
+     "spacing_right": 84
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 1
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 1
+    }
+   },
+   "side_error_deg": [
+    0.26,
+    0.28
+   ],
+   "updown_error_deg": [
+    0.03,
+    0.04
+   ],
+   "fish_over_background_dB": [
+    46.0,
+    36.2
+   ],
+   "empty_water_loudest_over_background_dB": 12.7
+  },
+  "near": {
+   "practice": 80,
+   "exam": 120,
+   "simple": {
+    "alarm_level": 25.11,
+    "false_pairs_pct": 1.1,
+    "plain-45": {
+     "right": 82,
+     "likely": [
+      75,
+      88
+     ],
+     "spacing_right": 82
+    },
+    "plain-55": {
+     "right": 82,
+     "likely": [
+      75,
+      88
+     ],
+     "spacing_right": 82
+    },
+    "speed-45": {
+     "right": 78,
+     "likely": [
+      70,
+      85
+     ],
+     "spacing_right": 89
+    },
+    "speed-55": {
+     "right": 78,
+     "likely": [
+      69,
+      84
+     ],
+     "spacing_right": 88
+    },
+    "pieces-45": {
+     "right": 82,
+     "likely": [
+      75,
+      88
+     ],
+     "spacing_right": 82
+    },
+    "pieces-55": {
+     "right": 83,
+     "likely": [
+      76,
+      89
+     ],
+     "spacing_right": 83
+    },
+    "three-45": {
+     "right": 70,
+     "likely": [
+      61,
+      77
+     ],
+     "spacing_right": 72
+    },
+    "three-55": {
+     "right": 72,
+     "likely": [
+      63,
+      79
+     ],
+     "spacing_right": 73
+    }
+   },
+   "fit": {
+    "alarm_level": 4.37,
+    "false_pairs_pct": 2.5,
+    "plain-45": {
+     "right": 100,
+     "likely": [
+      97,
+      100
+     ],
+     "spacing_right": 100
+    },
+    "plain-55": {
+     "right": 100,
+     "likely": [
+      97,
+      100
+     ],
+     "spacing_right": 100
+    },
+    "speed-45": {
+     "right": 72,
+     "likely": [
+      64,
+      80
+     ],
+     "spacing_right": 78
+    },
+    "speed-55": {
+     "right": 72,
+     "likely": [
+      64,
+      80
+     ],
+     "spacing_right": 79
+    },
+    "pieces-45": {
+     "right": 100,
+     "likely": [
+      97,
+      100
+     ],
+     "spacing_right": 100
+    },
+    "pieces-55": {
+     "right": 100,
+     "likely": [
+      97,
+      100
+     ],
+     "spacing_right": 100
+    },
+    "three-45": {
+     "right": 28,
+     "likely": [
+      21,
+      37
+     ],
+     "spacing_right": 28
+    },
+    "three-55": {
+     "right": 28,
+     "likely": [
+      21,
+      37
+     ],
+     "spacing_right": 28
+    }
+   },
+   "side_error_deg": [
+    0.17,
+    0.17
+   ],
+   "updown_error_deg": [
+    0.02,
+    0.02
+   ],
+   "fish_over_background_dB": [
+    62.0,
+    52.0
+   ],
+   "empty_water_loudest_over_background_dB": 25.6
+  }
+ },
+ "extra_uneven_strips@aim45": {
+  "far": {
+   "practice": 80,
+   "exam": 120,
+   "simple": {
+    "alarm_level": 15.54,
+    "false_pairs_pct": 1.1,
+    "plain-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "plain-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "pieces-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "pieces-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    }
+   },
+   "fit": {
+    "alarm_level": 8.63,
+    "false_pairs_pct": 1.9,
+    "plain-45": {
+     "right": 96,
+     "likely": [
+      91,
+      98
+     ],
+     "spacing_right": 96
+    },
+    "plain-55": {
+     "right": 93,
+     "likely": [
+      87,
+      97
+     ],
+     "spacing_right": 93
+    },
+    "speed-45": {
+     "right": 41,
+     "likely": [
+      32,
+      50
+     ],
+     "spacing_right": 97
+    },
+    "speed-55": {
+     "right": 43,
+     "likely": [
+      35,
+      52
+     ],
+     "spacing_right": 92
+    },
+    "pieces-45": {
+     "right": 97,
+     "likely": [
+      92,
+      99
+     ],
+     "spacing_right": 97
+    },
+    "pieces-55": {
+     "right": 92,
+     "likely": [
+      86,
+      96
+     ],
+     "spacing_right": 92
+    },
+    "three-45": {
+     "right": 1,
+     "likely": [
+      0,
+      5
+     ],
+     "spacing_right": 5
+    },
+    "three-55": {
+     "right": 1,
+     "likely": [
+      0,
+      5
+     ],
+     "spacing_right": 4
+    }
+   },
+   "side_error_deg": [
+    0.18,
+    0.18
+   ],
+   "updown_error_deg": [
+    0.03,
+    0.03
+   ],
+   "fish_over_background_dB": [
+    44.6,
+    34.6
+   ],
+   "empty_water_loudest_over_background_dB": 14.5
+  }
+ },
+ "extra_uneven_strips": {
+  "far": {
+   "practice": 80,
+   "exam": 200,
+   "simple": {
+    "alarm_level": 3.0,
+    "false_pairs_pct": 1.2,
+    "plain-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "plain-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "pieces-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "pieces-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    }
+   },
+   "fit": {
+    "alarm_level": 12.33,
+    "false_pairs_pct": 3.0,
+    "plain-45": {
+     "right": 65,
+     "likely": [
+      58,
+      71
+     ],
+     "spacing_right": 65
+    },
+    "plain-55": {
+     "right": 42,
+     "likely": [
+      36,
+      49
+     ],
+     "spacing_right": 42
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 61
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 41
+    },
+    "pieces-45": {
+     "right": 62,
+     "likely": [
+      56,
+      69
+     ],
+     "spacing_right": 62
+    },
+    "pieces-55": {
+     "right": 38,
+     "likely": [
+      32,
+      45
+     ],
+     "spacing_right": 38
+    },
+    "three-45": {
+     "right": 1,
+     "likely": [
+      0,
+      4
+     ],
+     "spacing_right": 4
+    },
+    "three-55": {
+     "right": 1,
+     "likely": [
+      0,
+      4
+     ],
+     "spacing_right": 4
+    }
+   },
+   "side_error_deg": [
+    0.35,
+    0.35
+   ],
+   "updown_error_deg": [
+    0.05,
+    0.05
+   ],
+   "fish_over_background_dB": [
+    41.8,
+    31.8
+   ],
+   "empty_water_loudest_over_background_dB": 14.9
+  },
+  "near": {
+   "practice": 80,
+   "exam": 120,
+   "simple": {
+    "alarm_level": 14.37,
+    "false_pairs_pct": 1.7,
+    "plain-45": {
+     "right": 4,
+     "likely": [
+      2,
+      9
+     ],
+     "spacing_right": 4
+    },
+    "plain-55": {
+     "right": 3,
+     "likely": [
+      1,
+      8
+     ],
+     "spacing_right": 3
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 1
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 1
+    },
+    "pieces-45": {
+     "right": 3,
+     "likely": [
+      1,
+      8
+     ],
+     "spacing_right": 3
+    },
+    "pieces-55": {
+     "right": 4,
+     "likely": [
+      2,
+      9
+     ],
+     "spacing_right": 4
+    },
+    "three-45": {
+     "right": 3,
+     "likely": [
+      1,
+      8
+     ],
+     "spacing_right": 3
+    },
+    "three-55": {
+     "right": 3,
+     "likely": [
+      1,
+      8
+     ],
+     "spacing_right": 3
+    }
+   },
+   "fit": {
+    "alarm_level": 3.84,
+    "false_pairs_pct": 2.2,
+    "plain-45": {
+     "right": 100,
+     "likely": [
+      97,
+      100
+     ],
+     "spacing_right": 100
+    },
+    "plain-55": {
+     "right": 98,
+     "likely": [
+      93,
+      99
+     ],
+     "spacing_right": 98
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 99
+    },
+    "speed-55": {
+     "right": 1,
+     "likely": [
+      0,
+      5
+     ],
+     "spacing_right": 97
+    },
+    "pieces-45": {
+     "right": 100,
+     "likely": [
+      97,
+      100
+     ],
+     "spacing_right": 100
+    },
+    "pieces-55": {
+     "right": 98,
+     "likely": [
+      94,
+      100
+     ],
+     "spacing_right": 99
+    },
+    "three-45": {
+     "right": 17,
+     "likely": [
+      11,
+      24
+     ],
+     "spacing_right": 18
+    },
+    "three-55": {
+     "right": 16,
+     "likely": [
+      10,
+      23
+     ],
+     "spacing_right": 17
+    }
+   },
+   "side_error_deg": [
+    0.23,
+    0.23
+   ],
+   "updown_error_deg": [
+    0.04,
+    0.04
+   ],
+   "fish_over_background_dB": [
+    47.3,
+    37.3
+   ],
+   "empty_water_loudest_over_background_dB": 12.4
+  }
+ },
+ "extra_zigzag36@aim45": {
+  "far": {
+   "practice": 80,
+   "exam": 120,
+   "simple": {
+    "alarm_level": 7.24,
+    "false_pairs_pct": 0.8,
+    "plain-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "plain-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "pieces-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "pieces-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    }
+   },
+   "fit": {
+    "alarm_level": 6.28,
+    "false_pairs_pct": 2.5,
+    "plain-45": {
+     "right": 63,
+     "likely": [
+      54,
+      71
+     ],
+     "spacing_right": 63
+    },
+    "plain-55": {
+     "right": 52,
+     "likely": [
+      43,
+      60
+     ],
+     "spacing_right": 52
+    },
+    "speed-45": {
+     "right": 21,
+     "likely": [
+      15,
+      29
+     ],
+     "spacing_right": 42
+    },
+    "speed-55": {
+     "right": 9,
+     "likely": [
+      5,
+      16
+     ],
+     "spacing_right": 31
+    },
+    "pieces-45": {
+     "right": 62,
+     "likely": [
+      54,
+      71
+     ],
+     "spacing_right": 62
+    },
+    "pieces-55": {
+     "right": 46,
+     "likely": [
+      37,
+      55
+     ],
+     "spacing_right": 46
+    },
+    "three-45": {
+     "right": 1,
+     "likely": [
+      0,
+      5
+     ],
+     "spacing_right": 1
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 1
+    }
+   },
+   "side_error_deg": [
+    0.28,
+    0.31
+   ],
+   "updown_error_deg": [
+    0.03,
+    0.04
+   ],
+   "fish_over_background_dB": [
+    37.0,
+    27.3
+   ],
+   "empty_water_loudest_over_background_dB": 13.7
+  }
+ },
+ "extra_zigzag36": {
+  "far": {
+   "practice": 80,
+   "exam": 200,
+   "simple": {
+    "alarm_level": 8.5,
+    "false_pairs_pct": 2.2,
+    "plain-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "plain-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "pieces-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "pieces-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    }
+   },
+   "fit": {
+    "alarm_level": 8.74,
+    "false_pairs_pct": 1.2,
+    "plain-45": {
+     "right": 41,
+     "likely": [
+      34,
+      48
+     ],
+     "spacing_right": 41
+    },
+    "plain-55": {
+     "right": 30,
+     "likely": [
+      24,
+      36
+     ],
+     "spacing_right": 30
+    },
+    "speed-45": {
+     "right": 7,
+     "likely": [
+      4,
+      11
+     ],
+     "spacing_right": 18
+    },
+    "speed-55": {
+     "right": 4,
+     "likely": [
+      2,
+      8
+     ],
+     "spacing_right": 8
+    },
+    "pieces-45": {
+     "right": 42,
+     "likely": [
+      35,
+      48
+     ],
+     "spacing_right": 42
+    },
+    "pieces-55": {
+     "right": 26,
+     "likely": [
+      21,
+      33
+     ],
+     "spacing_right": 26
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 1
+    }
+   },
+   "side_error_deg": [
+    0.41,
+    0.47
+   ],
+   "updown_error_deg": [
+    0.03,
+    0.04
+   ],
+   "fish_over_background_dB": [
+    36.9,
+    27.1
+   ],
+   "empty_water_loudest_over_background_dB": 13.5
+  },
+  "near": {
+   "practice": 80,
+   "exam": 120,
+   "simple": {
+    "alarm_level": 21.73,
+    "false_pairs_pct": 1.9,
+    "plain-45": {
+     "right": 47,
+     "likely": [
+      38,
+      56
+     ],
+     "spacing_right": 47
+    },
+    "plain-55": {
+     "right": 28,
+     "likely": [
+      21,
+      37
+     ],
+     "spacing_right": 28
+    },
+    "speed-45": {
+     "right": 35,
+     "likely": [
+      27,
+      44
+     ],
+     "spacing_right": 35
+    },
+    "speed-55": {
+     "right": 15,
+     "likely": [
+      10,
+      22
+     ],
+     "spacing_right": 15
+    },
+    "pieces-45": {
+     "right": 45,
+     "likely": [
+      36,
+      54
+     ],
+     "spacing_right": 45
+    },
+    "pieces-55": {
+     "right": 27,
+     "likely": [
+      20,
+      35
+     ],
+     "spacing_right": 27
+    },
+    "three-45": {
+     "right": 40,
+     "likely": [
+      32,
+      49
+     ],
+     "spacing_right": 42
+    },
+    "three-55": {
+     "right": 21,
+     "likely": [
+      15,
+      29
+     ],
+     "spacing_right": 23
+    }
+   },
+   "fit": {
+    "alarm_level": 5.1,
+    "false_pairs_pct": 1.1,
+    "plain-45": {
+     "right": 95,
+     "likely": [
+      90,
+      98
+     ],
+     "spacing_right": 95
+    },
+    "plain-55": {
+     "right": 58,
+     "likely": [
+      49,
+      67
+     ],
+     "spacing_right": 58
+    },
+    "speed-45": {
+     "right": 78,
+     "likely": [
+      70,
+      85
+     ],
+     "spacing_right": 82
+    },
+    "speed-55": {
+     "right": 48,
+     "likely": [
+      40,
+      57
+     ],
+     "spacing_right": 51
+    },
+    "pieces-45": {
+     "right": 94,
+     "likely": [
+      88,
+      97
+     ],
+     "spacing_right": 94
+    },
+    "pieces-55": {
+     "right": 62,
+     "likely": [
+      53,
+      70
+     ],
+     "spacing_right": 62
+    },
+    "three-45": {
+     "right": 19,
+     "likely": [
+      13,
+      27
+     ],
+     "spacing_right": 19
+    },
+    "three-55": {
+     "right": 12,
+     "likely": [
+      7,
+      19
+     ],
+     "spacing_right": 12
+    }
+   },
+   "side_error_deg": [
+    0.18,
+    0.28
+   ],
+   "updown_error_deg": [
+    0.03,
+    0.05
+   ],
+   "fish_over_background_dB": [
+    34.2,
+    24.3
+   ],
+   "empty_water_loudest_over_background_dB": 18.7
+  }
+ },
+ "final1_sunflower_broad@aim45": {
+  "far": {
+   "practice": 80,
+   "exam": 120,
+   "simple": {
+    "alarm_level": 3.0,
+    "false_pairs_pct": 2.5,
+    "plain-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "plain-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "pieces-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "pieces-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    }
+   },
+   "fit": {
+    "alarm_level": 8.81,
+    "false_pairs_pct": 1.1,
+    "plain-45": {
+     "right": 86,
+     "likely": [
+      78,
+      91
+     ],
+     "spacing_right": 86
+    },
+    "plain-55": {
+     "right": 75,
+     "likely": [
+      67,
+      82
+     ],
+     "spacing_right": 75
+    },
+    "speed-45": {
+     "right": 42,
+     "likely": [
+      34,
+      51
+     ],
+     "spacing_right": 85
+    },
+    "speed-55": {
+     "right": 36,
+     "likely": [
+      28,
+      45
+     ],
+     "spacing_right": 76
+    },
+    "pieces-45": {
+     "right": 84,
+     "likely": [
+      77,
+      90
+     ],
+     "spacing_right": 84
+    },
+    "pieces-55": {
+     "right": 78,
+     "likely": [
+      69,
+      84
+     ],
+     "spacing_right": 78
+    },
+    "three-45": {
+     "right": 1,
+     "likely": [
+      0,
+      5
+     ],
+     "spacing_right": 5
+    },
+    "three-55": {
+     "right": 1,
+     "likely": [
+      0,
+      5
+     ],
+     "spacing_right": 4
+    }
+   },
+   "side_error_deg": [
+    0.11,
+    0.11
+   ],
+   "updown_error_deg": [
+    0.04,
+    0.04
+   ],
+   "fish_over_background_dB": [
+    43.1,
+    33.1
+   ],
+   "empty_water_loudest_over_background_dB": 13.0
+  }
+ },
+ "final1_sunflower_broad": {
+  "far": {
+   "practice": 80,
+   "exam": 200,
+   "simple": {
+    "alarm_level": 3.0,
+    "false_pairs_pct": 0.0,
+    "plain-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "plain-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "pieces-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "pieces-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    }
+   },
+   "fit": {
+    "alarm_level": 13.59,
+    "false_pairs_pct": 1.8,
+    "plain-45": {
+     "right": 20,
+     "likely": [
+      15,
+      26
+     ],
+     "spacing_right": 20
+    },
+    "plain-55": {
+     "right": 12,
+     "likely": [
+      8,
+      17
+     ],
+     "spacing_right": 12
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 21
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 10
+    },
+    "pieces-45": {
+     "right": 20,
+     "likely": [
+      15,
+      26
+     ],
+     "spacing_right": 20
+    },
+    "pieces-55": {
+     "right": 11,
+     "likely": [
+      7,
+      16
+     ],
+     "spacing_right": 11
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 1
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    }
+   },
+   "side_error_deg": [
+    0.18,
+    0.18
+   ],
+   "updown_error_deg": [
+    0.07,
+    0.07
+   ],
+   "fish_over_background_dB": [
+    40.8,
+    30.7
+   ],
+   "empty_water_loudest_over_background_dB": 13.0
+  },
+  "near": {
+   "practice": 80,
+   "exam": 200,
+   "simple": {
+    "alarm_level": 5.98,
+    "false_pairs_pct": 1.5,
+    "plain-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "plain-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "pieces-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "pieces-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    }
+   },
+   "fit": {
+    "alarm_level": 6.13,
+    "false_pairs_pct": 1.8,
+    "plain-45": {
+     "right": 88,
+     "likely": [
+      83,
+      92
+     ],
+     "spacing_right": 88
+    },
+    "plain-55": {
+     "right": 54,
+     "likely": [
+      48,
+      61
+     ],
+     "spacing_right": 54
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 90
+    },
+    "speed-55": {
+     "right": 2,
+     "likely": [
+      1,
+      4
+     ],
+     "spacing_right": 56
+    },
+    "pieces-45": {
+     "right": 90,
+     "likely": [
+      84,
+      93
+     ],
+     "spacing_right": 90
+    },
+    "pieces-55": {
+     "right": 54,
+     "likely": [
+      47,
+      61
+     ],
+     "spacing_right": 54
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 4
+    },
+    "three-55": {
+     "right": 1,
+     "likely": [
+      0,
+      4
+     ],
+     "spacing_right": 4
+    }
+   },
+   "side_error_deg": [
+    0.15,
+    0.16
+   ],
+   "updown_error_deg": [
+    0.06,
+    0.06
+   ],
+   "fish_over_background_dB": [
+    31.8,
+    22.0
+   ],
+   "empty_water_loudest_over_background_dB": 12.2
+  }
+ },
+ "final2_sunflower_edge@aim45": {
+  "far": {
+   "practice": 80,
+   "exam": 120,
+   "simple": {
+    "alarm_level": 13.83,
+    "false_pairs_pct": 0.3,
+    "plain-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "plain-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "pieces-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "pieces-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    }
+   },
+   "fit": {
+    "alarm_level": 10.04,
+    "false_pairs_pct": 0.6,
+    "plain-45": {
+     "right": 88,
+     "likely": [
+      81,
+      93
+     ],
+     "spacing_right": 88
+    },
+    "plain-55": {
+     "right": 78,
+     "likely": [
+      70,
+      85
+     ],
+     "spacing_right": 78
+    },
+    "speed-45": {
+     "right": 44,
+     "likely": [
+      36,
+      53
+     ],
+     "spacing_right": 88
+    },
+    "speed-55": {
+     "right": 42,
+     "likely": [
+      33,
+      51
+     ],
+     "spacing_right": 78
+    },
+    "pieces-45": {
+     "right": 88,
+     "likely": [
+      80,
+      92
+     ],
+     "spacing_right": 88
+    },
+    "pieces-55": {
+     "right": 82,
+     "likely": [
+      74,
+      88
+     ],
+     "spacing_right": 82
+    },
+    "three-45": {
+     "right": 1,
+     "likely": [
+      0,
+      5
+     ],
+     "spacing_right": 3
+    },
+    "three-55": {
+     "right": 1,
+     "likely": [
+      0,
+      5
+     ],
+     "spacing_right": 2
+    }
+   },
+   "side_error_deg": [
+    0.17,
+    0.17
+   ],
+   "updown_error_deg": [
+    0.03,
+    0.03
+   ],
+   "fish_over_background_dB": [
+    42.8,
+    32.8
+   ],
+   "empty_water_loudest_over_background_dB": 13.1
+  }
+ },
+ "final2_sunflower_edge": {
+  "far": {
+   "practice": 80,
+   "exam": 200,
+   "simple": {
+    "alarm_level": 3.0,
+    "false_pairs_pct": 1.0,
+    "plain-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "plain-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "pieces-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "pieces-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    }
+   },
+   "fit": {
+    "alarm_level": 13.27,
+    "false_pairs_pct": 1.7,
+    "plain-45": {
+     "right": 30,
+     "likely": [
+      24,
+      36
+     ],
+     "spacing_right": 30
+    },
+    "plain-55": {
+     "right": 12,
+     "likely": [
+      8,
+      17
+     ],
+     "spacing_right": 12
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 30
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 10
+    },
+    "pieces-45": {
+     "right": 28,
+     "likely": [
+      22,
+      34
+     ],
+     "spacing_right": 28
+    },
+    "pieces-55": {
+     "right": 14,
+     "likely": [
+      10,
+      19
+     ],
+     "spacing_right": 14
+    },
+    "three-45": {
+     "right": 1,
+     "likely": [
+      0,
+      4
+     ],
+     "spacing_right": 2
+    },
+    "three-55": {
+     "right": 1,
+     "likely": [
+      0,
+      4
+     ],
+     "spacing_right": 2
+    }
+   },
+   "side_error_deg": [
+    0.28,
+    0.28
+   ],
+   "updown_error_deg": [
+    0.06,
+    0.06
+   ],
+   "fish_over_background_dB": [
+    40.3,
+    30.3
+   ],
+   "empty_water_loudest_over_background_dB": 14.3
+  },
+  "near": {
+   "practice": 80,
+   "exam": 120,
+   "simple": {
+    "alarm_level": 8.23,
+    "false_pairs_pct": 3.1,
+    "plain-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "plain-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "pieces-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "pieces-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    }
+   },
+   "fit": {
+    "alarm_level": 5.0,
+    "false_pairs_pct": 3.1,
+    "plain-45": {
+     "right": 92,
+     "likely": [
+      86,
+      96
+     ],
+     "spacing_right": 92
+    },
+    "plain-55": {
+     "right": 80,
+     "likely": [
+      72,
+      86
+     ],
+     "spacing_right": 80
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 92
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 75
+    },
+    "pieces-45": {
+     "right": 92,
+     "likely": [
+      86,
+      96
+     ],
+     "spacing_right": 92
+    },
+    "pieces-55": {
+     "right": 80,
+     "likely": [
+      72,
+      86
+     ],
+     "spacing_right": 80
+    },
+    "three-45": {
+     "right": 7,
+     "likely": [
+      3,
+      13
+     ],
+     "spacing_right": 8
+    },
+    "three-55": {
+     "right": 6,
+     "likely": [
+      3,
+      12
+     ],
+     "spacing_right": 7
+    }
+   },
+   "side_error_deg": [
+    0.2,
+    0.22
+   ],
+   "updown_error_deg": [
+    0.04,
+    0.04
+   ],
+   "fish_over_background_dB": [
+    32.7,
+    22.8
+   ],
+   "empty_water_loudest_over_background_dB": 12.1
+  }
+ },
+ "final3_curved_sunflower_broad": {
+  "far": {
+   "practice": 80,
+   "exam": 200,
+   "simple": {
+    "alarm_level": 3.0,
+    "false_pairs_pct": 0.2,
+    "plain-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "plain-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "pieces-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "pieces-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    }
+   },
+   "fit": {
+    "alarm_level": 11.33,
+    "false_pairs_pct": 2.8,
+    "plain-45": {
+     "right": 56,
+     "likely": [
+      49,
+      62
+     ],
+     "spacing_right": 56
+    },
+    "plain-55": {
+     "right": 30,
+     "likely": [
+      25,
+      37
+     ],
+     "spacing_right": 30
+    },
+    "speed-45": {
+     "right": 11,
+     "likely": [
+      7,
+      16
+     ],
+     "spacing_right": 12
+    },
+    "speed-55": {
+     "right": 6,
+     "likely": [
+      3,
+      10
+     ],
+     "spacing_right": 9
+    },
+    "pieces-45": {
+     "right": 51,
+     "likely": [
+      44,
+      58
+     ],
+     "spacing_right": 51
+    },
+    "pieces-55": {
+     "right": 38,
+     "likely": [
+      31,
+      44
+     ],
+     "spacing_right": 38
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 2
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 2
+    }
+   },
+   "side_error_deg": [
+    0.18,
+    0.18
+   ],
+   "updown_error_deg": [
+    0.04,
+    0.04
+   ],
+   "fish_over_background_dB": [
+    38.1,
+    28.1
+   ],
+   "empty_water_loudest_over_background_dB": 14.5
+  },
+  "near": {
+   "practice": 80,
+   "exam": 120,
+   "simple": {
+    "alarm_level": 9.0,
+    "false_pairs_pct": 3.3,
+    "plain-45": {
+     "right": 3,
+     "likely": [
+      1,
+      8
+     ],
+     "spacing_right": 3
+    },
+    "plain-55": {
+     "right": 3,
+     "likely": [
+      1,
+      8
+     ],
+     "spacing_right": 3
+    },
+    "speed-45": {
+     "right": 1,
+     "likely": [
+      0,
+      5
+     ],
+     "spacing_right": 1
+    },
+    "speed-55": {
+     "right": 2,
+     "likely": [
+      0,
+      6
+     ],
+     "spacing_right": 2
+    },
+    "pieces-45": {
+     "right": 3,
+     "likely": [
+      1,
+      8
+     ],
+     "spacing_right": 3
+    },
+    "pieces-55": {
+     "right": 2,
+     "likely": [
+      1,
+      7
+     ],
+     "spacing_right": 2
+    },
+    "three-45": {
+     "right": 1,
+     "likely": [
+      0,
+      5
+     ],
+     "spacing_right": 2
+    },
+    "three-55": {
+     "right": 2,
+     "likely": [
+      0,
+      6
+     ],
+     "spacing_right": 2
+    }
+   },
+   "fit": {
+    "alarm_level": 4.85,
+    "false_pairs_pct": 1.7,
+    "plain-45": {
+     "right": 99,
+     "likely": [
+      95,
+      100
+     ],
+     "spacing_right": 99
+    },
+    "plain-55": {
+     "right": 93,
+     "likely": [
+      87,
+      97
+     ],
+     "spacing_right": 93
+    },
+    "speed-45": {
+     "right": 62,
+     "likely": [
+      54,
+      71
+     ],
+     "spacing_right": 98
+    },
+    "speed-55": {
+     "right": 56,
+     "likely": [
+      47,
+      64
+     ],
+     "spacing_right": 85
+    },
+    "pieces-45": {
+     "right": 99,
+     "likely": [
+      95,
+      100
+     ],
+     "spacing_right": 99
+    },
+    "pieces-55": {
+     "right": 92,
+     "likely": [
+      86,
+      96
+     ],
+     "spacing_right": 92
+    },
+    "three-45": {
+     "right": 4,
+     "likely": [
+      2,
+      9
+     ],
+     "spacing_right": 4
+    },
+    "three-55": {
+     "right": 3,
+     "likely": [
+      1,
+      8
+     ],
+     "spacing_right": 3
+    }
+   },
+   "side_error_deg": [
+    0.1,
+    0.1
+   ],
+   "updown_error_deg": [
+    0.04,
+    0.05
+   ],
+   "fish_over_background_dB": [
+    32.6,
+    22.7
+   ],
+   "empty_water_loudest_over_background_dB": 12.1
+  }
+ },
+ "lvs34_separate@aim45": {
+  "far": {
+   "practice": 80,
+   "exam": 120,
+   "simple": {
+    "alarm_level": 12.89,
+    "false_pairs_pct": 1.4,
+    "plain-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "plain-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "pieces-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "pieces-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    }
+   },
+   "fit": {
+    "alarm_level": 8.43,
+    "false_pairs_pct": 3.6,
+    "plain-45": {
+     "right": 99,
+     "likely": [
+      95,
+      100
+     ],
+     "spacing_right": 99
+    },
+    "plain-55": {
+     "right": 93,
+     "likely": [
+      87,
+      97
+     ],
+     "spacing_right": 93
+    },
+    "speed-45": {
+     "right": 11,
+     "likely": [
+      6,
+      18
+     ],
+     "spacing_right": 11
+    },
+    "speed-55": {
+     "right": 8,
+     "likely": [
+      5,
+      15
+     ],
+     "spacing_right": 8
+    },
+    "pieces-45": {
+     "right": 99,
+     "likely": [
+      95,
+      100
+     ],
+     "spacing_right": 99
+    },
+    "pieces-55": {
+     "right": 93,
+     "likely": [
+      87,
+      97
+     ],
+     "spacing_right": 93
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 1
+    }
+   },
+   "side_error_deg": [
+    0.14,
+    0.15
+   ],
+   "updown_error_deg": [
+    0.03,
+    0.03
+   ],
+   "fish_over_background_dB": [
+    43.5,
+    33.5
+   ],
+   "empty_water_loudest_over_background_dB": 15.3
+  }
+ },
+ "lvs34_separate": {
+  "far": {
+   "practice": 80,
+   "exam": 200,
+   "simple": {
+    "alarm_level": 3.0,
+    "false_pairs_pct": 0.2,
+    "plain-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "plain-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "pieces-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "pieces-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    }
+   },
+   "fit": {
+    "alarm_level": 10.11,
+    "false_pairs_pct": 1.8,
+    "plain-45": {
+     "right": 90,
+     "likely": [
+      85,
+      93
+     ],
+     "spacing_right": 90
+    },
+    "plain-55": {
+     "right": 72,
+     "likely": [
+      66,
+      78
+     ],
+     "spacing_right": 72
+    },
+    "speed-45": {
+     "right": 1,
+     "likely": [
+      0,
+      4
+     ],
+     "spacing_right": 14
+    },
+    "speed-55": {
+     "right": 2,
+     "likely": [
+      1,
+      5
+     ],
+     "spacing_right": 11
+    },
+    "pieces-45": {
+     "right": 90,
+     "likely": [
+      85,
+      93
+     ],
+     "spacing_right": 90
+    },
+    "pieces-55": {
+     "right": 76,
+     "likely": [
+      70,
+      81
+     ],
+     "spacing_right": 76
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    }
+   },
+   "side_error_deg": [
+    0.25,
+    0.26
+   ],
+   "updown_error_deg": [
+    0.04,
+    0.04
+   ],
+   "fish_over_background_dB": [
+    38.6,
+    28.5
+   ],
+   "empty_water_loudest_over_background_dB": 15.3
+  },
+  "near": {
+   "practice": 80,
+   "exam": 120,
+   "simple": {
+    "alarm_level": 10.86,
+    "false_pairs_pct": 1.9,
+    "plain-45": {
+     "right": 17,
+     "likely": [
+      11,
+      24
+     ],
+     "spacing_right": 17
+    },
+    "plain-55": {
+     "right": 18,
+     "likely": [
+      12,
+      25
+     ],
+     "spacing_right": 18
+    },
+    "speed-45": {
+     "right": 17,
+     "likely": [
+      11,
+      24
+     ],
+     "spacing_right": 17
+    },
+    "speed-55": {
+     "right": 18,
+     "likely": [
+      12,
+      25
+     ],
+     "spacing_right": 18
+    },
+    "pieces-45": {
+     "right": 17,
+     "likely": [
+      11,
+      24
+     ],
+     "spacing_right": 17
+    },
+    "pieces-55": {
+     "right": 19,
+     "likely": [
+      13,
+      27
+     ],
+     "spacing_right": 19
+    },
+    "three-45": {
+     "right": 12,
+     "likely": [
+      7,
+      19
+     ],
+     "spacing_right": 12
+    },
+    "three-55": {
+     "right": 12,
+     "likely": [
+      8,
+      20
+     ],
+     "spacing_right": 13
+    }
+   },
+   "fit": {
+    "alarm_level": 3.13,
+    "false_pairs_pct": 1.9,
+    "plain-45": {
+     "right": 100,
+     "likely": [
+      97,
+      100
+     ],
+     "spacing_right": 100
+    },
+    "plain-55": {
+     "right": 100,
+     "likely": [
+      97,
+      100
+     ],
+     "spacing_right": 100
+    },
+    "speed-45": {
+     "right": 60,
+     "likely": [
+      51,
+      68
+     ],
+     "spacing_right": 64
+    },
+    "speed-55": {
+     "right": 58,
+     "likely": [
+      49,
+      66
+     ],
+     "spacing_right": 62
+    },
+    "pieces-45": {
+     "right": 100,
+     "likely": [
+      97,
+      100
+     ],
+     "spacing_right": 100
+    },
+    "pieces-55": {
+     "right": 100,
+     "likely": [
+      97,
+      100
+     ],
+     "spacing_right": 100
+    },
+    "three-45": {
+     "right": 21,
+     "likely": [
+      15,
+      29
+     ],
+     "spacing_right": 21
+    },
+    "three-55": {
+     "right": 22,
+     "likely": [
+      15,
+      30
+     ],
+     "spacing_right": 22
+    }
+   },
+   "side_error_deg": [
+    0.17,
+    0.17
+   ],
+   "updown_error_deg": [
+    0.03,
+    0.03
+   ],
+   "fish_over_background_dB": [
+    48.3,
+    38.3
+   ],
+   "empty_water_loudest_over_background_dB": 12.5
+  }
+ },
+ "lvs34_wired@aim45": {
+  "far": {
+   "practice": 80,
+   "exam": 120,
+   "simple": {
+    "alarm_level": 5.88,
+    "false_pairs_pct": 1.4,
+    "plain-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "plain-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "pieces-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "pieces-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    }
+   },
+   "fit": {
+    "alarm_level": 10.5,
+    "false_pairs_pct": 0.3,
+    "plain-45": {
+     "right": 29,
+     "likely": [
+      22,
+      38
+     ],
+     "spacing_right": 29
+    },
+    "plain-55": {
+     "right": 21,
+     "likely": [
+      15,
+      29
+     ],
+     "spacing_right": 21
+    },
+    "speed-45": {
+     "right": 18,
+     "likely": [
+      12,
+      25
+     ],
+     "spacing_right": 31
+    },
+    "speed-55": {
+     "right": 12,
+     "likely": [
+      7,
+      19
+     ],
+     "spacing_right": 20
+    },
+    "pieces-45": {
+     "right": 29,
+     "likely": [
+      22,
+      38
+     ],
+     "spacing_right": 29
+    },
+    "pieces-55": {
+     "right": 21,
+     "likely": [
+      15,
+      29
+     ],
+     "spacing_right": 21
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      3
+     ],
+     "spacing_right": 0
+    }
+   },
+   "side_error_deg": [
+    2.6,
+    2.6
+   ],
+   "updown_error_deg": [
+    0.04,
+    0.05
+   ],
+   "fish_over_background_dB": [
+    40.2,
+    30.7
+   ],
+   "empty_water_loudest_over_background_dB": 10.3
+  }
+ },
+ "lvs34_wired": {
+  "far": {
+   "practice": 80,
+   "exam": 200,
+   "simple": {
+    "alarm_level": 4.01,
+    "false_pairs_pct": 2.5,
+    "plain-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "plain-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "speed-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "speed-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "pieces-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "pieces-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 0
+    }
+   },
+   "fit": {
+    "alarm_level": 7.62,
+    "false_pairs_pct": 2.2,
+    "plain-45": {
+     "right": 42,
+     "likely": [
+      36,
+      49
+     ],
+     "spacing_right": 42
+    },
+    "plain-55": {
+     "right": 34,
+     "likely": [
+      28,
+      41
+     ],
+     "spacing_right": 34
+    },
+    "speed-45": {
+     "right": 28,
+     "likely": [
+      22,
+      34
+     ],
+     "spacing_right": 44
+    },
+    "speed-55": {
+     "right": 20,
+     "likely": [
+      15,
+      27
+     ],
+     "spacing_right": 34
+    },
+    "pieces-45": {
+     "right": 42,
+     "likely": [
+      35,
+      48
+     ],
+     "spacing_right": 42
+    },
+    "pieces-55": {
+     "right": 34,
+     "likely": [
+      28,
+      41
+     ],
+     "spacing_right": 34
+    },
+    "three-45": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 2
+    },
+    "three-55": {
+     "right": 0,
+     "likely": [
+      0,
+      2
+     ],
+     "spacing_right": 2
+    }
+   },
+   "side_error_deg": [
+    2.77,
+    2.77
+   ],
+   "updown_error_deg": [
+    0.04,
+    0.05
+   ],
+   "fish_over_background_dB": [
+    40.6,
+    31.0
+   ],
+   "empty_water_loudest_over_background_dB": 10.3
+  },
+  "near": {
+   "practice": 80,
+   "exam": 200,
+   "simple": {
+    "alarm_level": 23.63,
+    "false_pairs_pct": 0.8,
+    "plain-45": {
+     "right": 51,
+     "likely": [
+      44,
+      58
+     ],
+     "spacing_right": 51
+    },
+    "plain-55": {
+     "right": 52,
+     "likely": [
+      45,
+      59
+     ],
+     "spacing_right": 52
+    },
+    "speed-45": {
+     "right": 40,
+     "likely": [
+      33,
+      47
+     ],
+     "spacing_right": 42
+    },
+    "speed-55": {
+     "right": 39,
+     "likely": [
+      33,
+      46
+     ],
+     "spacing_right": 42
+    },
+    "pieces-45": {
+     "right": 50,
+     "likely": [
+      44,
+      57
+     ],
+     "spacing_right": 50
+    },
+    "pieces-55": {
+     "right": 51,
+     "likely": [
+      44,
+      58
+     ],
+     "spacing_right": 51
+    },
+    "three-45": {
+     "right": 42,
+     "likely": [
+      36,
+      49
+     ],
+     "spacing_right": 46
+    },
+    "three-55": {
+     "right": 43,
+     "likely": [
+      36,
+      50
+     ],
+     "spacing_right": 46
+    }
+   },
+   "fit": {
+    "alarm_level": 3.0,
+    "false_pairs_pct": 0.7,
+    "plain-45": {
+     "right": 100,
+     "likely": [
+      98,
+      100
+     ],
+     "spacing_right": 100
+    },
+    "plain-55": {
+     "right": 100,
+     "likely": [
+      98,
+      100
+     ],
+     "spacing_right": 100
+    },
+    "speed-45": {
+     "right": 84,
+     "likely": [
+      78,
+      88
+     ],
+     "spacing_right": 95
+    },
+    "speed-55": {
+     "right": 86,
+     "likely": [
+      80,
+      90
+     ],
+     "spacing_right": 95
+    },
+    "pieces-45": {
+     "right": 100,
+     "likely": [
+      98,
+      100
+     ],
+     "spacing_right": 100
+    },
+    "pieces-55": {
+     "right": 100,
+     "likely": [
+      98,
+      100
+     ],
+     "spacing_right": 100
+    },
+    "three-45": {
+     "right": 28,
+     "likely": [
+      22,
+      34
+     ],
+     "spacing_right": 28
+    },
+    "three-55": {
+     "right": 29,
+     "likely": [
+      23,
+      36
+     ],
+     "spacing_right": 29
+    }
+   },
+   "side_error_deg": [
+    0.37,
+    0.66
+   ],
+   "updown_error_deg": [
+    0.03,
+    0.03
+   ],
+   "fish_over_background_dB": [
+    56.1,
+    46.2
+   ],
+   "empty_water_loudest_over_background_dB": 27.4
+  }
+ }
+}

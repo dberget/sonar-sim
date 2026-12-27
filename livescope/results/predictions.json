@@ -1,0 +1,164 @@
+{
+ "written": "2026-12-19 22:11:37",
+ "note": "Written before any real frame was measured. Nothing here is fitted to a picture.",
+ "checks": {
+  "pitch_mm": 0.936,
+  "xr_pitch_mm": 1.875,
+  "phase_45": {
+   "LVS34_at_band_edges_deg": [
+    10.4,
+    21.9
+   ],
+   "LVS62_at_band_edges_deg": [
+    10.3,
+    21.9
+   ]
+  },
+  "phase_60": {
+   "LVS34_at_band_edges_deg": [
+    13.9,
+    29.8
+   ],
+   "LVS62_at_band_edges_deg": [
+    13.8,
+    29.8
+   ]
+  },
+  "phase_90": {
+   "LVS34_at_band_edges_deg": [
+    21.1,
+    48.2
+   ],
+   "LVS62_at_band_edges_deg": [
+    21.0,
+    48.1
+   ]
+  },
+  "phase_120": {
+   "LVS34_at_band_edges_deg": [
+    28.6,
+    84.0
+   ],
+   "LVS62_at_band_edges_deg": [
+    28.6,
+    83.2
+   ]
+  },
+  "phase_180": {
+   "LVS34_at_band_edges_deg": [
+    46.0,
+    null
+   ],
+   "LVS62_at_band_edges_deg": [
+    45.9,
+    null
+   ]
+  },
+  "band_needed_for_22.5_to_45_kHz": [
+   559,
+   1033
+  ],
+  "second_lobe_enters_above_kHz": 1186,
+  "stack_height_mm": {
+   "LVS34": [
+    55.9,
+    "housing 77.5"
+   ],
+   "LVS62": [
+    68.9,
+    "housing 101"
+   ]
+  },
+  "beam_across_deg": {
+   "559": 28.9,
+   "800": 20.1,
+   "1033": 15.5
+  },
+  "lines_needed": {
+   "frequency_steered": "4 phases x 3 arrays = 12, or 6 balanced pairs",
+   "fully_phased": "468",
+   "stated_connector_pins": 21
+  }
+ },
+ "width_deg_by_angle_off_array": {
+  "22.5": [
+   0.54,
+   0.39,
+   0.51
+  ],
+  "25.0": [
+   0.61,
+   0.44,
+   0.57
+  ],
+  "27.5": [
+   0.68,
+   0.49,
+   0.64
+  ],
+  "30.0": [
+   0.75,
+   0.54,
+   0.71
+  ],
+  "32.5": [
+   0.83,
+   0.6,
+   0.78
+  ],
+  "35.0": [
+   0.91,
+   0.65,
+   0.86
+  ],
+  "37.5": [
+   1.0,
+   0.72,
+   0.94
+  ],
+  "40.0": [
+   1.09,
+   0.78,
+   1.03
+  ],
+  "42.5": [
+   1.19,
+   0.86,
+   1.12
+  ],
+  "45.0": [
+   1.3,
+   0.94,
+   1.23
+  ]
+ },
+ "mean_width_deg_one_way_two_way_matched": [
+  0.89,
+  0.64,
+  0.84
+ ],
+ "LVS62_mean_width": [
+  1.44,
+  1.04,
+  1.36
+ ],
+ "published_separation_deg": {
+  "LVS34": 0.668,
+  "LVS62": 1.05
+ },
+ "ratio_LVS34_over_LVS62": {
+  "predicted": 0.615,
+  "published": 0.636,
+  "published_rounding_range": [
+   0.6,
+   0.674
+  ]
+ },
+ "picture_test": [
+  "Six 22.5 degree slices, seams at 0, 22.5 and 45 degrees either side of the fan middle.",
+  "In each slice blur across the beam grows 2.4 times from its inner edge to its outer edge, then snaps back to sharp at the next seam.",
+  "A fully phased array would instead change smoothly, with no snap back.",
+  "Closer than about 5 m the picture stays about as smeared as the array is long, because fixed wiring cannot focus."
+ ],
+ "sha256_of_the_above": "edb31e2321b95f617fadafc0701e1ca973de78bc9185174df597de8c74a5750b"
+}

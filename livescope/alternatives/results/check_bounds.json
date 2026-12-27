@@ -1,0 +1,30 @@
+{
+ "his tuned sunflower, small pieces, 0 degrees off": {
+  "updown": 0.72,
+  "leftright": 1.4,
+  "ghost": -23.77,
+  "haze": -35.13,
+  "strength": 65.79
+ },
+ "his tuned sunflower, small pieces, 45 degrees off": {
+  "updown": 1.04,
+  "leftright": 2.0,
+  "ghost": -22.33,
+  "haze": -35.88,
+  "strength": 62.1
+ },
+ "LVS34 pieces, all separate, 0 degrees off": {
+  "updown": 0.64,
+  "leftright": 2.2,
+  "ghost": -4.42,
+  "haze": -30.17,
+  "strength": 80.02
+ },
+ "LVS34 pieces, all separate, 45 degrees off": {
+  "updown": 0.8,
+  "leftright": 3.2,
+  "ghost": -4.59,
+  "haze": -29.17,
+  "strength": 77.28
+ }
+}

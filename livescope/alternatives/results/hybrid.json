@@ -1,0 +1,162 @@
+[
+ {
+  "family": "zigzag X, wired",
+  "q": {
+   "K": 2,
+   "wc": 1.5,
+   "span": 13.8,
+   "seed": 0
+  },
+  "score": -8.1,
+  "coverage": 70.85561497326202,
+  "gap": 1.5,
+  "updown": 0.92,
+  "leftright": 4.35,
+  "ghost": -0.25,
+  "worst_ghost": -0.02,
+  "haze": -23.86,
+  "strength": 60.7,
+  "lines": 12,
+  "pings": 2
+ },
+ {
+  "family": "zigzag X, wired",
+  "q": {
+   "K": 2,
+   "wc": 3.0,
+   "span": 13.8,
+   "seed": 0
+  },
+  "score": -4.28,
+  "coverage": 100.0,
+  "gap": 1.5,
+  "updown": 0.92,
+  "leftright": 4.89,
+  "ghost": -0.3,
+  "worst_ghost": -0.04,
+  "haze": -24.06,
+  "strength": 66.54,
+  "lines": 12,
+  "pings": 2
+ },
+ {
+  "family": "zigzag X, wired",
+  "q": {
+   "K": 3,
+   "wc": 1.5,
+   "span": 13.8,
+   "seed": 3
+  },
+  "score": -6.36,
+  "coverage": 70.85561497326202,
+  "gap": 1.5,
+  "updown": 0.79,
+  "leftright": 3.39,
+  "ghost": -4.5,
+  "worst_ghost": -0.83,
+  "haze": -29.5,
+  "strength": 61.64,
+  "lines": 36,
+  "pings": 2
+ },
+ {
+  "family": "zigzag X, wired",
+  "q": {
+   "K": 3,
+   "wc": 3.0,
+   "span": 13.8,
+   "seed": 3
+  },
+  "score": -3.19,
+  "coverage": 93.04812834224599,
+  "gap": 1.5,
+  "updown": 0.77,
+  "leftright": 3.59,
+  "ghost": -4.66,
+  "worst_ghost": -0.96,
+  "haze": -29.95,
+  "strength": 67.08,
+  "lines": 36,
+  "pings": 2
+ },
+ {
+  "family": "zigzag X, wired",
+  "q": {
+   "K": 5,
+   "wc": 1.5,
+   "span": 13.8,
+   "seed": 3
+  },
+  "score": -3.02,
+  "coverage": 91.0427807486631,
+  "gap": 1.5,
+  "updown": 0.72,
+  "leftright": 3.17,
+  "ghost": -9.55,
+  "worst_ghost": -6.14,
+  "haze": -32.22,
+  "strength": 62.1,
+  "lines": 60,
+  "pings": 2
+ },
+ {
+  "family": "zigzag X, wired",
+  "q": {
+   "K": 5,
+   "wc": 3.0,
+   "span": 13.8,
+   "seed": 0
+  },
+  "score": -1.16,
+  "coverage": 99.46524064171123,
+  "gap": 1.5,
+  "updown": 0.72,
+  "leftright": 3.46,
+  "ghost": -9.93,
+  "worst_ghost": -3.76,
+  "haze": -32.56,
+  "strength": 67.98,
+  "lines": 60,
+  "pings": 2
+ },
+ {
+  "family": "zigzag X, wired",
+  "q": {
+   "K": 6,
+   "wc": 1.5,
+   "span": 13.8,
+   "seed": 1
+  },
+  "score": -3.8,
+  "coverage": 84.35828877005348,
+  "gap": 1.5,
+  "updown": 0.81,
+  "leftright": 3.73,
+  "ghost": -10.64,
+  "worst_ghost": -6.29,
+  "haze": -32.47,
+  "strength": 61.91,
+  "lines": 36,
+  "pings": 2
+ },
+ {
+  "family": "zigzag X, wired",
+  "q": {
+   "K": 6,
+   "wc": 3.0,
+   "span": 13.8,
+   "seed": 1
+  },
+  "score": -1.6,
+  "coverage": 97.45989304812835,
+  "gap": 1.5,
+  "updown": 0.82,
+  "leftright": 4.11,
+  "ghost": -10.6,
+  "worst_ghost": -5.17,
+  "haze": -32.65,
+  "strength": 67.79,
+  "lines": 36,
+  "pings": 2
+ }
+]

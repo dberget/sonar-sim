@@ -1,0 +1,61 @@
+{
+ "old": {
+  "fitted_on_practice": {
+   "aim_deg": 62.5,
+   "mud_depth_m": 0.0,
+   "span_dB": 80,
+   "distance_gain": 30,
+   "offset_dB": -146.2
+  },
+  "held_out": {
+   "water_side_blur_error_pct": 27.4,
+   "mud_side_blur_error_pct": 19.0,
+   "angles_compared": 50,
+   "sawtooth_corr": -0.0,
+   "blur_error_pct": 18.0,
+   "blur_bias_pct": -8.1,
+   "smear_map_corr": 0.91,
+   "smear_map_rms_level": 0.088,
+   "ripple_corr": 0.31
+  },
+  "water_side": [
+   1.86,
+   1.54,
+   1.57,
+   1.5,
+   1.45,
+   1.41,
+   1.38,
+   1.38,
+   1.35,
+   1.32,
+   1.28,
+   1.27,
+   1.5,
+   1.28,
+   1.2,
+   1.21,
+   1.22,
+   1.16,
+   1.44,
+   1.33,
+   1.46,
+   1.36,
+   1.37,
+   1.84,
+   1.48
+  ]
+ },
+ "ceiling": {
+  "held_out": {
+   "water_side_blur_error_pct": 12.4,
+   "mud_side_blur_error_pct": 9.6,
+   "sawtooth_corr": 0.37,
+   "blur_error_pct": 3.2,
+   "blur_bias_pct": -1.6,
+   "smear_map_corr": 0.985,
+   "smear_map_rms_level": 0.031,
+   "ripple_corr": 0.9
+  }
+ }
+}

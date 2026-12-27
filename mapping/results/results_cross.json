@@ -1,0 +1,266 @@
+{
+ "no surface bounce (what ChatGPT simulated) | mine: 6 close together (8 mm)": {
+  "delay beams": {
+   "covered_pct": 37,
+   "err_cm": 2,
+   "err_near_cm": 1,
+   "err_far_cm": 4,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 9
+  },
+  "adaptive": {
+   "covered_pct": 37,
+   "err_cm": 3,
+   "err_near_cm": 2,
+   "err_far_cm": 4,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 10
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 10,
+   "err_near_cm": 3,
+   "err_far_cm": 16,
+   "err_on_structure_cm": 68,
+   "worst10_cm": 53
+  }
+ },
+ "no surface bounce (what ChatGPT simulated) | ChatGPT: 6 spread over 40 mm": {
+  "delay beams": {
+   "covered_pct": 37,
+   "err_cm": 2,
+   "err_near_cm": 1,
+   "err_far_cm": 2,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 5
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 10,
+   "err_near_cm": 3,
+   "err_far_cm": 16,
+   "err_on_structure_cm": 68,
+   "worst10_cm": 53
+  }
+ },
+ "no surface bounce (what ChatGPT simulated) | ChatGPT: 12 spread over 120 mm": {
+  "delay beams": {
+   "covered_pct": 37,
+   "err_cm": 2,
+   "err_near_cm": 2,
+   "err_far_cm": 3,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 6
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 10,
+   "err_near_cm": 3,
+   "err_far_cm": 16,
+   "err_on_structure_cm": 68,
+   "worst10_cm": 53
+  }
+ },
+ "no surface bounce (what ChatGPT simulated) | survey-style: 10 close together (15 mm)": {
+  "delay beams": {
+   "covered_pct": 37,
+   "err_cm": 2,
+   "err_near_cm": 1,
+   "err_far_cm": 3,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 6
+  },
+  "adaptive": {
+   "covered_pct": 38,
+   "err_cm": 3,
+   "err_near_cm": 2,
+   "err_far_cm": 4,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 8
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 10,
+   "err_near_cm": 3,
+   "err_far_cm": 16,
+   "err_on_structure_cm": 68,
+   "worst10_cm": 53
+  }
+ },
+ "glassy mirror surface | mine: 6 close together (8 mm)": {
+  "delay beams": {
+   "covered_pct": 37,
+   "err_cm": 5,
+   "err_near_cm": 1,
+   "err_far_cm": 21,
+   "err_on_structure_cm": 8,
+   "worst10_cm": 52
+  },
+  "adaptive": {
+   "covered_pct": 37,
+   "err_cm": 3,
+   "err_near_cm": 2,
+   "err_far_cm": 5,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 15
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 10,
+   "err_near_cm": 3,
+   "err_far_cm": 16,
+   "err_on_structure_cm": 68,
+   "worst10_cm": 53
+  }
+ },
+ "glassy mirror surface | ChatGPT: 6 spread over 40 mm": {
+  "delay beams": {
+   "covered_pct": 37,
+   "err_cm": 2,
+   "err_near_cm": 1,
+   "err_far_cm": 3,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 7
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 10,
+   "err_near_cm": 3,
+   "err_far_cm": 16,
+   "err_on_structure_cm": 68,
+   "worst10_cm": 53
+  }
+ },
+ "glassy mirror surface | ChatGPT: 12 spread over 120 mm": {
+  "delay beams": {
+   "covered_pct": 37,
+   "err_cm": 2,
+   "err_near_cm": 1,
+   "err_far_cm": 2,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 5
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 10,
+   "err_near_cm": 3,
+   "err_far_cm": 16,
+   "err_on_structure_cm": 68,
+   "worst10_cm": 53
+  }
+ },
+ "glassy mirror surface | survey-style: 10 close together (15 mm)": {
+  "delay beams": {
+   "covered_pct": 37,
+   "err_cm": 2,
+   "err_near_cm": 1,
+   "err_far_cm": 6,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 14
+  },
+  "adaptive": {
+   "covered_pct": 38,
+   "err_cm": 3,
+   "err_near_cm": 2,
+   "err_far_cm": 4,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 8
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 10,
+   "err_near_cm": 3,
+   "err_far_cm": 16,
+   "err_on_structure_cm": 68,
+   "worst10_cm": 53
+  }
+ },
+ "glassy mirror, upward sound blocked 15 dB | mine: 6 close together (8 mm)": {
+  "delay beams": {
+   "covered_pct": 37,
+   "err_cm": 2,
+   "err_near_cm": 1,
+   "err_far_cm": 4,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 9
+  },
+  "adaptive": {
+   "covered_pct": 37,
+   "err_cm": 3,
+   "err_near_cm": 2,
+   "err_far_cm": 4,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 10
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 10,
+   "err_near_cm": 3,
+   "err_far_cm": 16,
+   "err_on_structure_cm": 68,
+   "worst10_cm": 53
+  }
+ },
+ "glassy mirror, upward sound blocked 15 dB | ChatGPT: 6 spread over 40 mm": {
+  "delay beams": {
+   "covered_pct": 37,
+   "err_cm": 2,
+   "err_near_cm": 1,
+   "err_far_cm": 2,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 5
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 10,
+   "err_near_cm": 3,
+   "err_far_cm": 16,
+   "err_on_structure_cm": 68,
+   "worst10_cm": 53
+  }
+ },
+ "glassy mirror, upward sound blocked 15 dB | ChatGPT: 12 spread over 120 mm": {
+  "delay beams": {
+   "covered_pct": 37,
+   "err_cm": 2,
+   "err_near_cm": 2,
+   "err_far_cm": 3,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 6
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 10,
+   "err_near_cm": 3,
+   "err_far_cm": 16,
+   "err_on_structure_cm": 68,
+   "worst10_cm": 53
+  }
+ },
+ "glassy mirror, upward sound blocked 15 dB | survey-style: 10 close together (15 mm)": {
+  "delay beams": {
+   "covered_pct": 37,
+   "err_cm": 2,
+   "err_near_cm": 1,
+   "err_far_cm": 3,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 6
+  },
+  "adaptive": {
+   "covered_pct": 38,
+   "err_cm": 3,
+   "err_near_cm": 2,
+   "err_far_cm": 4,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 8
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 10,
+   "err_near_cm": 3,
+   "err_far_cm": 16,
+   "err_on_structure_cm": 68,
+   "worst10_cm": 53
+  }
+ }
+}

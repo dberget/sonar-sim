@@ -1,0 +1,152 @@
+{
+ "perfect receivers": {
+  "3 receivers, phase": {
+   "covered_pct": 87,
+   "err_cm": 5,
+   "err_near_cm": 3,
+   "err_far_cm": 11,
+   "err_on_structure_cm": 6,
+   "worst10_cm": 23
+  },
+  "4 receivers, plain": {
+   "covered_pct": 94,
+   "err_cm": 5,
+   "err_near_cm": 2,
+   "err_far_cm": 15,
+   "err_on_structure_cm": 6,
+   "worst10_cm": 41
+  },
+  "4 receivers, adaptive": {
+   "covered_pct": 94,
+   "err_cm": 5,
+   "err_near_cm": 2,
+   "err_far_cm": 11,
+   "err_on_structure_cm": 5,
+   "worst10_cm": 31
+  },
+  "6 receivers, plain": {
+   "covered_pct": 94,
+   "err_cm": 4,
+   "err_near_cm": 2,
+   "err_far_cm": 7,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 16
+  },
+  "6 receivers, adaptive": {
+   "covered_pct": 95,
+   "err_cm": 4,
+   "err_near_cm": 2,
+   "err_far_cm": 7,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 14
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 12,
+   "err_near_cm": 6,
+   "err_far_cm": 17,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 53
+  }
+ },
+ "typical mismatch (1 dB, 10 deg)": {
+  "3 receivers, phase": {
+   "covered_pct": 87,
+   "err_cm": 12,
+   "err_near_cm": 9,
+   "err_far_cm": 17,
+   "err_on_structure_cm": 17,
+   "worst10_cm": 38
+  },
+  "4 receivers, plain": {
+   "covered_pct": 95,
+   "err_cm": 22,
+   "err_near_cm": 15,
+   "err_far_cm": 36,
+   "err_on_structure_cm": 25,
+   "worst10_cm": 59
+  },
+  "4 receivers, adaptive": {
+   "covered_pct": 95,
+   "err_cm": 23,
+   "err_near_cm": 14,
+   "err_far_cm": 38,
+   "err_on_structure_cm": 23,
+   "worst10_cm": 62
+  },
+  "6 receivers, plain": {
+   "covered_pct": 95,
+   "err_cm": 8,
+   "err_near_cm": 5,
+   "err_far_cm": 12,
+   "err_on_structure_cm": 9,
+   "worst10_cm": 41
+  },
+  "6 receivers, adaptive": {
+   "covered_pct": 95,
+   "err_cm": 8,
+   "err_near_cm": 6,
+   "err_far_cm": 11,
+   "err_on_structure_cm": 10,
+   "worst10_cm": 42
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 12,
+   "err_near_cm": 6,
+   "err_far_cm": 17,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 53
+  }
+ },
+ "bad mismatch (2 dB, 25 deg)": {
+  "3 receivers, phase": {
+   "covered_pct": 86,
+   "err_cm": 30,
+   "err_near_cm": 21,
+   "err_far_cm": 47,
+   "err_on_structure_cm": 40,
+   "worst10_cm": 84
+  },
+  "4 receivers, plain": {
+   "covered_pct": 95,
+   "err_cm": 60,
+   "err_near_cm": 37,
+   "err_far_cm": 94,
+   "err_on_structure_cm": 67,
+   "worst10_cm": 140
+  },
+  "4 receivers, adaptive": {
+   "covered_pct": 95,
+   "err_cm": 62,
+   "err_near_cm": 34,
+   "err_far_cm": 100,
+   "err_on_structure_cm": 61,
+   "worst10_cm": 145
+  },
+  "6 receivers, plain": {
+   "covered_pct": 94,
+   "err_cm": 21,
+   "err_near_cm": 13,
+   "err_far_cm": 29,
+   "err_on_structure_cm": 19,
+   "worst10_cm": 83
+  },
+  "6 receivers, adaptive": {
+   "covered_pct": 94,
+   "err_cm": 21,
+   "err_near_cm": 15,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 21,
+   "worst10_cm": 91
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 12,
+   "err_near_cm": 6,
+   "err_far_cm": 17,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 53
+  }
+ }
+}

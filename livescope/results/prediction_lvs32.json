@@ -1,0 +1,25 @@
+{
+ "written": "2026-12-19 22:58:07",
+ "definition": "Separation is defined here first: the mean, over a slice (22.5 to 45 degrees off an array, every 2.5), of the -3 dB width after the matched filter, at 100 ft. It is the same figure the locked predictions.json used.",
+ "blind": false,
+ "array_length_mm": 89.8,
+ "LVS34": {
+  "width_deg": 0.837,
+  "inches": 17.5,
+  "published": 14
+ },
+ "LVS32": {
+  "width_deg": 1.362,
+  "inches": 28.5,
+  "published": 22
+ },
+ "ratio": {
+  "predicted": 1.627,
+  "published": 1.571,
+  "rounding_range": [
+   1.483,
+   1.667
+  ]
+ },
+ "LVS32_scaled_from_the_published_14_inches": 22.8
+}

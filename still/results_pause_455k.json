@@ -1,0 +1,212 @@
+{
+ "calm: 0.2 mm sway, weeds still": {
+  "phase, 1.5 s background": {
+   "false, threshold set in calm water": 4.5,
+   "false, threshold set here": 4.5,
+   "-45 dB fish, truly motionless": 100.0,
+   "-55 dB fish, truly motionless": 77.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 100.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 100.0
+  },
+  "phase, 30 s background": {
+   "false, threshold set in calm water": 3.5,
+   "false, threshold set here": 3.5,
+   "-45 dB fish, truly motionless": 100.0,
+   "-55 dB fish, truly motionless": 100.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 100.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 100.0
+  },
+  "phase, 30 s, frozen where a target sits": {
+   "false, threshold set in calm water": 3.5,
+   "false, threshold set here": 3.5,
+   "-45 dB fish, truly motionless": 100.0,
+   "-55 dB fish, truly motionless": 100.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 100.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 100.0
+  },
+  "phase, learned flicker per direction": {
+   "false, threshold set in calm water": 0.0,
+   "false, threshold set here": 0.0,
+   "-45 dB fish, truly motionless": 95.0,
+   "-55 dB fish, truly motionless": 95.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 95.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 95.0
+  },
+  "picture minus average picture (30 s, frozen)": {
+   "false, threshold set in calm water": 1.2,
+   "false, threshold set here": 1.2,
+   "-45 dB fish, truly motionless": 100.0,
+   "-55 dB fish, truly motionless": 100.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 100.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 100.0
+  }
+ },
+ "1 mm sway + 0.2 deg twist, weeds still": {
+  "phase, 1.5 s background": {
+   "false, threshold set in calm water": 99.8,
+   "false, threshold set here": 1.8,
+   "-45 dB fish, truly motionless": 40.0,
+   "-55 dB fish, truly motionless": 1.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 97.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 0.0
+  },
+  "phase, 30 s background": {
+   "false, threshold set in calm water": 100.0,
+   "false, threshold set here": 1.0,
+   "-45 dB fish, truly motionless": 100.0,
+   "-55 dB fish, truly motionless": 1.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 100.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 1.0
+  },
+  "phase, 30 s, frozen where a target sits": {
+   "false, threshold set in calm water": 100.0,
+   "false, threshold set here": 0.8,
+   "-45 dB fish, truly motionless": 100.0,
+   "-55 dB fish, truly motionless": 1.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 100.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 1.0
+  },
+  "phase, learned flicker per direction": {
+   "false, threshold set in calm water": 3.2,
+   "false, threshold set here": 0.0,
+   "-45 dB fish, truly motionless": 93.0,
+   "-55 dB fish, truly motionless": 87.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 94.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 88.0
+  },
+  "picture minus average picture (30 s, frozen)": {
+   "false, threshold set in calm water": 100.0,
+   "false, threshold set here": 1.0,
+   "-45 dB fish, truly motionless": 98.0,
+   "-55 dB fish, truly motionless": 5.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 99.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 5.0
+  }
+ },
+ "0.2 mm sway, weeds wave 2 mm": {
+  "phase, 1.5 s background": {
+   "false, threshold set in calm water": 100.0,
+   "false, threshold set here": 0.0,
+   "-45 dB fish, truly motionless": 12.0,
+   "-55 dB fish, truly motionless": 0.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 27.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 0.0
+  },
+  "phase, 30 s background": {
+   "false, threshold set in calm water": 100.0,
+   "false, threshold set here": 0.0,
+   "-45 dB fish, truly motionless": 99.0,
+   "-55 dB fish, truly motionless": 0.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 98.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 1.0
+  },
+  "phase, 30 s, frozen where a target sits": {
+   "false, threshold set in calm water": 100.0,
+   "false, threshold set here": 0.0,
+   "-45 dB fish, truly motionless": 99.0,
+   "-55 dB fish, truly motionless": 0.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 100.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 1.0
+  },
+  "phase, learned flicker per direction": {
+   "false, threshold set in calm water": 0.0,
+   "false, threshold set here": 0.5,
+   "-45 dB fish, truly motionless": 80.0,
+   "-55 dB fish, truly motionless": 8.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 80.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 9.0
+  },
+  "picture minus average picture (30 s, frozen)": {
+   "false, threshold set in calm water": 100.0,
+   "false, threshold set here": 0.0,
+   "-45 dB fish, truly motionless": 99.0,
+   "-55 dB fish, truly motionless": 2.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 99.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 2.0
+  }
+ },
+ "0.2 mm sway, weeds wave 10 mm": {
+  "phase, 1.5 s background": {
+   "false, threshold set in calm water": 100.0,
+   "false, threshold set here": 0.0,
+   "-45 dB fish, truly motionless": 21.0,
+   "-55 dB fish, truly motionless": 0.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 51.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 0.0
+  },
+  "phase, 30 s background": {
+   "false, threshold set in calm water": 100.0,
+   "false, threshold set here": 0.0,
+   "-45 dB fish, truly motionless": 100.0,
+   "-55 dB fish, truly motionless": 0.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 100.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 0.0
+  },
+  "phase, 30 s, frozen where a target sits": {
+   "false, threshold set in calm water": 100.0,
+   "false, threshold set here": 0.0,
+   "-45 dB fish, truly motionless": 100.0,
+   "-55 dB fish, truly motionless": 0.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 100.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 0.0
+  },
+  "phase, learned flicker per direction": {
+   "false, threshold set in calm water": 0.0,
+   "false, threshold set here": 0.0,
+   "-45 dB fish, truly motionless": 100.0,
+   "-55 dB fish, truly motionless": 16.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 100.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 12.0
+  },
+  "picture minus average picture (30 s, frozen)": {
+   "false, threshold set in calm water": 100.0,
+   "false, threshold set here": 0.0,
+   "-45 dB fish, truly motionless": 100.0,
+   "-55 dB fish, truly motionless": 5.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 100.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 2.0
+  }
+ },
+ "everything: 1 mm, 0.2 deg, weeds 10 mm": {
+  "phase, 1.5 s background": {
+   "false, threshold set in calm water": 100.0,
+   "false, threshold set here": 0.0,
+   "-45 dB fish, truly motionless": 22.0,
+   "-55 dB fish, truly motionless": 0.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 50.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 0.0
+  },
+  "phase, 30 s background": {
+   "false, threshold set in calm water": 100.0,
+   "false, threshold set here": 0.0,
+   "-45 dB fish, truly motionless": 100.0,
+   "-55 dB fish, truly motionless": 0.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 100.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 0.0
+  },
+  "phase, 30 s, frozen where a target sits": {
+   "false, threshold set in calm water": 100.0,
+   "false, threshold set here": 0.0,
+   "-45 dB fish, truly motionless": 100.0,
+   "-55 dB fish, truly motionless": 0.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 100.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 0.0
+  },
+  "phase, learned flicker per direction": {
+   "false, threshold set in calm water": 0.0,
+   "false, threshold set here": 0.2,
+   "-45 dB fish, truly motionless": 100.0,
+   "-55 dB fish, truly motionless": 0.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 99.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 0.0
+  },
+  "picture minus average picture (30 s, frozen)": {
+   "false, threshold set in calm water": 100.0,
+   "false, threshold set here": 0.2,
+   "-45 dB fish, truly motionless": 100.0,
+   "-55 dB fish, truly motionless": 1.0,
+   "-45 dB fish, 0.3 mm gill/fin motion": 100.0,
+   "-55 dB fish, 0.3 mm gill/fin motion": 1.0
+  }
+ }
+}

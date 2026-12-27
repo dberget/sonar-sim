@@ -1,0 +1,338 @@
+{
+ "our plan (6 receivers) | 10.0 | good recorder | 1 flash": {
+  "found": 70,
+  "within_30cm": 62,
+  "farther": 75,
+  "gain": 2,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 10.0 | good recorder | 12 identical flashes": {
+  "found": 80,
+  "within_30cm": 75,
+  "farther": 83,
+  "gain": 2,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 10.0 | good recorder | loudness only": {
+  "found": 8,
+  "within_30cm": 12,
+  "farther": 6,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 10.0 | good recorder | pitch only": {
+  "found": 87,
+  "within_30cm": 79,
+  "farther": 92,
+  "gain": 2,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 10.0 | good recorder | angle only": {
+  "found": 78,
+  "within_30cm": 79,
+  "farther": 78,
+  "gain": 2,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 10.0 | good recorder | pitch + angle": {
+  "found": 83,
+  "within_30cm": 75,
+  "farther": 89,
+  "gain": 2,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 10.0 | good recorder | full HDR: loudness + pitch + angle": {
+  "found": 13,
+  "within_30cm": 17,
+  "farther": 11,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 10.0 | cheap recorder | 12 identical flashes": {
+  "found": 80,
+  "within_30cm": 75,
+  "farther": 83,
+  "gain": 2,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 10.0 | cheap recorder | loudness only": {
+  "found": 8,
+  "within_30cm": 12,
+  "farther": 6,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 10.0 | cheap recorder | full HDR: loudness + pitch + angle": {
+  "found": 13,
+  "within_30cm": 17,
+  "farther": 11,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 10.0 | good recorder | motion: fish drifting 1 cm a second": {
+  "found": 77,
+  "within_30cm": 79,
+  "farther": 75,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 10.0 | good recorder | motion: fish drifting 5 cm a second": {
+  "found": 75,
+  "within_30cm": 75,
+  "farther": 75,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 20.0 | good recorder | 1 flash": {
+  "found": 0,
+  "within_30cm": 0,
+  "farther": 0,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 20.0 | good recorder | 12 identical flashes": {
+  "found": 28,
+  "within_30cm": 14,
+  "farther": 36,
+  "gain": 2,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 20.0 | good recorder | loudness only": {
+  "found": 0,
+  "within_30cm": 0,
+  "farther": 0,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 20.0 | good recorder | pitch only": {
+  "found": 0,
+  "within_30cm": 0,
+  "farther": 0,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 20.0 | good recorder | angle only": {
+  "found": 3,
+  "within_30cm": 0,
+  "farther": 5,
+  "gain": 2,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 20.0 | good recorder | pitch + angle": {
+  "found": 0,
+  "within_30cm": 0,
+  "farther": 0,
+  "gain": 0,
+  "merge": "plain, steadiest"
+ },
+ "our plan (6 receivers) | 20.0 | good recorder | full HDR: loudness + pitch + angle": {
+  "found": 2,
+  "within_30cm": 5,
+  "farther": 0,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 20.0 | cheap recorder | 12 identical flashes": {
+  "found": 28,
+  "within_30cm": 14,
+  "farther": 36,
+  "gain": 2,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 20.0 | cheap recorder | loudness only": {
+  "found": 0,
+  "within_30cm": 0,
+  "farther": 0,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 20.0 | cheap recorder | full HDR: loudness + pitch + angle": {
+  "found": 2,
+  "within_30cm": 5,
+  "farther": 0,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "our plan (6 receivers) | 20.0 | good recorder | motion: fish drifting 1 cm a second": {
+  "found": 95,
+  "within_30cm": 100,
+  "farther": 92,
+  "gain": 0,
+  "merge": "plain, average"
+ },
+ "our plan (6 receivers) | 20.0 | good recorder | motion: fish drifting 5 cm a second": {
+  "found": 95,
+  "within_30cm": 100,
+  "farther": 92,
+  "gain": 0,
+  "merge": "plain, average"
+ },
+ "flash rig (8 receivers) | 10.0 | good recorder | 1 flash": {
+  "found": 82,
+  "within_30cm": 83,
+  "farther": 81,
+  "gain": 2,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 10.0 | good recorder | 12 identical flashes": {
+  "found": 92,
+  "within_30cm": 83,
+  "farther": 97,
+  "gain": 2,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 10.0 | good recorder | loudness only": {
+  "found": 18,
+  "within_30cm": 25,
+  "farther": 14,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 10.0 | good recorder | pitch only": {
+  "found": 87,
+  "within_30cm": 79,
+  "farther": 92,
+  "gain": 2,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 10.0 | good recorder | angle only": {
+  "found": 87,
+  "within_30cm": 79,
+  "farther": 92,
+  "gain": 2,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 10.0 | good recorder | pitch + angle": {
+  "found": 90,
+  "within_30cm": 83,
+  "farther": 94,
+  "gain": 2,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 10.0 | good recorder | full HDR: loudness + pitch + angle": {
+  "found": 18,
+  "within_30cm": 21,
+  "farther": 17,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 10.0 | cheap recorder | 12 identical flashes": {
+  "found": 92,
+  "within_30cm": 83,
+  "farther": 97,
+  "gain": 2,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 10.0 | cheap recorder | loudness only": {
+  "found": 18,
+  "within_30cm": 25,
+  "farther": 14,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 10.0 | cheap recorder | full HDR: loudness + pitch + angle": {
+  "found": 18,
+  "within_30cm": 21,
+  "farther": 17,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 10.0 | good recorder | motion: fish drifting 1 cm a second": {
+  "found": 88,
+  "within_30cm": 88,
+  "farther": 89,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 10.0 | good recorder | motion: fish drifting 5 cm a second": {
+  "found": 88,
+  "within_30cm": 92,
+  "farther": 86,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 20.0 | good recorder | 1 flash": {
+  "found": 0,
+  "within_30cm": 0,
+  "farther": 0,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 20.0 | good recorder | 12 identical flashes": {
+  "found": 30,
+  "within_30cm": 14,
+  "farther": 38,
+  "gain": 2,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 20.0 | good recorder | loudness only": {
+  "found": 0,
+  "within_30cm": 0,
+  "farther": 0,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 20.0 | good recorder | pitch only": {
+  "found": 0,
+  "within_30cm": 0,
+  "farther": 0,
+  "gain": 0,
+  "merge": "plain, steadiest"
+ },
+ "flash rig (8 receivers) | 20.0 | good recorder | angle only": {
+  "found": 10,
+  "within_30cm": 10,
+  "farther": 10,
+  "gain": 2,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 20.0 | good recorder | pitch + angle": {
+  "found": 0,
+  "within_30cm": 0,
+  "farther": 0,
+  "gain": 0,
+  "merge": "plain, average"
+ },
+ "flash rig (8 receivers) | 20.0 | good recorder | full HDR: loudness + pitch + angle": {
+  "found": 2,
+  "within_30cm": 5,
+  "farther": 0,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 20.0 | cheap recorder | 12 identical flashes": {
+  "found": 30,
+  "within_30cm": 14,
+  "farther": 38,
+  "gain": 2,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 20.0 | cheap recorder | loudness only": {
+  "found": 0,
+  "within_30cm": 0,
+  "farther": 0,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 20.0 | cheap recorder | full HDR: loudness + pitch + angle": {
+  "found": 2,
+  "within_30cm": 5,
+  "farther": 0,
+  "gain": 0,
+  "merge": "adaptive, average"
+ },
+ "flash rig (8 receivers) | 20.0 | good recorder | motion: fish drifting 1 cm a second": {
+  "found": 100,
+  "within_30cm": 100,
+  "farther": 100,
+  "gain": 0,
+  "merge": "plain, average"
+ },
+ "flash rig (8 receivers) | 20.0 | good recorder | motion: fish drifting 5 cm a second": {
+  "found": 100,
+  "within_30cm": 100,
+  "farther": 100,
+  "gain": 0,
+  "merge": "plain, average"
+ }
+}

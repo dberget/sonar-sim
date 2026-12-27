@@ -1,0 +1,818 @@
+{
+ "glassy water, flawed receivers | 2 receivers close, 1 band": {
+  "raw": {
+   "typical_cm": 77,
+   "worst10_cm": 262,
+   "misses_pct": 63.5
+  },
+  "tracked": {
+   "typical_cm": 52,
+   "worst10_cm": 177,
+   "misses_pct": 51.9
+  },
+  "tracked_far": {
+   "typical_cm": 139,
+   "worst10_cm": 193,
+   "misses_pct": 89.4
+  }
+ },
+ "glassy water, flawed receivers | 2 receivers wide, 1 band": {
+  "raw": {
+   "typical_cm": 164,
+   "worst10_cm": 269,
+   "misses_pct": 83.1
+  },
+  "tracked": {
+   "typical_cm": 116,
+   "worst10_cm": 214,
+   "misses_pct": 82.0
+  },
+  "tracked_far": {
+   "typical_cm": 175,
+   "worst10_cm": 240,
+   "misses_pct": 98.9
+  }
+ },
+ "glassy water, flawed receivers | 6 receivers, 1 band (our plan)": {
+  "raw": {
+   "typical_cm": 6,
+   "worst10_cm": 36,
+   "misses_pct": 8.4
+  },
+  "tracked": {
+   "typical_cm": 5,
+   "worst10_cm": 20,
+   "misses_pct": 2.3
+  },
+  "tracked_far": {
+   "typical_cm": 8,
+   "worst10_cm": 22,
+   "misses_pct": 2.5
+  }
+ },
+ "glassy water, flawed receivers | 2 receivers close, 11 bands": {
+  "raw": {
+   "typical_cm": 9,
+   "worst10_cm": 126,
+   "misses_pct": 20.3
+  },
+  "tracked": {
+   "typical_cm": 7,
+   "worst10_cm": 42,
+   "misses_pct": 7.6
+  },
+  "tracked_far": {
+   "typical_cm": 21,
+   "worst10_cm": 58,
+   "misses_pct": 14.1
+  }
+ },
+ "glassy water, flawed receivers | 2 receivers wide, 2 bands": {
+  "raw": {
+   "typical_cm": 73,
+   "worst10_cm": 226,
+   "misses_pct": 55.3
+  },
+  "tracked": {
+   "typical_cm": 5,
+   "worst10_cm": 65,
+   "misses_pct": 11.4
+  },
+  "tracked_far": {
+   "typical_cm": 7,
+   "worst10_cm": 159,
+   "misses_pct": 18.5
+  }
+ },
+ "glassy water, flawed receivers | 2 receivers wide, 11 bands": {
+  "raw": {
+   "typical_cm": 3,
+   "worst10_cm": 43,
+   "misses_pct": 9.6
+  },
+  "tracked": {
+   "typical_cm": 3,
+   "worst10_cm": 15,
+   "misses_pct": 3.0
+  },
+  "tracked_far": {
+   "typical_cm": 4,
+   "worst10_cm": 20,
+   "misses_pct": 4.1
+  }
+ },
+ "glassy water, flawed receivers | 3 receivers, 4 bands": {
+  "raw": {
+   "typical_cm": 3,
+   "worst10_cm": 29,
+   "misses_pct": 7.9
+  },
+  "tracked": {
+   "typical_cm": 3,
+   "worst10_cm": 14,
+   "misses_pct": 2.6
+  },
+  "tracked_far": {
+   "typical_cm": 5,
+   "worst10_cm": 18,
+   "misses_pct": 3.5
+  }
+ },
+ "glassy water, flawed receivers | 3 receivers, 11 bands": {
+  "raw": {
+   "typical_cm": 3,
+   "worst10_cm": 24,
+   "misses_pct": 8.0
+  },
+  "tracked": {
+   "typical_cm": 2,
+   "worst10_cm": 12,
+   "misses_pct": 2.8
+  },
+  "tracked_far": {
+   "typical_cm": 4,
+   "worst10_cm": 16,
+   "misses_pct": 3.9
+  }
+ },
+ "glassy water, flawed receivers | 6 receivers, 4 bands": {
+  "raw": {
+   "typical_cm": 3,
+   "worst10_cm": 17,
+   "misses_pct": 6.9
+  },
+  "tracked": {
+   "typical_cm": 2,
+   "worst10_cm": 10,
+   "misses_pct": 2.4
+  },
+  "tracked_far": {
+   "typical_cm": 4,
+   "worst10_cm": 13,
+   "misses_pct": 3.1
+  }
+ },
+ "glassy water, flawed receivers | 6 receivers, 11 bands": {
+  "raw": {
+   "typical_cm": 3,
+   "worst10_cm": 18,
+   "misses_pct": 7.4
+  },
+  "tracked": {
+   "typical_cm": 2,
+   "worst10_cm": 10,
+   "misses_pct": 2.7
+  },
+  "tracked_far": {
+   "typical_cm": 3,
+   "worst10_cm": 14,
+   "misses_pct": 3.7
+  }
+ },
+ "glassy water, flawed receivers | 1 receiver + surface as antenna, 1 band": {
+  "raw": {
+   "typical_cm": 135,
+   "worst10_cm": 259,
+   "misses_pct": 76.0
+  },
+  "tracked": {
+   "typical_cm": 22,
+   "worst10_cm": 174,
+   "misses_pct": 35.8
+  },
+  "tracked_far": {
+   "typical_cm": 9,
+   "worst10_cm": 94,
+   "misses_pct": 16.1
+  }
+ },
+ "glassy water, flawed receivers | 1 receiver + surface as antenna, 11 bands": {
+  "raw": {
+   "typical_cm": 128,
+   "worst10_cm": 256,
+   "misses_pct": 72.6
+  },
+  "tracked": {
+   "typical_cm": 7,
+   "worst10_cm": 162,
+   "misses_pct": 26.4
+  },
+  "tracked_far": {
+   "typical_cm": 2,
+   "worst10_cm": 54,
+   "misses_pct": 10.4
+  }
+ },
+ "glassy water, flawed receivers | 1 pitch-steered bar, 11 bands": {
+  "raw": {
+   "typical_cm": 54,
+   "worst10_cm": 234,
+   "misses_pct": 51.6
+  },
+  "tracked": {
+   "typical_cm": 17,
+   "worst10_cm": 158,
+   "misses_pct": 27.5
+  },
+  "tracked_far": {
+   "typical_cm": 14,
+   "worst10_cm": 113,
+   "misses_pct": 23.2
+  }
+ },
+ "glassy water, flawed receivers | 1 bar behind a random mask, 11 bands": {
+  "raw": {
+   "typical_cm": 62,
+   "worst10_cm": 237,
+   "misses_pct": 54.7
+  },
+  "tracked": {
+   "typical_cm": 29,
+   "worst10_cm": 151,
+   "misses_pct": 37.3
+  },
+  "tracked_far": {
+   "typical_cm": 15,
+   "worst10_cm": 62,
+   "misses_pct": 13.0
+  }
+ },
+ "glassy water, flawed receivers | 2 wide + surface, 11 bands": {
+  "raw": {
+   "typical_cm": 3,
+   "worst10_cm": 42,
+   "misses_pct": 9.5
+  },
+  "tracked": {
+   "typical_cm": 2,
+   "worst10_cm": 23,
+   "misses_pct": 6.4
+  },
+  "tracked_far": {
+   "typical_cm": 4,
+   "worst10_cm": 27,
+   "misses_pct": 7.3
+  }
+ },
+ "glassy water, flawed receivers | 6 receivers + surface, 11 bands": {
+  "raw": {
+   "typical_cm": 2,
+   "worst10_cm": 18,
+   "misses_pct": 7.4
+  },
+  "tracked": {
+   "typical_cm": 2,
+   "worst10_cm": 17,
+   "misses_pct": 6.5
+  },
+  "tracked_far": {
+   "typical_cm": 3,
+   "worst10_cm": 21,
+   "misses_pct": 7.6
+  }
+ },
+ "same, 3 mm ripples | 2 receivers close, 1 band": {
+  "raw": {
+   "typical_cm": 77,
+   "worst10_cm": 262,
+   "misses_pct": 63.5
+  },
+  "tracked": {
+   "typical_cm": 53,
+   "worst10_cm": 175,
+   "misses_pct": 51.9
+  },
+  "tracked_far": {
+   "typical_cm": 138,
+   "worst10_cm": 193,
+   "misses_pct": 89.0
+  }
+ },
+ "same, 3 mm ripples | 2 receivers wide, 1 band": {
+  "raw": {
+   "typical_cm": 163,
+   "worst10_cm": 269,
+   "misses_pct": 83.2
+  },
+  "tracked": {
+   "typical_cm": 114,
+   "worst10_cm": 211,
+   "misses_pct": 80.8
+  },
+  "tracked_far": {
+   "typical_cm": 174,
+   "worst10_cm": 237,
+   "misses_pct": 98.0
+  }
+ },
+ "same, 3 mm ripples | 6 receivers, 1 band (our plan)": {
+  "raw": {
+   "typical_cm": 6,
+   "worst10_cm": 36,
+   "misses_pct": 8.2
+  },
+  "tracked": {
+   "typical_cm": 5,
+   "worst10_cm": 19,
+   "misses_pct": 2.0
+  },
+  "tracked_far": {
+   "typical_cm": 8,
+   "worst10_cm": 22,
+   "misses_pct": 2.2
+  }
+ },
+ "same, 3 mm ripples | 2 receivers close, 11 bands": {
+  "raw": {
+   "typical_cm": 9,
+   "worst10_cm": 126,
+   "misses_pct": 20.3
+  },
+  "tracked": {
+   "typical_cm": 7,
+   "worst10_cm": 43,
+   "misses_pct": 7.7
+  },
+  "tracked_far": {
+   "typical_cm": 21,
+   "worst10_cm": 57,
+   "misses_pct": 14.3
+  }
+ },
+ "same, 3 mm ripples | 2 receivers wide, 2 bands": {
+  "raw": {
+   "typical_cm": 72,
+   "worst10_cm": 225,
+   "misses_pct": 55.4
+  },
+  "tracked": {
+   "typical_cm": 5,
+   "worst10_cm": 94,
+   "misses_pct": 12.8
+  },
+  "tracked_far": {
+   "typical_cm": 7,
+   "worst10_cm": 168,
+   "misses_pct": 21.7
+  }
+ },
+ "same, 3 mm ripples | 2 receivers wide, 11 bands": {
+  "raw": {
+   "typical_cm": 3,
+   "worst10_cm": 40,
+   "misses_pct": 9.4
+  },
+  "tracked": {
+   "typical_cm": 3,
+   "worst10_cm": 15,
+   "misses_pct": 2.8
+  },
+  "tracked_far": {
+   "typical_cm": 4,
+   "worst10_cm": 19,
+   "misses_pct": 3.7
+  }
+ },
+ "same, 3 mm ripples | 3 receivers, 4 bands": {
+  "raw": {
+   "typical_cm": 3,
+   "worst10_cm": 28,
+   "misses_pct": 7.9
+  },
+  "tracked": {
+   "typical_cm": 3,
+   "worst10_cm": 14,
+   "misses_pct": 2.5
+  },
+  "tracked_far": {
+   "typical_cm": 5,
+   "worst10_cm": 17,
+   "misses_pct": 3.4
+  }
+ },
+ "same, 3 mm ripples | 3 receivers, 11 bands": {
+  "raw": {
+   "typical_cm": 3,
+   "worst10_cm": 24,
+   "misses_pct": 8.0
+  },
+  "tracked": {
+   "typical_cm": 2,
+   "worst10_cm": 12,
+   "misses_pct": 2.7
+  },
+  "tracked_far": {
+   "typical_cm": 4,
+   "worst10_cm": 16,
+   "misses_pct": 3.8
+  }
+ },
+ "same, 3 mm ripples | 6 receivers, 4 bands": {
+  "raw": {
+   "typical_cm": 3,
+   "worst10_cm": 17,
+   "misses_pct": 6.9
+  },
+  "tracked": {
+   "typical_cm": 2,
+   "worst10_cm": 10,
+   "misses_pct": 2.3
+  },
+  "tracked_far": {
+   "typical_cm": 4,
+   "worst10_cm": 13,
+   "misses_pct": 3.0
+  }
+ },
+ "same, 3 mm ripples | 6 receivers, 11 bands": {
+  "raw": {
+   "typical_cm": 3,
+   "worst10_cm": 18,
+   "misses_pct": 7.4
+  },
+  "tracked": {
+   "typical_cm": 2,
+   "worst10_cm": 10,
+   "misses_pct": 2.6
+  },
+  "tracked_far": {
+   "typical_cm": 3,
+   "worst10_cm": 13,
+   "misses_pct": 3.5
+  }
+ },
+ "same, 3 mm ripples | 1 receiver + surface as antenna, 1 band": {
+  "raw": {
+   "typical_cm": 133,
+   "worst10_cm": 259,
+   "misses_pct": 76.4
+  },
+  "tracked": {
+   "typical_cm": 19,
+   "worst10_cm": 177,
+   "misses_pct": 34.1
+  },
+  "tracked_far": {
+   "typical_cm": 9,
+   "worst10_cm": 89,
+   "misses_pct": 15.0
+  }
+ },
+ "same, 3 mm ripples | 1 receiver + surface as antenna, 11 bands": {
+  "raw": {
+   "typical_cm": 130,
+   "worst10_cm": 258,
+   "misses_pct": 73.2
+  },
+  "tracked": {
+   "typical_cm": 9,
+   "worst10_cm": 185,
+   "misses_pct": 30.6
+  },
+  "tracked_far": {
+   "typical_cm": 4,
+   "worst10_cm": 64,
+   "misses_pct": 11.7
+  }
+ },
+ "same, 3 mm ripples | 1 pitch-steered bar, 11 bands": {
+  "raw": {
+   "typical_cm": 55,
+   "worst10_cm": 234,
+   "misses_pct": 51.9
+  },
+  "tracked": {
+   "typical_cm": 18,
+   "worst10_cm": 164,
+   "misses_pct": 28.6
+  },
+  "tracked_far": {
+   "typical_cm": 14,
+   "worst10_cm": 119,
+   "misses_pct": 24.1
+  }
+ },
+ "same, 3 mm ripples | 1 bar behind a random mask, 11 bands": {
+  "raw": {
+   "typical_cm": 63,
+   "worst10_cm": 236,
+   "misses_pct": 55.2
+  },
+  "tracked": {
+   "typical_cm": 30,
+   "worst10_cm": 153,
+   "misses_pct": 37.9
+  },
+  "tracked_far": {
+   "typical_cm": 15,
+   "worst10_cm": 60,
+   "misses_pct": 12.6
+  }
+ },
+ "same, 3 mm ripples | 2 wide + surface, 11 bands": {
+  "raw": {
+   "typical_cm": 3,
+   "worst10_cm": 39,
+   "misses_pct": 9.4
+  },
+  "tracked": {
+   "typical_cm": 3,
+   "worst10_cm": 21,
+   "misses_pct": 6.2
+  },
+  "tracked_far": {
+   "typical_cm": 4,
+   "worst10_cm": 25,
+   "misses_pct": 6.9
+  }
+ },
+ "same, 3 mm ripples | 6 receivers + surface, 11 bands": {
+  "raw": {
+   "typical_cm": 2,
+   "worst10_cm": 18,
+   "misses_pct": 7.4
+  },
+  "tracked": {
+   "typical_cm": 2,
+   "worst10_cm": 18,
+   "misses_pct": 6.5
+  },
+  "tracked_far": {
+   "typical_cm": 3,
+   "worst10_cm": 22,
+   "misses_pct": 7.5
+  }
+ },
+ "weak mud, rocks, weeds, 5 cm waves | 2 receivers close, 1 band": {
+  "raw": {
+   "typical_cm": 76,
+   "worst10_cm": 272,
+   "misses_pct": 63.1
+  },
+  "tracked": {
+   "typical_cm": 51,
+   "worst10_cm": 166,
+   "misses_pct": 51.1
+  },
+  "tracked_far": {
+   "typical_cm": 119,
+   "worst10_cm": 188,
+   "misses_pct": 86.0
+  }
+ },
+ "weak mud, rocks, weeds, 5 cm waves | 2 receivers wide, 1 band": {
+  "raw": {
+   "typical_cm": 160,
+   "worst10_cm": 268,
+   "misses_pct": 81.9
+  },
+  "tracked": {
+   "typical_cm": 79,
+   "worst10_cm": 187,
+   "misses_pct": 60.5
+  },
+  "tracked_far": {
+   "typical_cm": 146,
+   "worst10_cm": 222,
+   "misses_pct": 74.9
+  }
+ },
+ "weak mud, rocks, weeds, 5 cm waves | 6 receivers, 1 band (our plan)": {
+  "raw": {
+   "typical_cm": 7,
+   "worst10_cm": 103,
+   "misses_pct": 14.1
+  },
+  "tracked": {
+   "typical_cm": 5,
+   "worst10_cm": 24,
+   "misses_pct": 3.4
+  },
+  "tracked_far": {
+   "typical_cm": 9,
+   "worst10_cm": 32,
+   "misses_pct": 5.3
+  }
+ },
+ "weak mud, rocks, weeds, 5 cm waves | 2 receivers close, 11 bands": {
+  "raw": {
+   "typical_cm": 20,
+   "worst10_cm": 231,
+   "misses_pct": 34.8
+  },
+  "tracked": {
+   "typical_cm": 12,
+   "worst10_cm": 102,
+   "misses_pct": 19.5
+  },
+  "tracked_far": {
+   "typical_cm": 33,
+   "worst10_cm": 175,
+   "misses_pct": 37.9
+  }
+ },
+ "weak mud, rocks, weeds, 5 cm waves | 2 receivers wide, 2 bands": {
+  "raw": {
+   "typical_cm": 86,
+   "worst10_cm": 238,
+   "misses_pct": 58.6
+  },
+  "tracked": {
+   "typical_cm": 6,
+   "worst10_cm": 84,
+   "misses_pct": 13.3
+  },
+  "tracked_far": {
+   "typical_cm": 10,
+   "worst10_cm": 168,
+   "misses_pct": 24.2
+  }
+ },
+ "weak mud, rocks, weeds, 5 cm waves | 2 receivers wide, 11 bands": {
+  "raw": {
+   "typical_cm": 6,
+   "worst10_cm": 220,
+   "misses_pct": 27.0
+  },
+  "tracked": {
+   "typical_cm": 5,
+   "worst10_cm": 42,
+   "misses_pct": 8.3
+  },
+  "tracked_far": {
+   "typical_cm": 10,
+   "worst10_cm": 73,
+   "misses_pct": 15.2
+  }
+ },
+ "weak mud, rocks, weeds, 5 cm waves | 3 receivers, 4 bands": {
+  "raw": {
+   "typical_cm": 5,
+   "worst10_cm": 146,
+   "misses_pct": 18.5
+  },
+  "tracked": {
+   "typical_cm": 4,
+   "worst10_cm": 32,
+   "misses_pct": 5.8
+  },
+  "tracked_far": {
+   "typical_cm": 8,
+   "worst10_cm": 49,
+   "misses_pct": 9.8
+  }
+ },
+ "weak mud, rocks, weeds, 5 cm waves | 3 receivers, 11 bands": {
+  "raw": {
+   "typical_cm": 5,
+   "worst10_cm": 164,
+   "misses_pct": 20.1
+  },
+  "tracked": {
+   "typical_cm": 4,
+   "worst10_cm": 39,
+   "misses_pct": 7.5
+  },
+  "tracked_far": {
+   "typical_cm": 9,
+   "worst10_cm": 68,
+   "misses_pct": 13.7
+  }
+ },
+ "weak mud, rocks, weeds, 5 cm waves | 6 receivers, 4 bands": {
+  "raw": {
+   "typical_cm": 5,
+   "worst10_cm": 92,
+   "misses_pct": 14.1
+  },
+  "tracked": {
+   "typical_cm": 4,
+   "worst10_cm": 25,
+   "misses_pct": 4.6
+  },
+  "tracked_far": {
+   "typical_cm": 6,
+   "worst10_cm": 39,
+   "misses_pct": 7.5
+  }
+ },
+ "weak mud, rocks, weeds, 5 cm waves | 6 receivers, 11 bands": {
+  "raw": {
+   "typical_cm": 4,
+   "worst10_cm": 128,
+   "misses_pct": 16.7
+  },
+  "tracked": {
+   "typical_cm": 4,
+   "worst10_cm": 33,
+   "misses_pct": 6.3
+  },
+  "tracked_far": {
+   "typical_cm": 7,
+   "worst10_cm": 56,
+   "misses_pct": 11.2
+  }
+ },
+ "weak mud, rocks, weeds, 5 cm waves | 1 receiver + surface as antenna, 1 band": {
+  "raw": {
+   "typical_cm": 144,
+   "worst10_cm": 262,
+   "misses_pct": 82.2
+  },
+  "tracked": {
+   "typical_cm": 127,
+   "worst10_cm": 252,
+   "misses_pct": 77.6
+  },
+  "tracked_far": {
+   "typical_cm": 96,
+   "worst10_cm": 262,
+   "misses_pct": 72.6
+  }
+ },
+ "weak mud, rocks, weeds, 5 cm waves | 1 receiver + surface as antenna, 11 bands": {
+  "raw": {
+   "typical_cm": 143,
+   "worst10_cm": 259,
+   "misses_pct": 81.8
+  },
+  "tracked": {
+   "typical_cm": 176,
+   "worst10_cm": 270,
+   "misses_pct": 85.0
+  },
+  "tracked_far": {
+   "typical_cm": 157,
+   "worst10_cm": 269,
+   "misses_pct": 79.9
+  }
+ },
+ "weak mud, rocks, weeds, 5 cm waves | 1 pitch-steered bar, 11 bands": {
+  "raw": {
+   "typical_cm": 72,
+   "worst10_cm": 243,
+   "misses_pct": 58.2
+  },
+  "tracked": {
+   "typical_cm": 15,
+   "worst10_cm": 128,
+   "misses_pct": 24.8
+  },
+  "tracked_far": {
+   "typical_cm": 14,
+   "worst10_cm": 134,
+   "misses_pct": 26.6
+  }
+ },
+ "weak mud, rocks, weeds, 5 cm waves | 1 bar behind a random mask, 11 bands": {
+  "raw": {
+   "typical_cm": 86,
+   "worst10_cm": 259,
+   "misses_pct": 64.8
+  },
+  "tracked": {
+   "typical_cm": 41,
+   "worst10_cm": 151,
+   "misses_pct": 43.2
+  },
+  "tracked_far": {
+   "typical_cm": 31,
+   "worst10_cm": 94,
+   "misses_pct": 30.1
+  }
+ },
+ "weak mud, rocks, weeds, 5 cm waves | 2 wide + surface, 11 bands": {
+  "raw": {
+   "typical_cm": 6,
+   "worst10_cm": 220,
+   "misses_pct": 26.9
+  },
+  "tracked": {
+   "typical_cm": 5,
+   "worst10_cm": 59,
+   "misses_pct": 11.6
+  },
+  "tracked_far": {
+   "typical_cm": 11,
+   "worst10_cm": 105,
+   "misses_pct": 18.1
+  }
+ },
+ "weak mud, rocks, weeds, 5 cm waves | 6 receivers + surface, 11 bands": {
+  "raw": {
+   "typical_cm": 4,
+   "worst10_cm": 129,
+   "misses_pct": 16.6
+  },
+  "tracked": {
+   "typical_cm": 4,
+   "worst10_cm": 51,
+   "misses_pct": 10.1
+  },
+  "tracked_far": {
+   "typical_cm": 8,
+   "worst10_cm": 83,
+   "misses_pct": 14.7
+  }
+ }
+}

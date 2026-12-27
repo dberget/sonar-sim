@@ -1,0 +1,488 @@
+{
+ "our plan, 6 receivers over 40 mm | 10 m | 12 identical pings": {
+  "found": 6,
+  "practice_threshold_found": 8,
+  "practice_threshold_false": 5,
+  "within_30cm": 6,
+  "farther": 7,
+  "beams": "adaptive",
+  "practice": 10
+ },
+ "our plan, 6 receivers over 40 mm | 10 m | quiet zone, held still": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 2,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "our plan, 6 receivers over 40 mm | 10 m | quiet zone, shifted 0.15 deg each way": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 2,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "our plan, 6 receivers over 40 mm | 10 m | quiet zone, shifted 0.3 deg each way": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 2,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "our plan, 6 receivers over 40 mm | 10 m | quiet zone, shifted 0.6 deg each way": {
+  "found": 2,
+  "practice_threshold_found": 2,
+  "practice_threshold_false": 4,
+  "within_30cm": 0,
+  "farther": 4,
+  "beams": "adaptive",
+  "practice": 8
+ },
+ "our plan, 6 receivers over 40 mm | 10 m | quiet zone, shifted 1.2 deg each way": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 5,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "our plan, 6 receivers over 40 mm | 10 m | quiet zone, chases the brightest spot": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 2,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "our plan, 6 receivers over 40 mm | 10 m | cheat: told exactly where the boulder is": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 6,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 2
+ },
+ "our plan, 6 receivers over 40 mm | 10 m | 4 senders one at a time, quiet zone in software": {
+  "found": 52,
+  "practice_threshold_found": 65,
+  "practice_threshold_false": 10,
+  "within_30cm": 46,
+  "farther": 58,
+  "beams": "adaptive",
+  "practice": 68
+ },
+ "our plan, 6 receivers over 40 mm | 20 m | 12 identical pings": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 9,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "our plan, 6 receivers over 40 mm | 20 m | quiet zone, held still": {
+  "found": 2,
+  "practice_threshold_found": 4,
+  "practice_threshold_false": 6,
+  "within_30cm": 3,
+  "farther": 2,
+  "beams": "adaptive",
+  "practice": 2
+ },
+ "our plan, 6 receivers over 40 mm | 20 m | quiet zone, shifted 0.15 deg each way": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 2,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "our plan, 6 receivers over 40 mm | 20 m | quiet zone, shifted 0.3 deg each way": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 4,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "our plan, 6 receivers over 40 mm | 20 m | quiet zone, shifted 0.6 deg each way": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 5,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "our plan, 6 receivers over 40 mm | 20 m | quiet zone, shifted 1.2 deg each way": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 10,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "our plan, 6 receivers over 40 mm | 20 m | quiet zone, chases the brightest spot": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 9,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "our plan, 6 receivers over 40 mm | 20 m | cheat: told exactly where the boulder is": {
+  "found": 4,
+  "practice_threshold_found": 9,
+  "practice_threshold_false": 15,
+  "within_30cm": 3,
+  "farther": 4,
+  "beams": "adaptive",
+  "practice": 10
+ },
+ "our plan, 6 receivers over 40 mm | 20 m | 4 senders one at a time, quiet zone in software": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 2,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "our plan, 6 receivers over 40 mm | 40 m | 12 identical pings": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 8,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "adaptive",
+  "practice": 2
+ },
+ "our plan, 6 receivers over 40 mm | 40 m | quiet zone, held still": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 5,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "our plan, 6 receivers over 40 mm | 40 m | quiet zone, shifted 0.15 deg each way": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 2,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "our plan, 6 receivers over 40 mm | 40 m | quiet zone, shifted 0.3 deg each way": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 1,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "our plan, 6 receivers over 40 mm | 40 m | quiet zone, shifted 0.6 deg each way": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 6,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "adaptive",
+  "practice": 2
+ },
+ "our plan, 6 receivers over 40 mm | 40 m | quiet zone, shifted 1.2 deg each way": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 8,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "adaptive",
+  "practice": 2
+ },
+ "our plan, 6 receivers over 40 mm | 40 m | quiet zone, chases the brightest spot": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 4,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "our plan, 6 receivers over 40 mm | 40 m | cheat: told exactly where the boulder is": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 19,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "adaptive",
+  "practice": 2
+ },
+ "our plan, 6 receivers over 40 mm | 40 m | 4 senders one at a time, quiet zone in software": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 1,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 2
+ },
+ "tall unit, 12 receivers over 160 mm | 10 m | 12 identical pings": {
+  "found": 76,
+  "practice_threshold_found": 81,
+  "practice_threshold_false": 14,
+  "within_30cm": 83,
+  "farther": 71,
+  "beams": "adaptive",
+  "practice": 88
+ },
+ "tall unit, 12 receivers over 160 mm | 10 m | quiet zone, held still": {
+  "found": 34,
+  "practice_threshold_found": 49,
+  "practice_threshold_false": 9,
+  "within_30cm": 17,
+  "farther": 47,
+  "beams": "adaptive",
+  "practice": 45
+ },
+ "tall unit, 12 receivers over 160 mm | 10 m | quiet zone, shifted 0.15 deg each way": {
+  "found": 42,
+  "practice_threshold_found": 54,
+  "practice_threshold_false": 9,
+  "within_30cm": 29,
+  "farther": 53,
+  "beams": "adaptive",
+  "practice": 50
+ },
+ "tall unit, 12 receivers over 160 mm | 10 m | quiet zone, shifted 0.3 deg each way": {
+  "found": 56,
+  "practice_threshold_found": 68,
+  "practice_threshold_false": 11,
+  "within_30cm": 54,
+  "farther": 58,
+  "beams": "adaptive",
+  "practice": 75
+ },
+ "tall unit, 12 receivers over 160 mm | 10 m | quiet zone, shifted 0.6 deg each way": {
+  "found": 71,
+  "practice_threshold_found": 79,
+  "practice_threshold_false": 9,
+  "within_30cm": 71,
+  "farther": 71,
+  "beams": "adaptive",
+  "practice": 90
+ },
+ "tall unit, 12 receivers over 160 mm | 10 m | quiet zone, shifted 1.2 deg each way": {
+  "found": 19,
+  "practice_threshold_found": 16,
+  "practice_threshold_false": 4,
+  "within_30cm": 11,
+  "farther": 24,
+  "beams": "adaptive",
+  "practice": 10
+ },
+ "tall unit, 12 receivers over 160 mm | 10 m | quiet zone, chases the brightest spot": {
+  "found": 46,
+  "practice_threshold_found": 54,
+  "practice_threshold_false": 11,
+  "within_30cm": 37,
+  "farther": 53,
+  "beams": "adaptive",
+  "practice": 52
+ },
+ "tall unit, 12 receivers over 160 mm | 10 m | cheat: told exactly where the boulder is": {
+  "found": 16,
+  "practice_threshold_found": 24,
+  "practice_threshold_false": 5,
+  "within_30cm": 9,
+  "farther": 22,
+  "beams": "adaptive",
+  "practice": 12
+ },
+ "tall unit, 12 receivers over 160 mm | 10 m | 4 senders one at a time, quiet zone in software": {
+  "found": 74,
+  "practice_threshold_found": 81,
+  "practice_threshold_false": 6,
+  "within_30cm": 80,
+  "farther": 69,
+  "beams": "plain",
+  "practice": 90
+ },
+ "tall unit, 12 receivers over 160 mm | 20 m | 12 identical pings": {
+  "found": 15,
+  "practice_threshold_found": 11,
+  "practice_threshold_false": 1,
+  "within_30cm": 21,
+  "farther": 11,
+  "beams": "adaptive",
+  "practice": 5
+ },
+ "tall unit, 12 receivers over 160 mm | 20 m | quiet zone, held still": {
+  "found": 45,
+  "practice_threshold_found": 51,
+  "practice_threshold_false": 16,
+  "within_30cm": 45,
+  "farther": 45,
+  "beams": "adaptive",
+  "practice": 40
+ },
+ "tall unit, 12 receivers over 160 mm | 20 m | quiet zone, shifted 0.15 deg each way": {
+  "found": 45,
+  "practice_threshold_found": 52,
+  "practice_threshold_false": 18,
+  "within_30cm": 45,
+  "farther": 45,
+  "beams": "adaptive",
+  "practice": 40
+ },
+ "tall unit, 12 receivers over 160 mm | 20 m | quiet zone, shifted 0.3 deg each way": {
+  "found": 39,
+  "practice_threshold_found": 45,
+  "practice_threshold_false": 9,
+  "within_30cm": 42,
+  "farther": 36,
+  "beams": "adaptive",
+  "practice": 35
+ },
+ "tall unit, 12 receivers over 160 mm | 20 m | quiet zone, shifted 0.6 deg each way": {
+  "found": 15,
+  "practice_threshold_found": 14,
+  "practice_threshold_false": 4,
+  "within_30cm": 21,
+  "farther": 11,
+  "beams": "adaptive",
+  "practice": 2
+ },
+ "tall unit, 12 receivers over 160 mm | 20 m | quiet zone, shifted 1.2 deg each way": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 1,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "tall unit, 12 receivers over 160 mm | 20 m | quiet zone, chases the brightest spot": {
+  "found": 38,
+  "practice_threshold_found": 42,
+  "practice_threshold_false": 10,
+  "within_30cm": 36,
+  "farther": 38,
+  "beams": "adaptive",
+  "practice": 25
+ },
+ "tall unit, 12 receivers over 160 mm | 20 m | cheat: told exactly where the boulder is": {
+  "found": 41,
+  "practice_threshold_found": 49,
+  "practice_threshold_false": 14,
+  "within_30cm": 33,
+  "farther": 47,
+  "beams": "adaptive",
+  "practice": 28
+ },
+ "tall unit, 12 receivers over 160 mm | 20 m | 4 senders one at a time, quiet zone in software": {
+  "found": 21,
+  "practice_threshold_found": 9,
+  "practice_threshold_false": 2,
+  "within_30cm": 24,
+  "farther": 19,
+  "beams": "adaptive",
+  "practice": 2
+ },
+ "tall unit, 12 receivers over 160 mm | 40 m | 12 identical pings": {
+  "found": 1,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 1,
+  "within_30cm": 3,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "tall unit, 12 receivers over 160 mm | 40 m | quiet zone, held still": {
+  "found": 2,
+  "practice_threshold_found": 1,
+  "practice_threshold_false": 4,
+  "within_30cm": 6,
+  "farther": 0,
+  "beams": "adaptive",
+  "practice": 2
+ },
+ "tall unit, 12 receivers over 160 mm | 40 m | quiet zone, shifted 0.15 deg each way": {
+  "found": 1,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 4,
+  "within_30cm": 3,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "tall unit, 12 receivers over 160 mm | 40 m | quiet zone, shifted 0.3 deg each way": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 5,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "tall unit, 12 receivers over 160 mm | 40 m | quiet zone, shifted 0.6 deg each way": {
+  "found": 0,
+  "practice_threshold_found": 6,
+  "practice_threshold_false": 22,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "adaptive",
+  "practice": 5
+ },
+ "tall unit, 12 receivers over 160 mm | 40 m | quiet zone, shifted 1.2 deg each way": {
+  "found": 0,
+  "practice_threshold_found": 2,
+  "practice_threshold_false": 12,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "adaptive",
+  "practice": 2
+ },
+ "tall unit, 12 receivers over 160 mm | 40 m | quiet zone, chases the brightest spot": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 6,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 0
+ },
+ "tall unit, 12 receivers over 160 mm | 40 m | cheat: told exactly where the boulder is": {
+  "found": 5,
+  "practice_threshold_found": 9,
+  "practice_threshold_false": 8,
+  "within_30cm": 6,
+  "farther": 4,
+  "beams": "adaptive",
+  "practice": 8
+ },
+ "tall unit, 12 receivers over 160 mm | 40 m | 4 senders one at a time, quiet zone in software": {
+  "found": 0,
+  "practice_threshold_found": 0,
+  "practice_threshold_false": 4,
+  "within_30cm": 0,
+  "farther": 0,
+  "beams": "plain",
+  "practice": 2
+ }
+}

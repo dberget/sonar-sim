@@ -1,0 +1,11 @@
+terrain,code,targets,n,false_window,range_pct,depths_pct,accepted_pct
+coincident,linear,1.0,128.0,5.46875,25.78125,0.0,0.0
+coincident,linear,2.0,128.0,5.46875,25.78125,0.78125,0.0
+coincident,opposed,1.0,128.0,8.59375,5.46875,0.0,0.0
+coincident,opposed,2.0,128.0,8.59375,13.28125,3.90625,0.0
+coincident,relay,1.0,128.0,6.25,7.8125,0.0,0.0
+coincident,relay,2.0,128.0,6.25,14.84375,3.90625,0.0
+coincident,pri,1.0,128.0,5.46875,28.90625,17.96875,4.6875
+coincident,pri,2.0,128.0,5.46875,28.90625,6.25,0.0
+coincident,isolated,1.0,128.0,2.34375,28.90625,23.4375,3.90625
+coincident,isolated,2.0,128.0,2.34375,28.90625,4.6875,0.0

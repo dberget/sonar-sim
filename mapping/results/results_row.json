@@ -1,0 +1,152 @@
+{
+ "10 m | now: 6 stacked, long strips": {
+  "found": [
+   97.5,
+   97.5,
+   82.5,
+   10.0,
+   5.0,
+   0.0
+  ],
+  "width_ft": 3.5493015668556684,
+  "rule": [
+   "plain",
+   "raw"
+  ]
+ },
+ "10 m | 6 stacked, short strips": {
+  "found": [
+   80.0,
+   80.0,
+   85.0,
+   77.5,
+   72.5,
+   60.0
+  ],
+  "width_ft": 8.572708219945747,
+  "rule": [
+   "plain",
+   "raw"
+  ]
+ },
+ "10 m | 6 side by side, small strips": {
+  "found": [
+   65.0,
+   65.0,
+   67.5,
+   62.5,
+   50.0,
+   37.5
+  ],
+  "width_ft": 6.425953239992722,
+  "rule": [
+   "plain",
+   "raw"
+  ]
+ },
+ "10 m | 6 side by side, 8 mm tall, aimed out": {
+  "found": [
+   85.0,
+   87.5,
+   90.0,
+   85.0,
+   72.5,
+   67.5
+  ],
+  "width_ft": 9.11655281486718,
+  "rule": [
+   "plain",
+   "raw"
+  ]
+ },
+ "10 m | 12 side by side, 8 mm tall, aimed out": {
+  "found": [
+   92.5,
+   95.0,
+   95.0,
+   95.0,
+   87.5,
+   77.5
+  ],
+  "width_ft": 10.304423903774522,
+  "rule": [
+   "plain",
+   "raw"
+  ]
+ },
+ "15 m | now: 6 stacked, long strips": {
+  "found": [
+   100.0,
+   92.5,
+   65.0,
+   5.0,
+   0.0,
+   0.0
+  ],
+  "width_ft": 4.336445059505111,
+  "rule": [
+   "plain",
+   "raw"
+  ]
+ },
+ "15 m | 6 stacked, short strips": {
+  "found": [
+   42.5,
+   50.0,
+   45.0,
+   42.5,
+   32.5,
+   20.0
+  ],
+  "width_ft": 6.397329840260015,
+  "rule": [
+   "adaptive",
+   "raw"
+  ]
+ },
+ "15 m | 6 side by side, small strips": {
+  "found": [
+   32.5,
+   37.5,
+   40.0,
+   37.5,
+   27.5,
+   17.5
+  ],
+  "width_ft": 5.431290099281154,
+  "rule": [
+   "adaptive",
+   "raw"
+  ]
+ },
+ "15 m | 6 side by side, 8 mm tall, aimed out": {
+  "found": [
+   57.5,
+   60.0,
+   60.0,
+   57.5,
+   42.5,
+   37.5
+  ],
+  "width_ft": 8.694357668809753,
+  "rule": [
+   "adaptive",
+   "raw"
+  ]
+ },
+ "15 m | 12 side by side, 8 mm tall, aimed out": {
+  "found": [
+   65.0,
+   70.0,
+   67.5,
+   72.5,
+   55.0,
+   40.0
+  ],
+  "width_ft": 10.476164302170764,
+  "rule": [
+   "plain",
+   "raw"
+  ]
+ }
+}

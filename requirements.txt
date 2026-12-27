@@ -1,0 +1,8 @@
+numpy==2.5.5
+scipy==1.18.1
+torch==2.16.0
+matplotlib==3.11.2
+pillow==13.0.0
+scikit-learn==1.10.0  # arrays/adaptive*.py and the fan scoring
+# Optional:
+# wgpu==0.33.0        # arrays/optimize.py, Vulkan/Metal array search

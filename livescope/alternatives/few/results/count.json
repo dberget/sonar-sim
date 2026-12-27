@@ -1,0 +1,304 @@
+{
+ "far": {
+  "full24": {
+   "level": 17,
+   "share": 0.0,
+   "exam": 150,
+   "empty_false_pct": 1.3,
+   "1-45": {
+    "right": 100,
+    "likely": [
+     98,
+     100
+    ],
+    "found": 100,
+    "false_per_scene": 0.0
+   },
+   "2-45": {
+    "right": 95,
+    "likely": [
+     90,
+     97
+    ],
+    "found": 97,
+    "false_per_scene": 0.07
+   },
+   "3-45": {
+    "right": 83,
+    "likely": [
+     76,
+     88
+    ],
+    "found": 91,
+    "false_per_scene": 0.27
+   },
+   "1-55": {
+    "right": 100,
+    "likely": [
+     98,
+     100
+    ],
+    "found": 100,
+    "false_per_scene": 0.0
+   },
+   "2-55": {
+    "right": 53,
+    "likely": [
+     45,
+     61
+    ],
+    "found": 63,
+    "false_per_scene": 0.27
+   },
+   "3-55": {
+    "right": 39,
+    "likely": [
+     31,
+     47
+    ],
+    "found": 63,
+    "false_per_scene": 0.5
+   }
+  },
+  "full32": {
+   "level": 25,
+   "share": 0.0,
+   "exam": 150,
+   "empty_false_pct": 0.7,
+   "1-45": {
+    "right": 100,
+    "likely": [
+     98,
+     100
+    ],
+    "found": 100,
+    "false_per_scene": 0.0
+   },
+   "2-45": {
+    "right": 96,
+    "likely": [
+     92,
+     98
+    ],
+    "found": 97,
+    "false_per_scene": 0.07
+   },
+   "3-45": {
+    "right": 85,
+    "likely": [
+     78,
+     90
+    ],
+    "found": 93,
+    "false_per_scene": 0.19
+   },
+   "1-55": {
+    "right": 100,
+    "likely": [
+     98,
+     100
+    ],
+    "found": 100,
+    "false_per_scene": 0.0
+   },
+   "2-55": {
+    "right": 44,
+    "likely": [
+     36,
+     52
+    ],
+    "found": 57,
+    "false_per_scene": 0.29
+   },
+   "3-55": {
+    "right": 29,
+    "likely": [
+     23,
+     37
+    ],
+    "found": 58,
+    "false_per_scene": 0.55
+   }
+  },
+  "lvs34_wired12": {
+   "level": 25,
+   "share": 0.0,
+   "exam": 150,
+   "empty_false_pct": 0.7,
+   "1-45": {
+    "right": 100,
+    "likely": [
+     98,
+     100
+    ],
+    "found": 100,
+    "false_per_scene": 0.0
+   },
+   "2-45": {
+    "right": 54,
+    "likely": [
+     46,
+     62
+    ],
+    "found": 62,
+    "false_per_scene": 0.38
+   },
+   "3-45": {
+    "right": 14,
+    "likely": [
+     9,
+     20
+    ],
+    "found": 52,
+    "false_per_scene": 0.71
+   },
+   "1-55": {
+    "right": 99,
+    "likely": [
+     96,
+     100
+    ],
+    "found": 99,
+    "false_per_scene": 0.01
+   },
+   "2-55": {
+    "right": 0,
+    "likely": [
+     0,
+     2
+    ],
+    "found": 13,
+    "false_per_scene": 0.52
+   },
+   "3-55": {
+    "right": 0,
+    "likely": [
+     0,
+     2
+    ],
+    "found": 14,
+    "false_per_scene": 0.59
+   }
+  },
+  "segments2_12": {
+   "level": 25,
+   "share": 0.0,
+   "exam": 150,
+   "empty_false_pct": 0.0,
+   "1-45": {
+    "right": 100,
+    "likely": [
+     98,
+     100
+    ],
+    "found": 100,
+    "false_per_scene": 0.0
+   },
+   "2-45": {
+    "right": 92,
+    "likely": [
+     87,
+     95
+    ],
+    "found": 93,
+    "false_per_scene": 0.09
+   },
+   "3-45": {
+    "right": 57,
+    "likely": [
+     49,
+     65
+    ],
+    "found": 79,
+    "false_per_scene": 0.44
+   },
+   "1-55": {
+    "right": 100,
+    "likely": [
+     98,
+     100
+    ],
+    "found": 100,
+    "false_per_scene": 0.0
+   },
+   "2-55": {
+    "right": 3,
+    "likely": [
+     1,
+     8
+    ],
+    "found": 25,
+    "false_per_scene": 0.43
+   },
+   "3-55": {
+    "right": 0,
+    "likely": [
+     0,
+     2
+    ],
+    "found": 28,
+    "false_per_scene": 0.67
+   }
+  },
+  "side48": {
+   "level": 12,
+   "share": 0.13,
+   "exam": 150,
+   "empty_false_pct": 2.0,
+   "1-45": {
+    "right": 99,
+    "likely": [
+     95,
+     100
+    ],
+    "found": 100,
+    "false_per_scene": 0.01
+   },
+   "2-45": {
+    "right": 93,
+    "likely": [
+     88,
+     96
+    ],
+    "found": 95,
+    "false_per_scene": 0.09
+   },
+   "3-45": {
+    "right": 84,
+    "likely": [
+     77,
+     89
+    ],
+    "found": 93,
+    "false_per_scene": 0.22
+   },
+   "1-55": {
+    "right": 98,
+    "likely": [
+     94,
+     99
+    ],
+    "found": 100,
+    "false_per_scene": 0.02
+   },
+   "2-55": {
+    "right": 82,
+    "likely": [
+     75,
+     87
+    ],
+    "found": 84,
+    "false_per_scene": 0.15
+   },
+   "3-55": {
+    "right": 67,
+    "likely": [
+     59,
+     74
+    ],
+    "found": 80,
+    "false_per_scene": 0.29
+   }
+  }
+ }
+}

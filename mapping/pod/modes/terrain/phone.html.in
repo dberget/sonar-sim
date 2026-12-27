@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Saved lake survey</title>
+<style>
+*{box-sizing:border-box}body{background:#e6edeb;color:#163643;font:16px -apple-system,BlinkMacSystemFont,sans-serif;margin:0}main{max-width:820px;margin:auto;background:white;min-height:100vh}header,section{padding:23px}small{font-size:12px;letter-spacing:1.3px;font-weight:700;color:#147364}h1{font-size:28px;letter-spacing:-.8px;margin:10px 0}p{margin:6px 0;color:#53676f;line-height:1.5;font-size:14px}#map{position:relative;overflow:hidden;aspect-ratio:1.5;cursor:crosshair;background:#f3efe3}img{display:block;width:100%}#pin{position:absolute;border:3px solid white;border-radius:50%;width:17px;height:17px;transform:translate(-50%,-50%);background:#e65032;box-shadow:0 0 0 1px #793a1d;pointer-events:none}button{border:none;border-radius:9px;background:#e7eeed;padding:13px 14px;color:#213f46;font:inherit;font-size:14px;cursor:pointer}button[aria-pressed=true]{background:#145d56;color:white}nav{display:flex;gap:8px;margin-top:18px}section{padding-top:16px}#value{font-size:28px;font-weight:650;letter-spacing:-.8px}#source{font-weight:600;color:#176f60}hr{border:0;border-top:1px solid #e1e7e5;margin:20px 0}#legend{background:linear-gradient(90deg,#fff4c7,#bdebd7,#73ced0,#3596b5,#225080,#142e54);height:9px;border-radius:3px}aside{display:flex;justify-content:space-between;font-size:12px;color:#52666d;margin:7px 0 20px}#zoom{float:right}footer{padding:0 23px 24px;color:#53676f;font-size:13px}
+</style>
+<main><header><small>OFFLINE PREVIEW &nbsp; / &nbsp; SIMULATION</small><h1>Lake survey</h1><p>3.81 ha · 1 ft contours · Five receivers per side</p><nav><button id="ac">Soundings only</button><button id="fit">Include estimates</button></nav></header>
+<div id="map"><img id="chart" alt="Surveyed bathymetry"><div id="pin"></div></div>
+<section><div id="legend"></div><aside><span>0 ft</span><span>6</span><span>12</span><span>18</span><span>24 ft</span></aside>
+<button id="zoom">Zoom in</button><div id="value"></div><p id="source"></p><p>Tap the map to inspect a cell. Gray areas have no depth. Beige marks land.</p><hr>
+<small>LOCAL COPY</small><p id="size"></p><p>Depth readouts use the saved 0.5 m grid. Contours are smoothed. Estimates extend the measured slope toward the shoreline.</p></section>
+<footer>Synthetic data · No boat connection · For evaluation only</footer></main>
+<script>
+const data=MODEL_DATA;
+const el=id=>document.getElementById(id),raw=atob(data.grid),map=el('map'),image=el('chart');
+let fit=false,zoom=1,u=.57,v=.59,ox=0,oy=0;
+function draw(){
+ el('ac').setAttribute('aria-pressed',!fit);el('fit').setAttribute('aria-pressed',fit);
+ if(image.dataset.mode!=String(fit)){image.src='data:image/png;base64,'+data.images[+fit];image.dataset.mode=String(fit)}
+ ox=Math.max(0,Math.min(zoom-1,u*zoom-.5));oy=Math.max(0,Math.min(zoom-1,v*zoom-.5));
+ image.style.width=100*zoom+'%';image.style.transform='translate('+(-100*ox/zoom)+'%,'+(-100*oy/zoom)+'%)';
+ el('pin').style.left=100*(u*zoom-ox)+'%';el('pin').style.top=100*(v*zoom-oy)+'%';
+ let i=3*((479-Math.min(479,Math.floor(v*480)))*720+Math.min(719,Math.floor(u*720))),s=raw.charCodeAt(i+2),ok=s===1||(fit&&s===2);
+ let z=(raw.charCodeAt(i)+256*raw.charCodeAt(i+1))/100;
+ el('value').textContent=ok?(z/.3048).toFixed(1)+' ft':'—';
+ el('source').textContent=ok?z.toFixed(2)+' m · '+(s===1?'Sonar measurement':'Estimated bank depth'):'No sounding here';
+ el('zoom').textContent=zoom===1?'Zoom in':'Full lake';
+}
+map.onclick=e=>{let b=map.getBoundingClientRect();u=((e.clientX-b.left)/b.width+ox)/zoom;v=((e.clientY-b.top)/b.height+oy)/zoom;draw()};
+el('zoom').onclick=()=>{zoom=zoom===1?3:1;draw()};el('ac').onclick=()=>{fit=false;draw()};el('fit').onclick=()=>{fit=true;draw()};
+el('size').textContent='55 tiles · '+Math.round(data.bytes/1024)+' KiB of compressed map data';draw()
+</script></html>

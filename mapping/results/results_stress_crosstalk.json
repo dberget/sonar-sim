@@ -1,0 +1,52 @@
+{
+ "mismatch + crosstalk 15%": {
+  "3 receivers, phase": {
+   "covered_pct": 84,
+   "err_cm": 10,
+   "err_near_cm": 7,
+   "err_far_cm": 16,
+   "err_on_structure_cm": 12,
+   "worst10_cm": 51
+  },
+  "4 receivers, plain": {
+   "covered_pct": 95,
+   "err_cm": 30,
+   "err_near_cm": 14,
+   "err_far_cm": 54,
+   "err_on_structure_cm": 32,
+   "worst10_cm": 83
+  },
+  "4 receivers, adaptive": {
+   "covered_pct": 95,
+   "err_cm": 30,
+   "err_near_cm": 13,
+   "err_far_cm": 58,
+   "err_on_structure_cm": 33,
+   "worst10_cm": 85
+  },
+  "6 receivers, plain": {
+   "covered_pct": 95,
+   "err_cm": 6,
+   "err_near_cm": 3,
+   "err_far_cm": 9,
+   "err_on_structure_cm": 6,
+   "worst10_cm": 42
+  },
+  "6 receivers, adaptive": {
+   "covered_pct": 95,
+   "err_cm": 7,
+   "err_near_cm": 4,
+   "err_far_cm": 10,
+   "err_on_structure_cm": 8,
+   "worst10_cm": 43
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 12,
+   "err_near_cm": 6,
+   "err_far_cm": 17,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 53
+  }
+ }
+}

@@ -1,0 +1,34 @@
+[
+ {
+  "unit": "LVS34",
+  "elements": 468,
+  "smallest_gap_to_outline_mm": 1.5,
+  "smallest_gap_to_sides_mm": 6.55,
+  "smallest_gap_between_strips_mm": 10.3,
+  "parts_take_up_mm": [
+   145.9,
+   65.4,
+   34.7
+  ],
+  "fits": true,
+  "steepest_tilt_that_still_fits_deg": 27.0,
+  "largest_active_face_mm": {
+   "length": 156.7,
+   "width_each": 10.9,
+   "how": "161.7 less two 2.5 mm walls; 47.8 / 3 less two 2.5 mm walls. Walls are a guess"
+  }
+ },
+ {
+  "unit": "LVS32",
+  "elements": 288,
+  "smallest_gap_to_outline_mm": 1.5,
+  "smallest_gap_to_sides_mm": 5.9,
+  "smallest_gap_between_strips_mm": 9.3,
+  "parts_take_up_mm": [
+   90.2,
+   43.7,
+   32.7
+  ],
+  "fits": true
+ }
+]

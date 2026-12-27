@@ -1,0 +1,362 @@
+{
+ "glassy mirror, perfect receivers | 6 receivers, close (8 mm)": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 3,
+   "err_near_cm": 2,
+   "err_far_cm": 5,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 15
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, perfect receivers | 6 receivers, wide (40 mm, ChatGPT)": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 2,
+   "err_near_cm": 1,
+   "err_far_cm": 3,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 9
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, perfect receivers | 4 receivers, wide (24 mm, ChatGPT)": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 3,
+   "err_near_cm": 1,
+   "err_far_cm": 7,
+   "err_on_structure_cm": 5,
+   "worst10_cm": 13
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, perfect receivers | 12 receivers, very wide (120 mm, ChatGPT)": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 2,
+   "err_near_cm": 2,
+   "err_far_cm": 3,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 5
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, flawed receivers | 6 receivers, close (8 mm)": {
+  "m": {
+   "covered_pct": 38,
+   "err_cm": 6,
+   "err_near_cm": 4,
+   "err_far_cm": 9,
+   "err_on_structure_cm": 7,
+   "worst10_cm": 24
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, flawed receivers | 6 receivers, wide (40 mm, ChatGPT)": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 3,
+   "err_near_cm": 2,
+   "err_far_cm": 5,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 11
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, flawed receivers | 4 receivers, wide (24 mm, ChatGPT)": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 3,
+   "err_near_cm": 2,
+   "err_far_cm": 6,
+   "err_on_structure_cm": 5,
+   "worst10_cm": 12
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, flawed receivers | 12 receivers, very wide (120 mm, ChatGPT)": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 2,
+   "err_near_cm": 2,
+   "err_far_cm": 2,
+   "err_on_structure_cm": 2,
+   "worst10_cm": 4
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, flawed receivers, upward sound blocked | 6 receivers, close (8 mm)": {
+  "m": {
+   "covered_pct": 38,
+   "err_cm": 6,
+   "err_near_cm": 5,
+   "err_far_cm": 8,
+   "err_on_structure_cm": 6,
+   "worst10_cm": 22
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, flawed receivers, upward sound blocked | 6 receivers, wide (40 mm, ChatGPT)": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 3,
+   "err_near_cm": 2,
+   "err_far_cm": 4,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 8
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, flawed receivers, upward sound blocked | 4 receivers, wide (24 mm, ChatGPT)": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 2,
+   "err_near_cm": 2,
+   "err_far_cm": 3,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 7
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, flawed receivers, upward sound blocked | 12 receivers, very wide (120 mm, ChatGPT)": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 3,
+   "err_near_cm": 2,
+   "err_far_cm": 3,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 5
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, badly flawed receivers, upward sound blocked | 6 receivers, close (8 mm)": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 13,
+   "err_near_cm": 6,
+   "err_far_cm": 19,
+   "err_on_structure_cm": 13,
+   "worst10_cm": 82
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, badly flawed receivers, upward sound blocked | 6 receivers, wide (40 mm, ChatGPT)": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 4,
+   "err_near_cm": 3,
+   "err_far_cm": 6,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 16
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, badly flawed receivers, upward sound blocked | 4 receivers, wide (24 mm, ChatGPT)": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 8,
+   "err_near_cm": 5,
+   "err_far_cm": 13,
+   "err_on_structure_cm": 9,
+   "worst10_cm": 22
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, badly flawed receivers, upward sound blocked | 12 receivers, very wide (120 mm, ChatGPT)": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 3,
+   "err_near_cm": 2,
+   "err_far_cm": 3,
+   "err_on_structure_cm": 2,
+   "worst10_cm": 5
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "10 cm waves, flawed receivers, upward sound blocked, roll error 0.3 deg | 6 receivers, close (8 mm)": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 7,
+   "err_near_cm": 5,
+   "err_far_cm": 10,
+   "err_on_structure_cm": 7,
+   "worst10_cm": 24
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "10 cm waves, flawed receivers, upward sound blocked, roll error 0.3 deg | 6 receivers, wide (40 mm, ChatGPT)": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 4,
+   "err_near_cm": 2,
+   "err_far_cm": 6,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 11
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "10 cm waves, flawed receivers, upward sound blocked, roll error 0.3 deg | 4 receivers, wide (24 mm, ChatGPT)": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 3,
+   "err_near_cm": 2,
+   "err_far_cm": 5,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 10
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "10 cm waves, flawed receivers, upward sound blocked, roll error 0.3 deg | 12 receivers, very wide (120 mm, ChatGPT)": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 4,
+   "err_near_cm": 2,
+   "err_far_cm": 5,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 9
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ }
+}

@@ -1,0 +1,362 @@
+{
+ "no surface bounce, perfect receivers | Navico patent, 2 receivers": {
+  "m": {
+   "covered_pct": 34,
+   "err_cm": 3,
+   "err_near_cm": 1,
+   "err_far_cm": 14,
+   "err_on_structure_cm": 7,
+   "worst10_cm": 38
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "no surface bounce, perfect receivers | Navico patent, 3 rows": {
+  "m": {
+   "covered_pct": 33,
+   "err_cm": 2,
+   "err_near_cm": 1,
+   "err_far_cm": 5,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 11
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "no surface bounce, perfect receivers | EdgeTech manual, 10 receivers": {
+  "m": {
+   "covered_pct": 38,
+   "err_cm": 2,
+   "err_near_cm": 1,
+   "err_far_cm": 4,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 8
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "no surface bounce, perfect receivers | ours, 6 close together": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 2,
+   "err_near_cm": 1,
+   "err_far_cm": 4,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 12
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "no surface bounce, perfect receivers | ours, 6 spread over 40 mm": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 2,
+   "err_near_cm": 2,
+   "err_far_cm": 2,
+   "err_on_structure_cm": 2,
+   "worst10_cm": 5
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, flawed receivers | Navico patent, 2 receivers": {
+  "m": {
+   "covered_pct": 35,
+   "err_cm": 45,
+   "err_near_cm": 15,
+   "err_far_cm": 95,
+   "err_on_structure_cm": 80,
+   "worst10_cm": 146
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, flawed receivers | Navico patent, 3 rows": {
+  "m": {
+   "covered_pct": 28,
+   "err_cm": 10,
+   "err_near_cm": 6,
+   "err_far_cm": 48,
+   "err_on_structure_cm": 25,
+   "worst10_cm": 69
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, flawed receivers | EdgeTech manual, 10 receivers": {
+  "m": {
+   "covered_pct": 38,
+   "err_cm": 3,
+   "err_near_cm": 2,
+   "err_far_cm": 5,
+   "err_on_structure_cm": 6,
+   "worst10_cm": 13
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, flawed receivers | ours, 6 close together": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 7,
+   "err_near_cm": 3,
+   "err_far_cm": 19,
+   "err_on_structure_cm": 14,
+   "worst10_cm": 38
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "glassy mirror, flawed receivers | ours, 6 spread over 40 mm": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 2,
+   "err_near_cm": 2,
+   "err_far_cm": 4,
+   "err_on_structure_cm": 3,
+   "worst10_cm": 10
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "10 cm waves, flawed receivers, roll error 0.3 deg | Navico patent, 2 receivers": {
+  "m": {
+   "covered_pct": 35,
+   "err_cm": 46,
+   "err_near_cm": 15,
+   "err_far_cm": 97,
+   "err_on_structure_cm": 80,
+   "worst10_cm": 147
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "10 cm waves, flawed receivers, roll error 0.3 deg | Navico patent, 3 rows": {
+  "m": {
+   "covered_pct": 28,
+   "err_cm": 10,
+   "err_near_cm": 6,
+   "err_far_cm": 46,
+   "err_on_structure_cm": 24,
+   "worst10_cm": 69
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "10 cm waves, flawed receivers, roll error 0.3 deg | EdgeTech manual, 10 receivers": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 4,
+   "err_near_cm": 3,
+   "err_far_cm": 6,
+   "err_on_structure_cm": 6,
+   "worst10_cm": 14
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "10 cm waves, flawed receivers, roll error 0.3 deg | ours, 6 close together": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 8,
+   "err_near_cm": 3,
+   "err_far_cm": 19,
+   "err_on_structure_cm": 14,
+   "worst10_cm": 38
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "10 cm waves, flawed receivers, roll error 0.3 deg | ours, 6 spread over 40 mm": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 3,
+   "err_near_cm": 2,
+   "err_far_cm": 6,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 12
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "same waves, upward sound blocked 15 dB | Navico patent, 2 receivers": {
+  "m": {
+   "covered_pct": 33,
+   "err_cm": 28,
+   "err_near_cm": 15,
+   "err_far_cm": 66,
+   "err_on_structure_cm": 39,
+   "worst10_cm": 105
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "same waves, upward sound blocked 15 dB | Navico patent, 3 rows": {
+  "m": {
+   "covered_pct": 33,
+   "err_cm": 8,
+   "err_near_cm": 6,
+   "err_far_cm": 13,
+   "err_on_structure_cm": 9,
+   "worst10_cm": 22
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "same waves, upward sound blocked 15 dB | EdgeTech manual, 10 receivers": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 4,
+   "err_near_cm": 3,
+   "err_far_cm": 6,
+   "err_on_structure_cm": 6,
+   "worst10_cm": 13
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "same waves, upward sound blocked 15 dB | ours, 6 close together": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 7,
+   "err_near_cm": 3,
+   "err_far_cm": 15,
+   "err_on_structure_cm": 11,
+   "worst10_cm": 26
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ },
+ "same waves, upward sound blocked 15 dB | ours, 6 spread over 40 mm": {
+  "m": {
+   "covered_pct": 37,
+   "err_cm": 3,
+   "err_near_cm": 2,
+   "err_far_cm": 5,
+   "err_on_structure_cm": 4,
+   "worst10_cm": 9
+  },
+  "depth line under the boat only": {
+   "covered_pct": 100,
+   "err_cm": 21,
+   "err_near_cm": 10,
+   "err_far_cm": 28,
+   "err_on_structure_cm": 64,
+   "worst10_cm": 70
+  }
+ }
+}

@@ -1,0 +1,178 @@
+{
+"name": "ours: 6 squares in a row",
+"band_Hz": [
+420000.0,
+480000.0
+],
+"shell_mm": null,
+"outline_yz_mm": null,
+"wall_mm": 0,
+"window_mm": 0,
+"sender": {
+"array": "sender",
+"index": 0,
+"wire": "ch0",
+"pos": [
+0.0,
+-10.0,
+0.0
+],
+"ahead": [
+0.0,
+0.0,
+1.0
+],
+"along": [
+0.0,
+1.0,
+0.0
+],
+"size_along": 8.0,
+"size_across": 8.0,
+"depth": 8.0
+},
+"labels": {
+"6 squares, 8 mm, 8.5 mm apart": "../mapping/row.py",
+"sender 10 mm above the row": "guess, so the parts do not overlap"
+},
+"elements": [
+{
+"array": "row",
+"index": 0,
+"wire": "ch0",
+"pos": [
+-21.25,
+0.0,
+0.0
+],
+"ahead": [
+0.0,
+0.0,
+1.0
+],
+"along": [
+0.0,
+1.0,
+0.0
+],
+"size_along": 8.0,
+"size_across": 8.0,
+"depth": 8.0
+},
+{
+"array": "row",
+"index": 1,
+"wire": "ch1",
+"pos": [
+-12.75,
+0.0,
+0.0
+],
+"ahead": [
+0.0,
+0.0,
+1.0
+],
+"along": [
+0.0,
+1.0,
+0.0
+],
+"size_along": 8.0,
+"size_across": 8.0,
+"depth": 8.0
+},
+{
+"array": "row",
+"index": 2,
+"wire": "ch2",
+"pos": [
+-4.25,
+0.0,
+0.0
+],
+"ahead": [
+0.0,
+0.0,
+1.0
+],
+"along": [
+0.0,
+1.0,
+0.0
+],
+"size_along": 8.0,
+"size_across": 8.0,
+"depth": 8.0
+},
+{
+"array": "row",
+"index": 3,
+"wire": "ch3",
+"pos": [
+4.25,
+0.0,
+0.0
+],
+"ahead": [
+0.0,
+0.0,
+1.0
+],
+"along": [
+0.0,
+1.0,
+0.0
+],
+"size_along": 8.0,
+"size_across": 8.0,
+"depth": 8.0
+},
+{
+"array": "row",
+"index": 4,
+"wire": "ch4",
+"pos": [
+12.75,
+0.0,
+0.0
+],
+"ahead": [
+0.0,
+0.0,
+1.0
+],
+"along": [
+0.0,
+1.0,
+0.0
+],
+"size_along": 8.0,
+"size_across": 8.0,
+"depth": 8.0
+},
+{
+"array": "row",
+"index": 5,
+"wire": "ch5",
+"pos": [
+21.25,
+0.0,
+0.0
+],
+"ahead": [
+0.0,
+0.0,
+1.0
+],
+"along": [
+0.0,
+1.0,
+0.0
+],
+"size_along": 8.0,
+"size_across": 8.0,
+"depth": 8.0
+}
+]
+}

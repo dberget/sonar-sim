@@ -1,0 +1,194 @@
+{
+ "mud + rocks + weeds, strong signal, 20 mm visor | Navico patent, 2 receivers": {
+  "covered_pct": 30,
+  "err_cm": 25,
+  "far_cm": 49,
+  "structure_cm": 49,
+  "worst10_cm": 80,
+  "big_misses_pct": 24.4
+ },
+ "mud + rocks + weeds, strong signal, 20 mm visor | 3 close together": {
+  "covered_pct": 35,
+  "err_cm": 10,
+  "far_cm": 21,
+  "structure_cm": 15,
+  "worst10_cm": 45,
+  "big_misses_pct": 8.2
+ },
+ "mud + rocks + weeds, strong signal, 20 mm visor | 6 close together": {
+  "covered_pct": 36,
+  "err_cm": 6,
+  "far_cm": 14,
+  "structure_cm": 11,
+  "worst10_cm": 29,
+  "big_misses_pct": 3.7
+ },
+ "mud + rocks + weeds, strong signal, 20 mm visor | 6 graded over 22 mm": {
+  "covered_pct": 36,
+  "err_cm": 4,
+  "far_cm": 6,
+  "structure_cm": 5,
+  "worst10_cm": 13,
+  "big_misses_pct": 1.5
+ },
+ "mud + rocks + weeds, strong signal, 20 mm visor | 6 spread over 40 mm (ChatGPT)": {
+  "covered_pct": 36,
+  "err_cm": 3,
+  "far_cm": 5,
+  "structure_cm": 5,
+  "worst10_cm": 12,
+  "big_misses_pct": 1.3
+ },
+ "mud + rocks + weeds, strong signal, 20 mm visor | EdgeTech manual, 10 receivers": {
+  "covered_pct": 37,
+  "err_cm": 3,
+  "far_cm": 5,
+  "structure_cm": 4,
+  "worst10_cm": 16,
+  "big_misses_pct": 2.4
+ },
+ "same, weak signal (10 dB on mud at 15 m) | Navico patent, 2 receivers": {
+  "covered_pct": 27,
+  "err_cm": 24,
+  "far_cm": 45,
+  "structure_cm": 43,
+  "worst10_cm": 74,
+  "big_misses_pct": 21.3
+ },
+ "same, weak signal (10 dB on mud at 15 m) | 3 close together": {
+  "covered_pct": 33,
+  "err_cm": 10,
+  "far_cm": 23,
+  "structure_cm": 16,
+  "worst10_cm": 49,
+  "big_misses_pct": 9.6
+ },
+ "same, weak signal (10 dB on mud at 15 m) | 6 close together": {
+  "covered_pct": 35,
+  "err_cm": 5,
+  "far_cm": 13,
+  "structure_cm": 12,
+  "worst10_cm": 30,
+  "big_misses_pct": 4.0
+ },
+ "same, weak signal (10 dB on mud at 15 m) | 6 graded over 22 mm": {
+  "covered_pct": 34,
+  "err_cm": 3,
+  "far_cm": 6,
+  "structure_cm": 4,
+  "worst10_cm": 13,
+  "big_misses_pct": 1.5
+ },
+ "same, weak signal (10 dB on mud at 15 m) | 6 spread over 40 mm (ChatGPT)": {
+  "covered_pct": 34,
+  "err_cm": 3,
+  "far_cm": 5,
+  "structure_cm": 5,
+  "worst10_cm": 12,
+  "big_misses_pct": 1.2
+ },
+ "same, weak signal (10 dB on mud at 15 m) | EdgeTech manual, 10 receivers": {
+  "covered_pct": 36,
+  "err_cm": 3,
+  "far_cm": 6,
+  "structure_cm": 4,
+  "worst10_cm": 19,
+  "big_misses_pct": 3.0
+ },
+ "same, very weak signal (3 dB) | Navico patent, 2 receivers": {
+  "covered_pct": 23,
+  "err_cm": 22,
+  "far_cm": 44,
+  "structure_cm": 35,
+  "worst10_cm": 65,
+  "big_misses_pct": 16.7
+ },
+ "same, very weak signal (3 dB) | 3 close together": {
+  "covered_pct": 30,
+  "err_cm": 9,
+  "far_cm": 24,
+  "structure_cm": 17,
+  "worst10_cm": 46,
+  "big_misses_pct": 8.9
+ },
+ "same, very weak signal (3 dB) | 6 close together": {
+  "covered_pct": 32,
+  "err_cm": 5,
+  "far_cm": 13,
+  "structure_cm": 11,
+  "worst10_cm": 30,
+  "big_misses_pct": 4.5
+ },
+ "same, very weak signal (3 dB) | 6 graded over 22 mm": {
+  "covered_pct": 31,
+  "err_cm": 3,
+  "far_cm": 6,
+  "structure_cm": 5,
+  "worst10_cm": 13,
+  "big_misses_pct": 1.5
+ },
+ "same, very weak signal (3 dB) | 6 spread over 40 mm (ChatGPT)": {
+  "covered_pct": 31,
+  "err_cm": 3,
+  "far_cm": 5,
+  "structure_cm": 5,
+  "worst10_cm": 10,
+  "big_misses_pct": 1.3
+ },
+ "same, very weak signal (3 dB) | EdgeTech manual, 10 receivers": {
+  "covered_pct": 34,
+  "err_cm": 3,
+  "far_cm": 7,
+  "structure_cm": 5,
+  "worst10_cm": 23,
+  "big_misses_pct": 3.8
+ },
+ "strong signal, no visor | Navico patent, 2 receivers": {
+  "covered_pct": 21,
+  "err_cm": 179,
+  "far_cm": 196,
+  "structure_cm": 171,
+  "worst10_cm": 248,
+  "big_misses_pct": 86.6
+ },
+ "strong signal, no visor | 3 close together": {
+  "covered_pct": 36,
+  "err_cm": 23,
+  "far_cm": 112,
+  "structure_cm": 78,
+  "worst10_cm": 199,
+  "big_misses_pct": 35.6
+ },
+ "strong signal, no visor | 6 close together": {
+  "covered_pct": 37,
+  "err_cm": 6,
+  "far_cm": 17,
+  "structure_cm": 12,
+  "worst10_cm": 41,
+  "big_misses_pct": 7.3
+ },
+ "strong signal, no visor | 6 graded over 22 mm": {
+  "covered_pct": 36,
+  "err_cm": 5,
+  "far_cm": 12,
+  "structure_cm": 9,
+  "worst10_cm": 24,
+  "big_misses_pct": 1.9
+ },
+ "strong signal, no visor | 6 spread over 40 mm (ChatGPT)": {
+  "covered_pct": 36,
+  "err_cm": 4,
+  "far_cm": 7,
+  "structure_cm": 7,
+  "worst10_cm": 18,
+  "big_misses_pct": 1.9
+ },
+ "strong signal, no visor | EdgeTech manual, 10 receivers": {
+  "covered_pct": 37,
+  "err_cm": 3,
+  "far_cm": 5,
+  "structure_cm": 4,
+  "worst10_cm": 16,
+  "big_misses_pct": 2.7
+ }
+}

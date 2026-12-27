@@ -1,0 +1,5 @@
+design,mode,channels,adc_qty,quad_amp_qty,discrete_usd,discrete_100pc_rates_usd,afe8_qty,afe_usd
+A,one-bank,12,12,9,101.67,78.73,2,296.76
+A,both,24,24,18,187.39,157.45,3,445.14
+B,one-bank,24,24,18,187.39,157.45,3,445.14
+B,both,48,48,36,346.27,314.91,6,890.28

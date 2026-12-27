@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+.DS_Store
+.ruff_cache/
+# Large intermediates the scripts write
+*.npz
+*.npy
+*.pt
+*.log
+# Large drawings the survey scripts write that no write-up uses
+mapping/pod/lake/adaptive/atlas.pdf
+mapping/pod/lake/adaptive/*_weak.png
+mapping/pod/lake/adaptive/chart_nominal.png
+mapping/pod/lake/adaptive/shallow/shallow.pdf
+mapping/pod/lake/adaptive/shallow/full.png
+mapping/pod/lake/lake24.png
+mapping/pod/lake/contours.png
+mapping/pod/lake/chart.png
+arrays/results/split468.png
+mapping/pod/modes/terrain/fleet/routes.png

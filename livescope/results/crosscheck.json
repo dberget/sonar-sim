@@ -1,0 +1,14 @@
+{
+ "390 kHz": {
+  "agreement": 0.999,
+  "leftover_dB": -27.2
+ },
+ "450 kHz": {
+  "agreement": 0.9987,
+  "leftover_dB": -25.9
+ },
+ "510 kHz": {
+  "agreement": 0.9984,
+  "leftover_dB": -24.9
+ }
+}

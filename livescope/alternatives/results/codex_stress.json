@@ -1,0 +1,98 @@
+{
+ "X plain": {
+  "-45": {
+   "right_pct": 77.3,
+   "spacing_right_pct": 77.3,
+   "trials": 176
+  },
+  "-55": {
+   "right_pct": 68.8,
+   "spacing_right_pct": 68.8,
+   "trials": 176
+  }
+ },
+ "X speed": {
+  "-45": {
+   "right_pct": 34.7,
+   "spacing_right_pct": 75.6,
+   "trials": 176
+  },
+  "-55": {
+   "right_pct": 34.7,
+   "spacing_right_pct": 67.0,
+   "trials": 176
+  }
+ },
+ "X pieces": {
+  "-45": {
+   "right_pct": 75.0,
+   "spacing_right_pct": 75.0,
+   "trials": 176
+  },
+  "-55": {
+   "right_pct": 34.7,
+   "spacing_right_pct": 34.7,
+   "trials": 176
+  }
+ },
+ "X three": {
+  "-45": {
+   "right_pct": 4.5,
+   "spacing_right_pct": 7.4,
+   "trials": 176
+  },
+  "-55": {
+   "right_pct": 4.5,
+   "spacing_right_pct": 5.7,
+   "trials": 176
+  }
+ },
+ "180x32 plain": {
+  "-45": {
+   "right_pct": 98.9,
+   "spacing_right_pct": 98.9,
+   "trials": 176
+  },
+  "-55": {
+   "right_pct": 96.0,
+   "spacing_right_pct": 96.0,
+   "trials": 176
+  }
+ },
+ "180x32 speed": {
+  "-45": {
+   "right_pct": 37.5,
+   "spacing_right_pct": 98.9,
+   "trials": 176
+  },
+  "-55": {
+   "right_pct": 36.4,
+   "spacing_right_pct": 96.0,
+   "trials": 176
+  }
+ },
+ "180x32 pieces": {
+  "-45": {
+   "right_pct": 98.3,
+   "spacing_right_pct": 98.3,
+   "trials": 176
+  },
+  "-55": {
+   "right_pct": 25.0,
+   "spacing_right_pct": 25.0,
+   "trials": 176
+  }
+ },
+ "180x32 three": {
+  "-45": {
+   "right_pct": 32.4,
+   "spacing_right_pct": 35.8,
+   "trials": 176
+  },
+  "-55": {
+   "right_pct": 31.2,
+   "spacing_right_pct": 35.2,
+   "trials": 176
+  }
+ }
+}

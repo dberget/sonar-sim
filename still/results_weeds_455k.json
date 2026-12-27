@@ -1,0 +1,308 @@
+[
+ {
+  "range_m": 10.0,
+  "watts": 20.0,
+  "sway_mm": 0.2,
+  "weeds_mm": 0.0,
+  "scenes": 100,
+  "normal picture": {
+   "false_alarm_pct": 8.0,
+   "4 mm body motion, -45 dB": 86.0,
+   "4 mm body motion, -55 dB": 5.0,
+   "1 mm body motion, -45 dB": 83.0,
+   "1 mm body motion, -55 dB": 5.0,
+   "0.2 mm (almost frozen), -45 dB": 69.0,
+   "0.2 mm (almost frozen), -55 dB": 5.0,
+   "drifting 2 cm/s, -45 dB": 53.0,
+   "drifting 2 cm/s, -55 dB": 5.0
+  },
+  "picture minus average picture": {
+   "false_alarm_pct": 6.0,
+   "4 mm body motion, -45 dB": 89.0,
+   "4 mm body motion, -55 dB": 100.0,
+   "1 mm body motion, -45 dB": 82.0,
+   "1 mm body motion, -55 dB": 98.0,
+   "0.2 mm (almost frozen), -45 dB": 76.0,
+   "0.2 mm (almost frozen), -55 dB": 91.0,
+   "drifting 2 cm/s, -45 dB": 95.0,
+   "drifting 2 cm/s, -55 dB": 100.0
+  },
+  "phase subtraction": {
+   "false_alarm_pct": 2.0,
+   "4 mm body motion, -45 dB": 100.0,
+   "4 mm body motion, -55 dB": 1.0,
+   "1 mm body motion, -45 dB": 99.0,
+   "1 mm body motion, -55 dB": 1.0,
+   "0.2 mm (almost frozen), -45 dB": 48.0,
+   "0.2 mm (almost frozen), -55 dB": 2.0,
+   "drifting 2 cm/s, -45 dB": 95.0,
+   "drifting 2 cm/s, -55 dB": 0.0
+  },
+  "phase subtraction, self-steadied": {
+   "false_alarm_pct": 5.0,
+   "4 mm body motion, -45 dB": 100.0,
+   "4 mm body motion, -55 dB": 100.0,
+   "1 mm body motion, -45 dB": 100.0,
+   "1 mm body motion, -55 dB": 100.0,
+   "0.2 mm (almost frozen), -45 dB": 100.0,
+   "0.2 mm (almost frozen), -55 dB": 100.0,
+   "drifting 2 cm/s, -45 dB": 100.0,
+   "drifting 2 cm/s, -55 dB": 100.0
+  }
+ },
+ {
+  "range_m": 10.0,
+  "watts": 20.0,
+  "sway_mm": 0.2,
+  "weeds_mm": 0.03,
+  "scenes": 100,
+  "normal picture": {
+   "false_alarm_pct": 7.0,
+   "4 mm body motion, -45 dB": 88.0,
+   "4 mm body motion, -55 dB": 5.0,
+   "1 mm body motion, -45 dB": 85.0,
+   "1 mm body motion, -55 dB": 5.0,
+   "0.2 mm (almost frozen), -45 dB": 71.0,
+   "0.2 mm (almost frozen), -55 dB": 5.0,
+   "drifting 2 cm/s, -45 dB": 52.0,
+   "drifting 2 cm/s, -55 dB": 5.0
+  },
+  "picture minus average picture": {
+   "false_alarm_pct": 2.0,
+   "4 mm body motion, -45 dB": 89.0,
+   "4 mm body motion, -55 dB": 100.0,
+   "1 mm body motion, -45 dB": 82.0,
+   "1 mm body motion, -55 dB": 98.0,
+   "0.2 mm (almost frozen), -45 dB": 76.0,
+   "0.2 mm (almost frozen), -55 dB": 57.0,
+   "drifting 2 cm/s, -45 dB": 95.0,
+   "drifting 2 cm/s, -55 dB": 100.0
+  },
+  "phase subtraction": {
+   "false_alarm_pct": 3.0,
+   "4 mm body motion, -45 dB": 100.0,
+   "4 mm body motion, -55 dB": 1.0,
+   "1 mm body motion, -45 dB": 99.0,
+   "1 mm body motion, -55 dB": 2.0,
+   "0.2 mm (almost frozen), -45 dB": 52.0,
+   "0.2 mm (almost frozen), -55 dB": 2.0,
+   "drifting 2 cm/s, -45 dB": 98.0,
+   "drifting 2 cm/s, -55 dB": 0.0
+  },
+  "phase subtraction, self-steadied": {
+   "false_alarm_pct": 11.0,
+   "4 mm body motion, -45 dB": 100.0,
+   "4 mm body motion, -55 dB": 100.0,
+   "1 mm body motion, -45 dB": 100.0,
+   "1 mm body motion, -55 dB": 100.0,
+   "0.2 mm (almost frozen), -45 dB": 100.0,
+   "0.2 mm (almost frozen), -55 dB": 97.0,
+   "drifting 2 cm/s, -45 dB": 100.0,
+   "drifting 2 cm/s, -55 dB": 100.0
+  }
+ },
+ {
+  "range_m": 10.0,
+  "watts": 20.0,
+  "sway_mm": 0.2,
+  "weeds_mm": 0.05,
+  "scenes": 100,
+  "normal picture": {
+   "false_alarm_pct": 7.0,
+   "4 mm body motion, -45 dB": 89.0,
+   "4 mm body motion, -55 dB": 5.0,
+   "1 mm body motion, -45 dB": 88.0,
+   "1 mm body motion, -55 dB": 5.0,
+   "0.2 mm (almost frozen), -45 dB": 73.0,
+   "0.2 mm (almost frozen), -55 dB": 6.0,
+   "drifting 2 cm/s, -45 dB": 53.0,
+   "drifting 2 cm/s, -55 dB": 5.0
+  },
+  "picture minus average picture": {
+   "false_alarm_pct": 1.0,
+   "4 mm body motion, -45 dB": 89.0,
+   "4 mm body motion, -55 dB": 95.0,
+   "1 mm body motion, -45 dB": 83.0,
+   "1 mm body motion, -55 dB": 92.0,
+   "0.2 mm (almost frozen), -45 dB": 60.0,
+   "0.2 mm (almost frozen), -55 dB": 18.0,
+   "drifting 2 cm/s, -45 dB": 96.0,
+   "drifting 2 cm/s, -55 dB": 64.0
+  },
+  "phase subtraction": {
+   "false_alarm_pct": 3.0,
+   "4 mm body motion, -45 dB": 100.0,
+   "4 mm body motion, -55 dB": 0.0,
+   "1 mm body motion, -45 dB": 99.0,
+   "1 mm body motion, -55 dB": 3.0,
+   "0.2 mm (almost frozen), -45 dB": 56.0,
+   "0.2 mm (almost frozen), -55 dB": 2.0,
+   "drifting 2 cm/s, -45 dB": 99.0,
+   "drifting 2 cm/s, -55 dB": 1.0
+  },
+  "phase subtraction, self-steadied": {
+   "false_alarm_pct": 7.0,
+   "4 mm body motion, -45 dB": 100.0,
+   "4 mm body motion, -55 dB": 100.0,
+   "1 mm body motion, -45 dB": 100.0,
+   "1 mm body motion, -55 dB": 100.0,
+   "0.2 mm (almost frozen), -45 dB": 100.0,
+   "0.2 mm (almost frozen), -55 dB": 72.0,
+   "drifting 2 cm/s, -45 dB": 100.0,
+   "drifting 2 cm/s, -55 dB": 100.0
+  }
+ },
+ {
+  "range_m": 10.0,
+  "watts": 20.0,
+  "sway_mm": 0.2,
+  "weeds_mm": 0.1,
+  "scenes": 100,
+  "normal picture": {
+   "false_alarm_pct": 5.0,
+   "4 mm body motion, -45 dB": 92.0,
+   "4 mm body motion, -55 dB": 3.0,
+   "1 mm body motion, -45 dB": 90.0,
+   "1 mm body motion, -55 dB": 2.0,
+   "0.2 mm (almost frozen), -45 dB": 72.0,
+   "0.2 mm (almost frozen), -55 dB": 3.0,
+   "drifting 2 cm/s, -45 dB": 52.0,
+   "drifting 2 cm/s, -55 dB": 3.0
+  },
+  "picture minus average picture": {
+   "false_alarm_pct": 1.0,
+   "4 mm body motion, -45 dB": 86.0,
+   "4 mm body motion, -55 dB": 20.0,
+   "1 mm body motion, -45 dB": 79.0,
+   "1 mm body motion, -55 dB": 27.0,
+   "0.2 mm (almost frozen), -45 dB": 23.0,
+   "0.2 mm (almost frozen), -55 dB": 1.0,
+   "drifting 2 cm/s, -45 dB": 82.0,
+   "drifting 2 cm/s, -55 dB": 9.0
+  },
+  "phase subtraction": {
+   "false_alarm_pct": 3.0,
+   "4 mm body motion, -45 dB": 100.0,
+   "4 mm body motion, -55 dB": 1.0,
+   "1 mm body motion, -45 dB": 99.0,
+   "1 mm body motion, -55 dB": 2.0,
+   "0.2 mm (almost frozen), -45 dB": 62.0,
+   "0.2 mm (almost frozen), -55 dB": 3.0,
+   "drifting 2 cm/s, -45 dB": 100.0,
+   "drifting 2 cm/s, -55 dB": 1.0
+  },
+  "phase subtraction, self-steadied": {
+   "false_alarm_pct": 6.0,
+   "4 mm body motion, -45 dB": 100.0,
+   "4 mm body motion, -55 dB": 100.0,
+   "1 mm body motion, -45 dB": 100.0,
+   "1 mm body motion, -55 dB": 99.0,
+   "0.2 mm (almost frozen), -45 dB": 98.0,
+   "0.2 mm (almost frozen), -55 dB": 9.0,
+   "drifting 2 cm/s, -45 dB": 100.0,
+   "drifting 2 cm/s, -55 dB": 96.0
+  }
+ },
+ {
+  "range_m": 10.0,
+  "watts": 20.0,
+  "sway_mm": 0.2,
+  "weeds_mm": 0.2,
+  "scenes": 100,
+  "normal picture": {
+   "false_alarm_pct": 4.0,
+   "4 mm body motion, -45 dB": 100.0,
+   "4 mm body motion, -55 dB": 3.0,
+   "1 mm body motion, -45 dB": 100.0,
+   "1 mm body motion, -55 dB": 5.0,
+   "0.2 mm (almost frozen), -45 dB": 87.0,
+   "0.2 mm (almost frozen), -55 dB": 4.0,
+   "drifting 2 cm/s, -45 dB": 74.0,
+   "drifting 2 cm/s, -55 dB": 2.0
+  },
+  "picture minus average picture": {
+   "false_alarm_pct": 1.0,
+   "4 mm body motion, -45 dB": 33.0,
+   "4 mm body motion, -55 dB": 2.0,
+   "1 mm body motion, -45 dB": 35.0,
+   "1 mm body motion, -55 dB": 0.0,
+   "0.2 mm (almost frozen), -45 dB": 4.0,
+   "0.2 mm (almost frozen), -55 dB": 1.0,
+   "drifting 2 cm/s, -45 dB": 20.0,
+   "drifting 2 cm/s, -55 dB": 2.0
+  },
+  "phase subtraction": {
+   "false_alarm_pct": 2.0,
+   "4 mm body motion, -45 dB": 100.0,
+   "4 mm body motion, -55 dB": 5.0,
+   "1 mm body motion, -45 dB": 100.0,
+   "1 mm body motion, -55 dB": 4.0,
+   "0.2 mm (almost frozen), -45 dB": 69.0,
+   "0.2 mm (almost frozen), -55 dB": 2.0,
+   "drifting 2 cm/s, -45 dB": 100.0,
+   "drifting 2 cm/s, -55 dB": 4.0
+  },
+  "phase subtraction, self-steadied": {
+   "false_alarm_pct": 7.0,
+   "4 mm body motion, -45 dB": 100.0,
+   "4 mm body motion, -55 dB": 23.0,
+   "1 mm body motion, -45 dB": 100.0,
+   "1 mm body motion, -55 dB": 22.0,
+   "0.2 mm (almost frozen), -45 dB": 51.0,
+   "0.2 mm (almost frozen), -55 dB": 5.0,
+   "drifting 2 cm/s, -45 dB": 100.0,
+   "drifting 2 cm/s, -55 dB": 15.0
+  }
+ },
+ {
+  "range_m": 10.0,
+  "watts": 20.0,
+  "sway_mm": 0.2,
+  "weeds_mm": 0.5,
+  "scenes": 100,
+  "normal picture": {
+   "false_alarm_pct": 1.0,
+   "4 mm body motion, -45 dB": 100.0,
+   "4 mm body motion, -55 dB": 1.0,
+   "1 mm body motion, -45 dB": 100.0,
+   "1 mm body motion, -55 dB": 0.0,
+   "0.2 mm (almost frozen), -45 dB": 100.0,
+   "0.2 mm (almost frozen), -55 dB": 2.0,
+   "drifting 2 cm/s, -45 dB": 92.0,
+   "drifting 2 cm/s, -55 dB": 0.0
+  },
+  "picture minus average picture": {
+   "false_alarm_pct": 3.0,
+   "4 mm body motion, -45 dB": 21.0,
+   "4 mm body motion, -55 dB": 1.0,
+   "1 mm body motion, -45 dB": 32.0,
+   "1 mm body motion, -55 dB": 4.0,
+   "0.2 mm (almost frozen), -45 dB": 22.0,
+   "0.2 mm (almost frozen), -55 dB": 2.0,
+   "drifting 2 cm/s, -45 dB": 14.0,
+   "drifting 2 cm/s, -55 dB": 1.0
+  },
+  "phase subtraction": {
+   "false_alarm_pct": 2.0,
+   "4 mm body motion, -45 dB": 100.0,
+   "4 mm body motion, -55 dB": 2.0,
+   "1 mm body motion, -45 dB": 100.0,
+   "1 mm body motion, -55 dB": 4.0,
+   "0.2 mm (almost frozen), -45 dB": 83.0,
+   "0.2 mm (almost frozen), -55 dB": 2.0,
+   "drifting 2 cm/s, -45 dB": 100.0,
+   "drifting 2 cm/s, -55 dB": 2.0
+  },
+  "phase subtraction, self-steadied": {
+   "false_alarm_pct": 4.0,
+   "4 mm body motion, -45 dB": 100.0,
+   "4 mm body motion, -55 dB": 8.0,
+   "1 mm body motion, -45 dB": 100.0,
+   "1 mm body motion, -55 dB": 8.0,
+   "0.2 mm (almost frozen), -45 dB": 17.0,
+   "0.2 mm (almost frozen), -55 dB": 3.0,
+   "drifting 2 cm/s, -45 dB": 100.0,
+   "drifting 2 cm/s, -55 dB": 6.0
+  }
+ }
+]

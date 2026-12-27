@@ -1,0 +1,311 @@
+[
+ {
+  "family": "sunflower broad",
+  "q": {
+   "wc": 3.5,
+   "wl": 0.8423076923076923,
+   "ga": 2.399963,
+   "p": 0.590051742258789,
+   "fx": 0.9531750326611304,
+   "fu": 0.8814764549664955
+  },
+  "score": 3.01,
+  "coverage": 100.0,
+  "gap": 1.5,
+  "updown": 1.097,
+  "leftright": 2.175,
+  "ghost": -27.452,
+  "worst_ghost": -27.152,
+  "haze": -35.355,
+  "strength": 75.452,
+  "lines": 468,
+  "pings": 1
+ },
+ {
+  "family": "sunflower edge",
+  "q": {
+   "wc": 3.5,
+   "wl": 0.8423076923076923,
+   "ga": 2.399963,
+   "p": 0.44016716920531557,
+   "fx": 0.9639120612364651,
+   "fu": 0.9639057113014172
+  },
+  "score": 2.193,
+  "coverage": 100.0,
+  "gap": 1.5,
+  "updown": 0.879,
+  "leftright": 3.393,
+  "ghost": -22.46,
+  "worst_ghost": -20.905,
+  "haze": -35.549,
+  "strength": 75.452,
+  "lines": 468,
+  "pings": 1
+ },
+ {
+  "family": "curved sunflower broad",
+  "q": {
+   "wc": 3.5,
+   "wl": 0.8423076923076923,
+   "ga": 2.399963,
+   "p": 0.5671883778846725,
+   "fx": 0.9918134470587698,
+   "R": 89.75480265149345,
+   "A": 55.103548314571455
+  },
+  "score": 2.167,
+  "coverage": 100.0,
+  "gap": 1.53,
+  "updown": 0.861,
+  "leftright": 2.069,
+  "ghost": -21.188,
+  "worst_ghost": -13.801,
+  "haze": -34.222,
+  "strength": 74.915,
+  "lines": 468,
+  "pings": 1
+ },
+ {
+  "family": "uneven strips edge",
+  "q": {
+   "wc": 4.7,
+   "L": 148.63855411287108,
+   "s": 0.06207171728017331,
+   "seed": 751623289,
+   "x": [
+    -17.31185151249207,
+    3.3420959123288103,
+    8.311091913047182
+   ],
+   "cols": 6
+  },
+  "score": 1.778,
+  "coverage": 100.0,
+  "gap": 1.5,
+  "updown": 0.786,
+  "leftright": 3.772,
+  "ghost": -16.303,
+  "worst_ghost": -12.045,
+  "haze": -37.501,
+  "strength": 77.638,
+  "lines": 468,
+  "pings": 1
+ },
+ {
+  "family": "uneven strips broad",
+  "q": {
+   "wc": 4.7,
+   "L": 143.55059196194475,
+   "s": 0.05178963782788884,
+   "seed": 683096070,
+   "x": [
+    -14.891321338579953,
+    3.9908938617365726,
+    9.905733418359553
+   ],
+   "cols": 6
+  },
+  "score": 1.761,
+  "coverage": 100.0,
+  "gap": 1.5,
+  "updown": 0.811,
+  "leftright": 3.913,
+  "ghost": -16.556,
+  "worst_ghost": -12.662,
+  "haze": -37.646,
+  "strength": 77.64,
+  "lines": 468,
+  "pings": 1
+ },
+ {
+  "family": "curved",
+  "q": {
+   "R": 168.01427156183723,
+   "A": 25.097242461260446,
+   "cols": 6,
+   "wc": 4.7,
+   "gap": 2.0014552223846973,
+   "stag": 0.579978853177978,
+   "use": "edge",
+   "jit": 4.987648648439285,
+   "seed": 580655868
+  },
+  "score": 1.546,
+  "coverage": 100.0,
+  "gap": 1.53,
+  "updown": 0.8,
+  "leftright": 2.874,
+  "ghost": -14.663,
+  "worst_ghost": -11.018,
+  "haze": -36.113,
+  "strength": 77.558,
+  "lines": 468,
+  "pings": 1
+ },
+ {
+  "family": "curved sunflower edge",
+  "q": {
+   "wc": 1.37875,
+   "wl": 0.8423076923076923,
+   "ga": 2.399963,
+   "p": 0.605523861228283,
+   "fx": 0.9988870395093383,
+   "R": 140.77762081172938,
+   "A": 30.423842567686464
+  },
+  "score": 0.871,
+  "coverage": 100.0,
+  "gap": 1.53,
+  "updown": 0.953,
+  "leftright": 3.395,
+  "ghost": -23.692,
+  "worst_ghost": -14.881,
+  "haze": -34.218,
+  "strength": 67.667,
+  "lines": 468,
+  "pings": 1
+ },
+ {
+  "family": "X, separate",
+  "q": {
+   "tilt": 11.77655135817507,
+   "lane": 5.556298847456295,
+   "wc": 4.7,
+   "s": 0.04781209505208878,
+   "seed": 899832025
+  },
+  "score": 0.313,
+  "coverage": 100.0,
+  "gap": 1.5,
+  "updown": 0.785,
+  "leftright": 7.177,
+  "ghost": -11.08,
+  "worst_ghost": -6.346,
+  "haze": -35.987,
+  "strength": 77.603,
+  "lines": 468,
+  "pings": 1
+ },
+ {
+  "family": "strips facing sideways, wired",
+  "q": {
+   "roll": 5.767767799496289,
+   "tilt": 22.833980038939274,
+   "lane": 14.29360647084609,
+   "wc": 4.7
+  },
+  "score": -0.292,
+  "coverage": 97.9,
+  "gap": 1.5,
+  "updown": 0.939,
+  "leftright": 23.445,
+  "ghost": -20.129,
+  "worst_ghost": -11.345,
+  "haze": -42.773,
+  "strength": 69.49,
+  "lines": 12,
+  "pings": 2
+ },
+ {
+  "family": "strips facing sideways, separate",
+  "q": {
+   "roll": 26.645587000589497,
+   "tilt": 17.044467265130702,
+   "lane": 14.810632742283275,
+   "wc": 4.7
+  },
+  "score": -0.632,
+  "coverage": 100.0,
+  "gap": 1.5,
+  "updown": 0.819,
+  "leftright": 15.757,
+  "ghost": -16.817,
+  "worst_ghost": -1.697,
+  "haze": -36.443,
+  "strength": 69.738,
+  "lines": 468,
+  "pings": 1
+ },
+ {
+  "family": "zigzag X, wired",
+  "q": {
+   "K": 4,
+   "wc": 3.0,
+   "span": 4.137662247441035,
+   "seed": 876365175
+  },
+  "score": -0.67,
+  "coverage": 100.0,
+  "gap": 1.5,
+  "updown": 0.918,
+  "leftright": 23.146,
+  "ghost": -19.602,
+  "worst_ghost": -11.733,
+  "haze": -42.136,
+  "strength": 66.531,
+  "lines": 12,
+  "pings": 2
+ },
+ {
+  "family": "two long, one sideways broad",
+  "q": {
+   "s": 3.2672489227858943,
+   "u0": -64.76113572448963,
+   "wc": 2.8812499999999996,
+   "rows": 3
+  },
+  "score": -1.624,
+  "coverage": 100.0,
+  "gap": 1.5,
+  "updown": 0.76,
+  "leftright": 7.176,
+  "ghost": -7.457,
+  "worst_ghost": -3.035,
+  "haze": -31.418,
+  "strength": 71.61,
+  "lines": 468,
+  "pings": 1
+ },
+ {
+  "family": "two long, one sideways edge",
+  "q": {
+   "s": 15.883009286246818,
+   "u0": -65.74924892743906,
+   "wc": 1.505,
+   "rows": 4
+  },
+  "score": -2.236,
+  "coverage": 100.0,
+  "gap": 1.5,
+  "updown": 0.736,
+  "leftright": 2.184,
+  "ghost": -5.032,
+  "worst_ghost": -3.631,
+  "haze": -27.028,
+  "strength": 67.129,
+  "lines": 468,
+  "pings": 1
+ },
+ {
+  "family": "wired columns",
+  "q": {
+   "M": 4,
+   "wc": 4.7,
+   "order": 314312740,
+   "span": 0.9298144314971465,
+   "jit": 0.5594692997415415
+  },
+  "score": -4.118,
+  "coverage": 95.3,
+  "gap": 1.5,
+  "updown": 2.991,
+  "leftright": 2.093,
+  "ghost": -3.467,
+  "worst_ghost": -1.663,
+  "haze": -25.581,
+  "strength": 72.881,
+  "lines": 48,
+  "pings": 2
+ }
+]

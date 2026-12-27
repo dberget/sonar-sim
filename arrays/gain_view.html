@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sunflower sonar · Gain replay</title>
+<style>
+*{box-sizing:border-box}body{background:#091222;color:#edfafc;font:16px system-ui;margin:4vw auto;padding:0 4vw;max-width:1500px}
+h1{font-size:clamp(23px,3vw,40px);letter-spacing:-.035em;margin:.35em 0}p,small{color:#a8bdd3;line-height:1.5}
+header{color:#63e4cd;font-weight:650;letter-spacing:.12em;font-size:12px}
+form{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:#12233b;padding:18px;border-radius:12px;margin:24px 0}
+input{accent-color:#5be5c8;vertical-align:middle}select,button{font:inherit;padding:7px;color:#edf8ff;background:#19324f;border:1px solid #425a74;border-radius:6px}
+output{color:#69f4d7;display:inline-block;min-width:62px;text-align:right}
+main{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}h2{font-size:17px;font-weight:600}
+figure{margin:0;position:relative}canvas{width:100%;display:block}aside{display:flex;justify-content:space-between;font-size:12px;color:#b3c9df}
+i{position:absolute;background:#65ead8;pointer-events:none}footer{margin-top:28px;color:#b0c6dd;font-size:14px;line-height:1.6}
+@media(max-width:800px){main{grid-template-columns:1fr}form{position:sticky;top:0;z-index:5;gap:10px;padding:10px}select{font-size:14px}}
+</style>
+<header>256 RECEIVERS &nbsp; / &nbsp; SIMULATED RETURNS</header>
+<h1>How much gain reveals the pair?</h1>
+<p>Compare the same ping across three processing stages. Move gain to reveal faint echoes or wash out detail.</p>
+<form onsubmit="return false">
+<select id="lake" aria-label="Environment"></select>
+<select id="trial" aria-label="Injected targets"><option>Background</option><option>Single · −45 dB</option><option>Single · −55 dB</option><option>Pair · −45 dB</option><option selected>Pair · −55 dB</option></select>
+<select id="prior" aria-label="Previous ping"><option>980 → 1040 kHz</option><option>1040 → 1040 kHz</option></select>
+<label>Gain <input type="range" id="gain" min="-12" max="18" step="1" value="0"><output id="db"></output></label>
+<button type="button" id="reset">Reset</button><label><input type="checkbox" id="truth" checked> Position ticks</label></form>
+<main></main><footer><strong id="info"></strong><br>Elevation increases downward from 2° to 9.5°. Teal edge ticks show simulated positions. The right panel reconstructs fitted returns and can introduce false pairs. Switch to Background to inspect clutter.<br>Manual display gain uses a fixed reference per processing stage and a 28 dB color scale. This is a replay of the first draw per environment, with static background scatterers. It does not change the receiver electronics.</footer>
+<script>
+const frames=/*REPLAY*/;
+const el=id=>document.getElementById(id);
+for(const k of Object.keys(frames))el('lake').add(new Option(k[0].toUpperCase()+k.slice(1),k));
+const colors=['040b18','0b1c35','273659','73405d','d56135','ffb644','fff9d5'].map(s=>s.match(/../g).map(x=>parseInt(x,16)));
+for(const title of ['Original overview','Adaptive beams','Fused reconstruction']){
+document.querySelector('main').insertAdjacentHTML('beforeend','<section><h2>'+title+'</h2><figure><canvas width="120" height="151"></canvas></figure><aside><span>28 m</span><span>29</span><span>30</span><span>31 m</span></aside></section>')}
+function draw(){
+const n=el('trial').selectedIndex,v=frames[el('lake').value][n],g=+el('gain').value;
+el('db').value=(g>0?'+':'')+g+' dB';
+el('info').textContent=n?'Injected at '+v[0].toFixed(2)+' m'+(n>2?' · 35.56 cm vertical separation':''):'No injected target';
+document.querySelectorAll('canvas').forEach((c,i)=>{
+const ctx=c.getContext('2d'),im=ctx.createImageData(120,151),s=atob(v[2+i+(i===2?el('prior').selectedIndex:0)]);
+for(let j=0;j<s.length;j++){
+const x=Math.max(0,Math.min(5.99999,(s.charCodeAt(j)/3-48+g+28)*6/28)),k=Math.floor(x);
+for(let l=0;l<3;l++)im.data[4*j+l]=colors[k][l]+(colors[k+1][l]-colors[k][l])*(x-k);
+im.data[4*j+3]=255}
+ctx.putImageData(im,0,0);
+const box=c.parentElement;box.querySelectorAll('i').forEach(a=>a.remove());
+if(n&&el('truth').checked){
+function tick(css){const t=document.createElement('i');t.style.cssText=css;box.appendChild(t)}
+tick('top:-4px;width:2px;height:10px;left:'+100*(v[0]-27.9875)/3+'%');
+for(const sign of (n>2?[-1,1]:[0]))tick('left:-4px;height:2px;width:10px;top:'+100*(v[1]+sign*.1778/v[0]*180/Math.PI-1.975)/7.55+'%')}
+})}
+document.querySelector('form').oninput=draw;el('reset').onclick=()=>{el('gain').value=0;draw()};draw()
+</script></html>

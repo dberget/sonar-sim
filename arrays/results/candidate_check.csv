@@ -1,0 +1,5 @@
+scene,view,weak_pairs,range_within_10cm,median_candidate_elevation_deg
+holdout,A,400,400,6.749999999999983
+shoal,A,400,81,9.249999999999975
+holdout,B,400,399,6.73860933961079
+shoal,B,400,66,9.174999999999974

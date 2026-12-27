@@ -1,0 +1,34 @@
+[
+  {
+    "rows": 3,
+    "tiles": 55,
+    "compressed_bytes": 184273,
+    "before_disconnect": 18,
+    "resumed_including_one_repair": 38,
+    "mismatches": 0
+  },
+  {
+    "rows": 4,
+    "tiles": 55,
+    "compressed_bytes": 176463,
+    "before_disconnect": 18,
+    "resumed_including_one_repair": 38,
+    "mismatches": 0
+  },
+  {
+    "rows": 5,
+    "tiles": 55,
+    "compressed_bytes": 173228,
+    "before_disconnect": 18,
+    "resumed_including_one_repair": 38,
+    "mismatches": 0
+  },
+  {
+    "rows": 6,
+    "tiles": 55,
+    "compressed_bytes": 173815,
+    "before_disconnect": 18,
+    "resumed_including_one_repair": 38,
+    "mismatches": 0
+  }
+]
